@@ -53,4 +53,10 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |20|rubber grips                                 |provides enough grip                           |     |
 |21|Bluetooth Module HC-06                       |provides wire-less control                     |     |
 
-##
+![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)
+components for the rover.<br>
+credits:https://www.instructables.com/member/Open%20Green%20Energy/
+![rover](https://cdn.instructables.com/FBU/BPXU/IPVH9K6D/FBUBPXUIPVH9K6D.LARGE.jpg)
+Rover.<br>
+credits:https://www.instructables.com/member/Open%20Green%20Energy/
+
