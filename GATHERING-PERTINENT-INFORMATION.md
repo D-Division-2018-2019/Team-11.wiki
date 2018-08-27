@@ -27,17 +27,17 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [Anti Aircraft Missile Launcher](https://www.youtube.com/watch?v=Q_Ezlmnb5m4)
 * [DIY Smartphone Controlled RC Car](https://www.youtube.com/watch?v=xsJ7176fLNw)
 
-## table 1 information Collected By Various Resources 
+## table 1 information Collected By Various Resources
+<br> 
 
-|sl.no|components|mechanism|links|
-|-----|----------|---------|-----|
+|sn|components                                   |mechanism                                      |links|
+|--|---------------------------------------------|-----------------------------------------------|-----|
 
-|01|Metal Tank Robot Chassis|||
-|02|Arduino UNO|||
-|03|H-bridge to power the motor|||
-|04|6 x AA rechargeable batteries|converts chemical energy into electrical energy||
-|05|Battery Holder for 6 AA batteries|||
-|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|||
-|07|4 x dc motors |converts electrical energy into mechanical||
-|08|sunboard|lightweight structural support ||
-|
+|01|Metal Tank Robot Chassis                     |-----------------------------------------------|-----|
+|02|Arduino UNO                                  |-----------------------------------------------|-----|
+|03|H-bridge to power the motor                  |-----------------------------------------------|-----|
+|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|-----|
+|05|Battery Holder for 6 AA batteries            |-----------------------------------------------|-----|
+|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|-----------------------------------------------|-----|
+|07|4 x dc motors                                |converts electrical energy into mechanical     |-----|
+|08|sunboard                                     |lightweight structural support                 |-----|
