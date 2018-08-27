@@ -56,22 +56,24 @@ There are many and various other products in the current market. These toys are 
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
 * **Components for the rover.**<br>
 ![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)<br>
-<br><br>
 credits:https://www.instructables.com/member/Open%20Green%20Energy/
 * **Rover body**<br>
 ![rover](https://cdn.instructables.com/FBU/BPXU/IPVH9K6D/FBUBPXUIPVH9K6D.LARGE.jpg)
-<br>
-credits :https://www.instructables.com/member/Open%20Green%20Energy/
-* **The cylindrical projectile will be fired using the help of DC motors**<br>
-![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)<br>
-credits:https://www.instructables.com/member/XicoMBD/
-* **arduino uno circuit<br>**
+credits :https://www.instructables.com/member/Open%20Green%20Energy/<br>
+* **the launcher will launch cylindrical projectiles using the help of dc motors**<br>
+![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)
+credits :https://www.instructables.com/member/XicoMBD/<br>
+* **lauching with the help of dc motors**<br>
+![launcher example2](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
+credits :https://www.instructables.com/member/Amit_Jain/<br>
+* **Arduino uno helps us to build a more efficient bot**<br>
 ![arduino uno](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)<br>
-credits:* Dr P.S. Manoharan professor in electrical and electronics engineering, Thiagarajar College of Engineering, Madurai, and S. Naveen is a electronics hobbyist
+credits: 
+* Dr P.S. Manoharan professor in electrical and electronics engineering, Thiagarajar College of Engineering, Madurai, and S. Naveen is a electronics hobbyist
 * https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car
-* **launcher type 2**<br>
-![launcher](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
-credits:https://www.instructables.com/member/Amit_Jain/<br>
+
+
+
 ## Approximate cost 
 <br>
 
