@@ -5,6 +5,16 @@
 * Easy to use
 * All terrain movable
 * Hit target as far as possible
+## PCC 
+<br>
+ 
+|Goals        |  looks  |  safe  |  easy to use  |  multi terrain  |  hit target  |  score|
+|-------------|---------|--------|---------------|-----------------|--------------|-------|
+|looks        |   -     |    1   |      1        |       1         |      1       |   4   |
+|safe         |   0     |    -   |      1        |       1         |      1       |   3   |
+|easy to use  |   0     |    0   |      -        |       1         |      1       |   2   | 
+|multi terrain|   0     |    0   |      0        |       -         |      1       |   1   |   
+|hit target   |   0     |    0   |      0        |       0         |      -       |   0   | 
 
 ## >PROBLEM DEFINITION(V1):
 ### Design an attractive ,safe,easy to use missile launcher toy
