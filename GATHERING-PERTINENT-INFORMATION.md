@@ -70,7 +70,8 @@ credits:* Dr P.S. Manoharan professor in electrical and electronics engineering,
 * https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car
 ![launcher](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
 launcher type2<br>
-credits:https://www.instructables.com/member/Amit_Jain/
+credits:https://www.instructables.com/member/Amit_Jain/<br>
+
 |sn|components                                   |online price(Rs)|
 |--|---------------------------------------------|----------------|
 |01|4WD Robot Chassis                            |1067.64         |
@@ -93,4 +94,4 @@ credits:https://www.instructables.com/member/Amit_Jain/
 |19|springs                                      |                |
 |20|rubber grips                                 |                |    
 |21|Bluetooth Module HC-06                       |250             | 
-
+|  |approximate Total                            |                |
