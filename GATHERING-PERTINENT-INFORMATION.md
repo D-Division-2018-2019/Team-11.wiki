@@ -22,3 +22,4 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [ML-1 [Missile Launcher Bot]](https://www.mineimatorforums.com/index.php?/topic/33549-ml-1-missile-launcher-bot/)
 * [PAPER PLANE LAUNCHER](https://www.instructables.com/id/Paper-Plane-Launcher-2/)
 * [PAPER PLANE LAUNCHER GUN](https://www.instructables.com/id/Paper-Plane-Launcher-Gun/)
+* [100-YARD PAPER ROCKET LAUNCHER](100-YARD PAPER ROCKET LAUNCHER)
