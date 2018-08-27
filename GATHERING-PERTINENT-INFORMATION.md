@@ -32,7 +32,7 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 
 |sn|components                                   |mechanism                                      |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
-|01|Metal Tank Robot Chassis                     |                                               |     |
+|01|4WD Robot Chassis                            |                                               |     |
 |02|Arduino UNO                                  |                                               |     |
 |03|H-bridge to power the motor                  |                                               |     |
 |04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|     |
@@ -53,10 +53,44 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |20|rubber grips                                 |provides enough grip                           |     |
 |21|Bluetooth Module HC-06                       |provides wire-less control                     |     |
 
-![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)
+## Images:
+Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.
+![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)<br>
 components for the rover.<br>
 credits:https://www.instructables.com/member/Open%20Green%20Energy/
 ![rover](https://cdn.instructables.com/FBU/BPXU/IPVH9K6D/FBUBPXUIPVH9K6D.LARGE.jpg)
 Rover.<br>
-credits:https://www.instructables.com/member/Open%20Green%20Energy/
+credits :https://www.instructables.com/member/Open%20Green%20Energy/
+![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)
+The cylindrical projectile will be fired using the help of DC motors.<br>
+credits:https://www.instructables.com/member/XicoMBD/
+![arduino uno](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)<br>
+arduino uno circuit<br>
+credits:* Dr P.S. Manoharan professor in electrical and electronics engineering, Thiagarajar College of Engineering, Madurai, and S. Naveen is a electronics hobbyist
+* https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car
+![launcher](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
+launcher type2<br>
+credits:https://www.instructables.com/member/Amit_Jain/
+|sn|components                                   |online price(Rs)|
+|--|---------------------------------------------|----------------|
+|01|4WD Robot Chassis                            |1067.64         |
+|02|Arduino UNO                                  |450.00          |                                
+|03|H-bridge to power the motor                  |97.00           |                                
+|04|6 x AA rechargeable batteries                |230             |  
+|05|Battery Holder for 6 AA batteries            |123             |                                 
+|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|86              |                            
+|07|4 x dc motors                                |1000            |      
+|08|sunboard                                     |500             | 
+|09|jumper wires                                 |30              |
+|10|wires                                        |30              |       
+|11|bread board                                  |118             |        
+|12|4 x wheel                                    |300             |                
+|13|crank shaft                                  |                |         
+|14|conveyor belt                                |178             |                                                    |15|LED lights                                   |100             |  
+|16|speakers                                     |100             |   
+|17|cylindrical projectile                       |                |                  
+|18|hydraulics                                   |                |    
+|19|springs                                      |                |
+|20|rubber grips                                 |                |    
+|21|Bluetooth Module HC-06                       |250             | 
 
