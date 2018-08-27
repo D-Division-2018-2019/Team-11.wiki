@@ -52,3 +52,5 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |19|springs                                      |absorbs the vibration and release the tension  |     |                 
 |20|rubber grips                                 |provides enough grip                           |     |
 |21|Bluetooth Module HC-06                       |provides wire-less control                     |     |
+
+##
