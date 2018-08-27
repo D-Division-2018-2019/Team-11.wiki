@@ -19,3 +19,4 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [Arduino based Smartphone Controlled Robot Car](https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car)
 * [Smartphone Controlled Rover](https://www.eeweb.com/circuit-projects/smartphone-controlled-rover)
 * [Missile Launcher Bot](http://www.franksworkshop.com.au/Robots/MissileLauncher/MissileLauncher.htm)
+* [ML-1 [Missile Launcher Bot]](https://www.mineimatorforums.com/index.php?/topic/33549-ml-1-missile-launcher-bot/)
