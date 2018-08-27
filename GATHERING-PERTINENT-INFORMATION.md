@@ -71,7 +71,8 @@ credits:* Dr P.S. Manoharan professor in electrical and electronics engineering,
 ![launcher](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
 launcher type2<br>
 credits:https://www.instructables.com/member/Amit_Jain/<br>
-
+## Approximate cost 
+<br>
 |sn|components                                   |online price(Rs)|
 |--|---------------------------------------------|----------------|
 |01|4WD Robot Chassis                            |1067.64         |
