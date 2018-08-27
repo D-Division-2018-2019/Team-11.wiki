@@ -18,3 +18,4 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [Smartphone Controlled Arduino 4WD Robot Car](https://www.hackster.io/andriy-baranov/smartphone-controlled-arduino-4wd-robot-car-14d239)
 * [Arduino based Smartphone Controlled Robot Car](https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car)
 * [Smartphone Controlled Rover](https://www.eeweb.com/circuit-projects/smartphone-controlled-rover)
+* [Missile Launcher Bot](http://www.franksworkshop.com.au/Robots/MissileLauncher/MissileLauncher.htm)
