@@ -1,13 +1,12 @@
 # >INTRODUCTION 
 
-In the military, vehicles such as trucks or tractor units can be used to transport or launch missiles. Such a vehicle may transport one or multiple missiles. kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills. Nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation .Having a product that suits the market will have a huge potential.It is basically a toy that moves and launches a projectile using a smartphone.
+In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles. Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills. Nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone.
 
-# >the existing solution to the problem 
+# >The existing solution to the problem 
 
-There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.
-These toys don't have the ability to lunch the projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable        
+There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.These toys don't have the ability to lunch the multiple projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable.        
 
-# >DIY projects on missile launcher
+# >DIY projects on Missile launcher
 
 * [ARDUINO CONTROLLED PING PONG BALLS LAUNCHER](https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/)
 * [SMARTPHONE CONTROLLED ARDUINO ROVER](https://www.instructables.com/id/Smartphone-Controlled-Arduino-Rover/)
@@ -27,10 +26,10 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [Anti Aircraft Missile Launcher](https://www.youtube.com/watch?v=Q_Ezlmnb5m4)
 * [DIY Smartphone Controlled RC Car](https://www.youtube.com/watch?v=xsJ7176fLNw)
 
-## table 1 information Collected By Various Resources
+## Probable components and sub components
 <br> 
 
-|sn|components                                   |mechanism                                      |links|
+|sn|      Components or parts used               |     Mechanism /working principle identified   |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
 |01|4WD Robot Chassis                            |                                               |     |
 |02|Arduino UNO                                  |                                               |     |
@@ -45,16 +44,16 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |11|bread board                                  |free circuit platform                          |     |
 |12|4 x wheel                                    |                                               |     |
 |13|crank shaft                                  |converts linear into rotational movement       |     |
-|14|conveyor belt                                |transfers tension from main wheel to other     |     |                                               |15|LED lights                                   |electric energy to light                       |     |
-|16|speakers                                     |electric energy to sound                       |     |
-|17|cylindrical projectile                       |                                               |     |
-|18|hydraulics                                   |uses pressurized fluid to power machinery      |     |
-|19|springs                                      |absorbs the vibration and release the tension  |     |                 
-|20|rubber grips                                 |provides enough grip                           |     |
-|21|Bluetooth Module HC-06                       |provides wire-less control                     |     |
+|14|LED lights                                   |electric energy to light                       |     |
+|15|speakers                                     |electric energy to sound                       |     |
+|16|cylindrical projectile                       |                                               |     |
+|17|hydraulics                                   |uses pressurized fluid to power machinery      |     |
+|18|springs                                      |absorbs the vibration and release the tension  |     |                 
+|19|rubber grips                                 |provides enough grip                           |     |
+|20|Bluetooth Module HC-06                       |provides wire-less control                     |     |
 
 ## Images:
-Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.
+**Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
 ![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)<br>
 components for the rover.<br>
 credits:https://www.instructables.com/member/Open%20Green%20Energy/
@@ -73,6 +72,7 @@ launcher type2<br>
 credits:https://www.instructables.com/member/Amit_Jain/<br>
 ## Approximate cost 
 <br>
+
 |sn|components                                   |online price(Rs)|
 |--|---------------------------------------------|----------------|
 |01|4WD Robot Chassis                            |1067.64         |
