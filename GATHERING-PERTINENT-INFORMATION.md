@@ -40,3 +40,9 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|-----------------------------------------------|-----|
 |07|4 x dc motors                                |converts electrical energy into mechanical     |-----|
 |08|sunboard                                     |lightweight structural support                 |-----|
+|09|jumper wires                                 |conductive property                            |-----|
+|10|wires                                        |conductive property                            |-----|
+|11|bread board                                  |free circuit platform                          |-----|
+|12|4 x wheel                                    |                                               |     |
+|13|crank shaft                                  |                                               |     |
+   
