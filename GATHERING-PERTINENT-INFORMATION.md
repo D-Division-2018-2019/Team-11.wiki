@@ -54,45 +54,62 @@ There are many and various other products in the current market. These toys are 
 
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
+* **Components for the rover.**<br>
 ![components for the rover](https://cdn.instructables.com/FEG/1N77/IPTJENKO/FEG1N77IPTJENKO.LARGE.jpg)<br>
-components for the rover.<br>
+<br><br>
 credits:https://www.instructables.com/member/Open%20Green%20Energy/
+* **Rover body**<br>
 ![rover](https://cdn.instructables.com/FBU/BPXU/IPVH9K6D/FBUBPXUIPVH9K6D.LARGE.jpg)
-Rover.<br>
+<br>
 credits :https://www.instructables.com/member/Open%20Green%20Energy/
-![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)
-The cylindrical projectile will be fired using the help of DC motors.<br>
+* **The cylindrical projectile will be fired using the help of DC motors**<br>
+![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)<br>
 credits:https://www.instructables.com/member/XicoMBD/
+* **arduino uno circuit<br>**
 ![arduino uno](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)<br>
-arduino uno circuit<br>
 credits:* Dr P.S. Manoharan professor in electrical and electronics engineering, Thiagarajar College of Engineering, Madurai, and S. Naveen is a electronics hobbyist
 * https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car
+* **launcher type 2**<br>
 ![launcher](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
-launcher type2<br>
 credits:https://www.instructables.com/member/Amit_Jain/<br>
 ## Approximate cost 
 <br>
 
-|sn|components                                   |online price(Rs)|
-|--|---------------------------------------------|----------------|
-|01|4WD Robot Chassis                            |1067.64         |
-|02|Arduino UNO                                  |450.00          |                                
-|03|H-bridge to power the motor                  |97.00           |                                
-|04|6 x AA rechargeable batteries                |230             |  
-|05|Battery Holder for 6 AA batteries            |123             |                                 
-|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|86              |                            
-|07|4 x dc motors                                |1000            |      
-|08|sunboard                                     |500             | 
-|09|jumper wires                                 |30              |
-|10|wires                                        |30              |       
-|11|bread board                                  |118             |        
-|12|4 x wheel                                    |300             |                
-|13|crank shaft                                  |                |         
-|14|conveyor belt                                |178             |                                                    |15|LED lights                                   |100             |  
-|16|speakers                                     |100             |   
-|17|cylindrical projectile                       |                |                  
-|18|hydraulics                                   |                |    
-|19|springs                                      |                |
-|20|rubber grips                                 |                |    
-|21|Bluetooth Module HC-06                       |250             | 
-|  |approximate Total                            |                |
+|sn|components                                   |online price(Rs)|retail price(Rs)|
+|--|---------------------------------------------|----------------|----------------|
+|01|4WD Robot Chassis                            |1067.64         |    1275        |     
+|02|Arduino UNO                                  |450.00          |    600         |                  
+|03|H-bridge to power the motor                  |97.00           |    130         |                 
+|04|6 x AA rechargeable batteries                |230             |    310         |        
+|05|Battery Holder for 6 AA batteries            |123             |    150         |                
+|06|4 x pvc pipes                                |86              |    103         |        
+|07|4 x dc motors                                |610             |    700         |        
+|08|sunboard                                     |500             |    555         |       
+|09|jumper wires                                 |30              |    30          |
+|10|wires                                        |30              |    30          |
+|11|bread board                                  |118             |    126         |
+|12|4 x wheel                                    |300             |    226         |   
+|13|conveyor belt                                |400             |    452         |                                   |14|LED lights                                   |30              |    30          |   
+|15|speakers                                     |20              |    20          |  
+|16|cylindrical projectile                       |-               |     -          | 
+|17|hydraulics                                   |500             |    650         |        
+|18|springs                                      |30              |    35          |         
+|19|rubber grips                                 |20              |    20          |             
+|20|Bluetooth Module HC-06                       |250             |    300         |
+|--|---------------------------------------------|----------------|----------------|          
+|  |approximate Total                            | 4891           |    5742            |
+                                            
+## Details of the components
+* **4WD Robot Chassis**-  4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
+* **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.                                                                 
+* **H-bridge motor driver**- An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.                                                  
+* **AA rechargeable batteries**-It is a standard size single cell cylindrical dry battery.                                                     
+* **PVC pipes**- A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.                           
+* **DC motors**-  A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.                                                    
+* **Sunboard**-   Sunboard is a very strong, light, and easily cut sheet material used for the                                                             
+* **jumper wires**- Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering                                                                                                          
+* **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.                                                                       
+* **Conveyor belt**- It is a continuously-moving strip of rubber or metal which is used to turn gears                                                                                                              * **LED lights**- It is a two-lead semiconductor light source.                                                         
+* **Speakers**-It  is an electroacoustic transduce                                                                                                              
+* **Hydraulics**-It is a mechanical function that operates through the force of liquid pressure                                                                            
+* **Bluetooth Module HC-06**-A standard for the short-range wireless interconnection of electronic devices. And a bluetooh module is usually a hardware component that provides a wireless product to work with the computer
