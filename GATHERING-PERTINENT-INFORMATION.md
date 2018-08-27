@@ -32,7 +32,6 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 
 |sn|components                                   |mechanism                                      |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
-
 |01|Metal Tank Robot Chassis                     |-----------------------------------------------|-----|
 |02|Arduino UNO                                  |-----------------------------------------------|-----|
 |03|H-bridge to power the motor                  |-----------------------------------------------|-----|
