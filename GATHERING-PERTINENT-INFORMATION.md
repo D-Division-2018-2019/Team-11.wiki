@@ -1,6 +1,6 @@
 # >INTRODUCTION 
 
-In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles. Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills. Nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone.
+In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles. Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone.
 
 # >The existing solution to the problem 
 
@@ -31,22 +31,22 @@ There are many and various other products in the current market. These toys are 
 
 |sn|      Components or parts used               |     Mechanism /working principle identified   |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
-|01|4WD Robot Chassis                            |                                               |     |
-|02|Arduino UNO                                  |                                               |     |
-|03|H-bridge to power the motor                  |                                               |     |
+|01|4WD Robot Chassis                            |     basic frame work for the bot              |     |
+|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |     |
+|03|H-bridge motor driver                        |       -----------------                       |     |
 |04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|     |
-|05|Battery Holder for 6 AA batteries            |                                               |     |
-|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|                                               |     |
+|05|Battery Holder for 6 AA batteries            |       -----------------                       |     |
+|06|4 x pvc pipes                                |       -----------------                       |     |
 |07|4 x dc motors                                |converts electrical energy into mechanical     |     |
 |08|sunboard                                     |lightweight structural support                 |     |
 |09|jumper wires                                 |conductive property                            |     |
 |10|wires                                        |conductive property                            |     |
 |11|bread board                                  |free circuit platform                          |     |
-|12|4 x wheel                                    |                                               |     |
+|12|4 x wheel                                    |Mobility                                       |     |
 |13|crank shaft                                  |converts linear into rotational movement       |     |
 |14|LED lights                                   |electric energy to light                       |     |
 |15|speakers                                     |electric energy to sound                       |     |
-|16|cylindrical projectile                       |                                               |     |
+|16|cylindrical projectile                       |      -------------------                      |     |
 |17|hydraulics                                   |uses pressurized fluid to power machinery      |     |
 |18|springs                                      |absorbs the vibration and release the tension  |     |                 
 |19|rubber grips                                 |provides enough grip                           |     |
