@@ -47,4 +47,8 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 |13|crank shaft                                  |converts linear into rotational movement       |     |
 |14|conveyor belt                                |transfers tension from main wheel to other     |     |                                               |15|LED lights                                   |electric energy to light                       |     |
 |16|speakers                                     |electric energy to sound                       |     |
-   
+|17|cylindrical projectile                       |                                               |     |
+|18|hydraulics                                   |uses pressurized fluid to power machinery      |     |
+|19|springs                                      |absorbs the vibration and release the tension  |     |                 
+|20|rubber grips                                 |provides enough grip                           |     |
+|21|Bluetooth Module HC-06                       |provides wire-less control                     |     |
