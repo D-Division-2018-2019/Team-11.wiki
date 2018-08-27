@@ -1,6 +1,6 @@
 # >INTRODUCTION 
 
-In the military, vehicles such as trucks or tractor units can be used to transport or launch missiles. Such a vehicle may transport one or multiple missiles. kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills. Nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation .Having a product that suits the market will have a huge potential.it is basically a toy that moves and launches a projectile using a smartphone.
+In the military, vehicles such as trucks or tractor units can be used to transport or launch missiles. Such a vehicle may transport one or multiple missiles. kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills. Nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation .Having a product that suits the market will have a huge potential.It is basically a toy that moves and launches a projectile using a smartphone.
 
 # >the existing solution to the problem 
 
