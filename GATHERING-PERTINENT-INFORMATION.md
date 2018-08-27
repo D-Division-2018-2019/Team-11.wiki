@@ -32,17 +32,19 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 
 |sn|components                                   |mechanism                                      |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
-|01|Metal Tank Robot Chassis                     |-----------------------------------------------|-----|
-|02|Arduino UNO                                  |-----------------------------------------------|-----|
-|03|H-bridge to power the motor                  |-----------------------------------------------|-----|
-|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|-----|
-|05|Battery Holder for 6 AA batteries            |-----------------------------------------------|-----|
-|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|-----------------------------------------------|-----|
-|07|4 x dc motors                                |converts electrical energy into mechanical     |-----|
-|08|sunboard                                     |lightweight structural support                 |-----|
-|09|jumper wires                                 |conductive property                            |-----|
-|10|wires                                        |conductive property                            |-----|
-|11|bread board                                  |free circuit platform                          |-----|
+|01|Metal Tank Robot Chassis                     |                                               |     |
+|02|Arduino UNO                                  |                                               |     |
+|03|H-bridge to power the motor                  |                                               |     |
+|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|     |
+|05|Battery Holder for 6 AA batteries            |                                               |     |
+|06|4 x pvc pipes 3.5 cm internal diameter 3.5 mm|                                               |     |
+|07|4 x dc motors                                |converts electrical energy into mechanical     |     |
+|08|sunboard                                     |lightweight structural support                 |     |
+|09|jumper wires                                 |conductive property                            |     |
+|10|wires                                        |conductive property                            |     |
+|11|bread board                                  |free circuit platform                          |     |
 |12|4 x wheel                                    |                                               |     |
-|13|crank shaft                                  |                                               |     |
+|13|crank shaft                                  |converts linear into rotational movement       |     |
+|14|conveyor belt                                |transfers tension from main wheel to other     |     |                                               |15|LED lights                                   |electric energy to light                       |     |
+|16|speakers                                     |electric energy to sound                       |     |
    
