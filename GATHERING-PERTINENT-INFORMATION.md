@@ -31,26 +31,26 @@ There are many and various other products in the current market. These toys are 
 
 |sn|      Components or parts used               |     Mechanism /working principle identified   |links|
 |--|---------------------------------------------|-----------------------------------------------|-----|
-|01|4WD Robot Chassis                            |     basic frame work for the bot              |     |
-|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |     |
-|03|H-bridge motor driver                        |       -----------------                       |     |
-|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|     |
-|05|Battery Holder for 6 AA batteries            |       -----------------                       |     |
-|06|4 x pvc pipes                                |       -----------------                       |     |
-|07|4 x dc motors                                |converts electrical energy into mechanical     |     |
-|08|sunboard                                     |lightweight structural support                 |     |
-|09|jumper wires                                 |conductive property                            |     |
-|10|wires                                        |conductive property                            |     |
-|11|bread board                                  |free circuit platform                          |     |
-|12|4 x wheel                                    |Mobility                                       |     |
-|13|crank shaft                                  |converts linear into rotational movement       |     |
-|14|LED lights                                   |electric energy to light                       |     |
-|15|speakers                                     |electric energy to sound                       |     |
-|16|cylindrical projectile                       |      -------------------                      |     |
-|17|hydraulics                                   |uses pressurized fluid to power machinery      |     |
-|18|springs                                      |absorbs the vibration and release the tension  |     |                 
-|19|rubber grips                                 |provides enough grip                           |     |
-|20|Bluetooth Module HC-06                       |provides wire-less control                     |     |
+|01|4WD Robot Chassis                            |     basic frame work for the bot              |  -  |
+|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |  -  |
+|03|H-bridge motor driver                        |       -----------------                       |  -  |
+|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|  -  |
+|05|Battery Holder for 6 AA batteries            |       -----------------                       |  -  |
+|06|4 x pvc pipes                                |       -----------------                       |  -  |
+|07|4 x dc motors                                |converts electrical energy into mechanical     |  -  |
+|08|sunboard                                     |lightweight structural support                 |  -  |
+|09|jumper wires                                 |conductive property                            |  -  |
+|10|wires                                        |conductive property                            |  -  |
+|11|bread board                                  |free circuit platform                          |  -  |
+|12|4 x wheel                                    |Mobility                                       |  -  |
+|13|crank shaft                                  |converts linear into rotational movement       |  -  |
+|14|LED lights                                   |electric energy to light                       |  -  |
+|15|speakers                                     |electric energy to sound                       |  -  |
+|16|cylindrical projectile                       |      -------------------                      |  -  |
+|17|hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
+|18|springs                                      |absorbs the vibration and release the tension  |  -  |                 
+|19|rubber grips                                 |provides enough grip                           |  -  |
+|20|Bluetooth Module HC-06                       |provides wire-less control                     |  -  |
 
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
