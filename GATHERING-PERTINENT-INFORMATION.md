@@ -17,3 +17,4 @@ These toys don't have the ability to lunch the projectile consecutively hence ma
 * [ARDUINO SMARTPHONE CONTROLLED BLUETOOTH CAR](https://www.instructables.com/id/Arduino-Smartphone-Controlled-Bluetooth-Car/)
 * [Smartphone Controlled Arduino 4WD Robot Car](https://www.hackster.io/andriy-baranov/smartphone-controlled-arduino-4wd-robot-car-14d239)
 * [Arduino based Smartphone Controlled Robot Car](https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car)
+* [Smartphone Controlled Rover](https://www.eeweb.com/circuit-projects/smartphone-controlled-rover)
