@@ -108,80 +108,80 @@ credits: [[5]](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x6
                                             
 ## Details of the components
 
-* **4WD Robot Chassis**:
+* **4WD Robot Chassis**:<br>
  
-![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/BE/A5/ff0c4948-1ef1-0619-9ca2-09ea035ed0e6.jpg)
- [Fig :01](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html) 
+![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/BE/A5/ff0c4948-1ef1-0619-9ca2-09ea035ed0e6.jpg)<br>
+ Fig. 01 4WD Robot Chassis [[01]](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html)<br> 
 
 4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
 
-* **Arduino UNO** : 
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
-[Fig :02](https://store.arduino.cc/usa/arduino-uno-rev3) 
+* **Arduino UNO** :<br>
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)<br>
+Fig. 02 Arduino UNO [[02]](https://store.arduino.cc/usa/arduino-uno-rev3)<br> 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
 Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics. [[02]](https://store.arduino.cc/usa/arduino-uno-rev3)                                                                 
 
-* **H-bridge motor driver**:
-![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)
-[Fig:03](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)
+* **H-bridge motor driver**:<br>
+![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)<br>
+Fig. 03 H-bridge motor driver [[03]](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)<br>
 An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.
 
 Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. [[03]](https://en.wikipedia.org/wiki/H_bridge)                                                 
 
-* **AA rechargeable batteries**:
-![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)
- [Fig:04](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)
+* **AA rechargeable batteries**:<br>
+![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)<br>
+ Fig. 04 AA rechargeable batteries [[04]](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)<br>
 It is a standard size single cell cylindrical dry battery.The AA battery—also called a double A or Mignon (French for "dainty") battery—is a standard size single cell cylindrical dry battery. The IEC 60086 system calls it size R6, and ANSIC18 calls it size 15. Historically, it is known as SP7 (Standard Power 7) or HP7 (High Power 7) in official documentation the United Kingdom, though it is colloquially known as a "double A battery".
 
 AA batteries are common in portable electronic devices. An AA battery is composed of a single electrochemical cell that may be either a primary battery (disposable) or a rechargeable battery. The exact terminal voltage and capacity of an AA size battery depend on cell chemistry; however, devices designed for AA will usually only take 1.5 V unless specified by the manufacturer.
 
 Introduced in 1907, the AA battery size was standardized by the American National Standards Institute (ANSI) in 1947, but it had been in use in flashlights and electrical novelties before formal standardization. ANSI and IEC Battery nomenclature gives several designations for cells in this size, depending on cell features and chemistry. [[04]](https://en.wikipedia.org/wiki/AA_battery)                                                     
 
-* **PVC pipes**:
-![](http://kalsigroup.com/wp-content/uploads/PVC-Pipes.jpg)
- [Fig :05](http://kalsigroup.com/product-category/rigid-pvc-pipes/)
+* **PVC pipes**:<br>
+![](http://kalsigroup.com/wp-content/uploads/PVC-Pipes.jpg)<br>
+Fig. 05 PVC Pipes [[05]](http://kalsigroup.com/product-category/rigid-pvc-pipes/)<br>
 A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.Polyvinyl chloride (/ˌpɒlivaɪnəl ˈklɔːraɪd/; colloquial: polyvinyl, vinyl; abbreviated: PVC) is the world's third-most widely produced synthetic plastic polymer, after polyethylene and polypropylene.
 
 PVC comes in two basic forms: rigid (sometimes abbreviated as RPVC) and flexible. The rigid form of PVC is used in construction for pipe and in profile applications such as doors and windows. It is also used in making bottles, non-food packaging, and cards (such as bank or membership cards). It can be made softer and more flexible by the addition of plasticizers, the most widely used being phthalates. In this form, it is also used in plumbing, electrical cable insulation, imitation leather, flooring, signage, phonograph records, inflatable products, and many applications where it replaces rubber. With cotton or linen, it is used to make canvas. [[05]](https://en.wikipedia.org/wiki/Polyvinyl_chloride)
 
 Pure polyvinyl chloride is a white, brittle solid. It is insoluble in alcohol but slightly soluble in tetrahydrofuran.                           
 
-* **DC motors**:
-![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30259/original/2429889998/use_more_ish.jpg)
- [Fig :06](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)
+* **DC motors**:<br>
+![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30259/original/2429889998/use_more_ish.jpg)<br>
+Fig. 06 DC Motor [[06]](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)<br>
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications. [[06]](https://en.wikipedia.org/wiki/DC_motor)                                                    
 
-* **Sunboard**:
-![](https://sc01.alicdn.com/kf/HTB1DwN1f.F7MKJjSZFLq6AMBVXar/Heat-Resistant-Glass-Fiber-Reinforced-Polymer-Grp.jpg_350x350.jpg)
- [Fig :07](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)
+* **Sunboard**:<br>
+![](https://sc01.alicdn.com/kf/HTB1DwN1f.F7MKJjSZFLq6AMBVXar/Heat-Resistant-Glass-Fiber-Reinforced-Polymer-Grp.jpg_350x350.jpg)<br>
+ Fig. 07 Sunboard[[07]](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)<br>
 Sunboard is a very strong, light, and easy to cut.Sun board or Foam board is a very strong, light, and easily cut sheet material used for the mounting of vinyl prints, as backing in framing, and for painting. It usually has three layers — an inner layer of polystyrene foam and a white claycoated paper on the outside.
 
 Apart from printing, Sun board is commonly used to prototype objects, produce architectural models, and to make casting patterns. Backgrounds for scale model displays, dioramas, and games (computer) are often produced by hobbyists from sun board. It’s often useful for photographers as a reflector for light in the studio, and in the design industry to display presentations of new products; Another use is with aero-modellers for building small radio-controlled aircraft. [[07]](http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/)                                                            
 
-* **jumper wires**: 
-![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
- [Fig :08](https://www.exploringarduino.com/parts/jumper-wires/)
+* **jumper wires**:<br> 
+![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)<br>
+Fig. 08 Jump Wires [[08]](https://www.exploringarduino.com/parts/jumper-wires/)<br>
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment. [[08]](https://en.wikipedia.org/wiki/Jump_wire)                                                                                                         
 
-* **Bread board** :
-![](https://cdn-shop.adafruit.com/970x728/64-00.jpg) 
- [Fig :09](https://www.adafruit.com/product/64)
+* **Bread board** :<br>
+![](https://cdn-shop.adafruit.com/970x728/64-00.jpg)<br> 
+Fig. 09 Breadboard [[09]](https://www.adafruit.com/product/64)<br>
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
 
 Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard (Veroboard) and similar prototyping printed circuit boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from small analog and digital circuits to complete central processing units (CPUs). [[9]](https://en.wikipedia.org/wiki/Breadboard)                                                                       
 
-* **Conveyor belt**:
-![](https://www.majju.com/wp-content/uploads/2018/05/EW-TC09-CRAWLER-SMART-CAR-CHASSIS-CONVEYOR-BELT-CHAIN-PLASTIC-PAIR.jpg)
- [Fig : 10](https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/)
+* **Conveyor belt**:<br>
+![](https://www.majju.com/wp-content/uploads/2018/05/EW-TC09-CRAWLER-SMART-CAR-CHASSIS-CONVEYOR-BELT-CHAIN-PLASTIC-PAIR.jpg)<br>
+Fig. 10 Conveyor Belt [[10]](https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/)<br>
  It is a continuously-moving strip of rubber or metal which is used to turn gears.A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more. [[10]](https://en.wikipedia.org/wiki/Conveyor_belt)                                                                                                              
 
-* **LED lights**:
-![](https://activedark.files.wordpress.com/2012/10/led-lights-4.jpg?w=640)
- [Fig : 11](https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/)
+* **LED lights**:<br>
+![](https://activedark.files.wordpress.com/2012/10/led-lights-4.jpg?w=640)<br>
+Fig. 11 LED Lights [[11]](https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/)<br>
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 
 Appearing as practical electronic components in 1962, the earliest LEDs emitted low-intensity infrared light. Infrared LEDs are still frequently used as transmitting elements in remote-control circuits, such as those in remote controls for a wide variety of consumer electronics. The first visible-light LEDs were of low intensity and limited to red. Modern LEDs are available across the visible, ultraviolet, and infrared wavelengths, with very high brightness.
@@ -192,9 +192,9 @@ LEDs have many advantages over incandescent light sources, including lower energ
 
 Unlike a laser, the color of light emitted from an LED is neither coherent nor monochromatic, but the spectrum is narrow with respect to human vision, and for most purposes the light from a simple diode element can be regarded as functionally monochromatic. [[11]](https://en.wikipedia.org/wiki/Light-emitting_diode)                                                         
 
-* **Speakers**:
-![](https://i0.wp.com/absolutegizmos.com/wp-content/uploads/2018/02/SoundBot-SB572-9.jpg?resize=300%2C200&ssl=1)
- [Fig : 12](https://absolutegizmos.com/soundbot-sb572-review/)
+* **Speakers**:<br>
+![](https://i0.wp.com/absolutegizmos.com/wp-content/uploads/2018/02/SoundBot-SB572-9.jpg?resize=300%2C200&ssl=1)<br>
+Fig. 12 Speakers [[12]](https://absolutegizmos.com/soundbot-sb572-review/)<br>
 It  is an electroacoustic transduce.Computer speakers, or multimedia speakers, are speakers sold for use with computers, although usually capable of other audio uses, e.g. for an MP3 player. Most such speakers have an internal amplifier and consequently require a power source, which may be by a mains power supply often via an AC adapter, batteries, or a USB port (able to supply no more than 2.5W DC, 500mA at 5V). The signal input connector is often a 3.5 mm jack plug (usually color-coded lime green per the PC 99 standard); RCA connectors are sometimes used, and a USB port may supply both signal and power (requiring additional circuitry, and only suitable for use with a computer). Battery-powered wireless Bluetooth speakers require no connections at all. Most computers have speakers of low power and quality built in; when external speakers are connected they disable the built-in speakers. Altec Lansing claims to have created the computer speaker market in 1990.
 
 Computer speakers range widely in quality and in price. Computer speakers sometimes packaged with computer systems are small, plastic, and have mediocre sound quality. Some computer speakers have equalization features such as bass and treble controls.
@@ -205,17 +205,17 @@ Some computer displays have rather basic speakers built-in. Laptop computers hav
 
 Instead of using a computer speaker for better sound, a computer can be connected to any external sound system, typically a high-power high-quality setup. [[12]](https://en.wikipedia.org/wiki/Computer_speakers)                                                                                                              
 
-* **Hydraulics**:
-![](http://3.bp.blogspot.com/-2OUPaH1Ahbk/T92xsSv8MLI/AAAAAAAAAEc/ug4JWJeBQNo/s1600/orig_hydraulics.jpg)
- [Fig : 13](http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html)
+* **Hydraulics**:<br>
+![](http://3.bp.blogspot.com/-2OUPaH1Ahbk/T92xsSv8MLI/AAAAAAAAAEc/ug4JWJeBQNo/s1600/orig_hydraulics.jpg)<br>
+Fig. 13 Hydraulics [[13]](http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html)<br>
 It is a mechanical function that operates through the force of liquid pressure 
 Hydraulics (from Greek: Υδραυλική) is a technology and applied science using engineering, chemistry, and other sciences involving the mechanical properties and use of liquids. At a very basic level, hydraulics is the liquid counterpart of pneumatics, which concerns gases. Fluid mechanics provides the theoretical foundation for hydraulics, which focuses on the applied engineering using the properties of fluids. In its fluid power applications, hydraulics is used for the generation, control, and transmission of power by the use of pressurized liquids. Hydraulic topics range through some parts of science and most of engineering modules, and cover concepts such as pipe flow, dam design, fluidics and fluid control circuitry. The principles of hydraulics are in use naturally in the human body within the vascular system and erectile tissue.Free surface hydraulics is the branch of hydraulics dealing with free surface flow, such as occurring in rivers, canals, lakes, estuaries and seas. Its sub-field open-channel flow studies the flow in open channels.
 
 The word "hydraulics" originates from the Greek word ὑδραυλικός (hydraulikos) which in turn originates from ὕδωρ (hydor, Greek for water) and αὐλός (aulos, meaning pipe). [[13]](https://en.wikipedia.org/wiki/Hydraulics)                                                                           
 
-* **Bluetooth Module HC-06**:
-![](http://www.robotistan.com/hc06-serial-port-bluetooth-module-12526-82-B.jpg)
- [Fig : 14](https://www.robotistan.com/hc06-serial-port-bluetooth-module)
+* **Bluetooth Module HC-06**:<br>
+![](http://www.robotistan.com/hc06-serial-port-bluetooth-module-12526-82-B.jpg)<br>
+Fig. 14 Bluetooth Module HC-06 [[14]](https://www.robotistan.com/hc06-serial-port-bluetooth-module)<br>
 A standard for the short-range wireless interconnection of electronic devices. And a bluetooh module is usually a hardware component that provides a wireless product to work with the computer
 The HC-06 is a class 2 slave Bluetooth module designed for transparent wireless serial communication. Once it is paired to a master Bluetooth device such as PC, smart phones and tablet, its operation becomes transparent to the user. All data received through the serial input is immediately transmitted over the air. When the module receives wireless data, it is sent out through the serial interface exactly at it is received. No user code specific to the Bluetooth module is needed at all in the user microcontroller program.
 
