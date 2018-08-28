@@ -1,6 +1,6 @@
 # >INTRODUCTION 
 
-In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles. Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the nation . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone.
+In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles.[[1]](https://en.wikipedia.org/wiki/Missile_vehicle) Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination.[[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development) For decades, missile toy have been popular playthings for children of all ages.[[3]](https://patents.google.com/patent/US6478648) These missile toys motivate and also create enthusiasm in the children to join army and serve the nation .[[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/) Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone [[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO).
 
 # >The existing solution to the problem 
 
@@ -291,3 +291,11 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 3.  [[3] : Launcher](https://www.instructables.com/member/XicoMBD/)
 4.  [[4] : Launcher 2](https://www.instructables.com/member/Amit_Jain/)
 5.  [[5] : Arduino UNO](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)
+
+* **Introduction Credits**
+
+* [[1]](https://en.wikipedia.org/wiki/Missile_vehicle)
+* [[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development)
+* [[3]](https://patents.google.com/patent/US6478648)
+* [[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/)
+* [[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO)
