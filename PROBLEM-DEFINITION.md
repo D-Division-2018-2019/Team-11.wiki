@@ -91,7 +91,7 @@
 ### possible.The budget of the bot should be about Rs 4000 and the weight
 ### of the bot shouldn't exceed 2.5kgs. The bot should have a service radius
 ### of about 10 mts and should have battery backup for 3hrs of work.It should
-### have dimensions 15cms in length and 10cms in width and should be completed 
+### have dimensions 15cms in length and 10cms in width and should be completed
 ### within a semester. The functionality of the missile launcher should be such
 ### that it should consecutively fire four rounds of cylindrical projectiles
 ### from ground to air  and  it should be manually loaded.The user should be  
