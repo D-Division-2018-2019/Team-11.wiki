@@ -16,6 +16,7 @@
 |6.  What should be the service radius?                                     |                                   |
 |7.  How long it should work?                                               |                                   |
 |8.  What should be the size of it?                                         |                                   |
+|9.  What is the time limit?                                                |                                   |
 |                                                                           |                                   |
 |9.  How should it fire?                                                    |                                   |
 |10. How many rounds should it fire?                                        |establish functions                |
@@ -62,9 +63,10 @@
 ## >CONSTRAINTS:
 * Cost less than 4000
 * Weight less than 2.5kg
-* service radius of about 10mts
+* Service radius of about 10mts
 * 3hrs of work hour
-* dimensions should be 15*10 cms
+* Dimensions should be 15*10 cms
+* Should be completed within a semester 
 
 ## >PROBLEM DEFINITION(V2):
 ### Design an attractive ,safe,easy to use missile launcher toy
@@ -73,7 +75,7 @@
 ### Rs 4000 and the weight of the bot shouldn't exceed 2.5kgs. The bot
 ### should have a service radius of about 10 mts and should have battery
 ### backup for 3hrs of work. It should have dimensions 15cms in length 
-### and 10cms in width.
+### and 10cms in width and should be completed within a semester.
 
 ## >FUNCTIONS:
 * Continuous four rounds of firing 
@@ -89,9 +91,9 @@
 ### possible.The budget of the bot should be about Rs 4000 and the weight
 ### of the bot shouldn't exceed 2.5kgs. The bot should have a service radius
 ### of about 10 mts and should have battery backup for 3hrs of work. It should
-### have dimensions 15cms in length and 10cms in width. The functionality of
-### the missile launcher should be such that it should consecutively fire four
-### rounds of cylindrical projectiles  from ground to air  and  it should be
-### manually loaded.The user should be able to steer the bot in all direction
-### and control it using a smartphone. On firing the missiles the bot should
-### make interactive sounds.
+### have dimensions 15cms in length and 10cms in width and should be completed 
+### within a semester. The functionality of the missile launcher should be such
+### that it should consecutively fire four rounds of cylindrical projectiles
+### from ground to air  and  it should be manually loaded.The user should be  
+### able to steer the bot in all direction and control it using a smartphone.
+### On firing the missiles the bot should make interactive sounds.
