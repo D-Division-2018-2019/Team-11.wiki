@@ -1,3 +1,7 @@
+### * **Designers** : Sushant Hegde,Tejas Anvekar,Shrinivas Deshpande,Ankit Shirurmath.
+### * **Clients**:    Sir Raghurajadi.
+### * **User**:       Kids above age group of 5
+
 # >MISSILE LAUNCHER
 ## >OBJECTIVES:
 * Attractive 
