@@ -111,29 +111,43 @@ credits:
 * **4WD Robot Chassis**:
  
 ![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/BE/A5/ff0c4948-1ef1-0619-9ca2-09ea035ed0e6.jpg)
-Fig : 
+Fig :01 
 
 4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
 
 * **Arduino UNO** : 
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
+Fig :02 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.                                                                 
 
 * **H-bridge motor driver**:
+![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)
+Fig:03
 An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.                                                  
 
 * **AA rechargeable batteries**:
+![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)
+Fig:04
 It is a standard size single cell cylindrical dry battery.                                                     
 
 * **PVC pipes**:
+![](http://kalsigroup.com/wp-content/uploads/PVC-Pipes.jpg)
+Fig :05
 A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.                           
 
 * **DC motors**:
+![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30259/original/2429889998/use_more_ish.jpg)
+Fig :06
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.                                                    
 
 * **Sunboard**:
+![](https://sc01.alicdn.com/kf/HTB1DwN1f.F7MKJjSZFLq6AMBVXar/Heat-Resistant-Glass-Fiber-Reinforced-Polymer-Grp.jpg_350x350.jpg)
+Fig :07
 Sunboard is a very strong, light, and easily cut sheet material used for the                                                             
 
 * **jumper wires**: 
+![](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+Fig :08
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering                                                                                                          
 
 * **Bread board** : 
@@ -169,3 +183,14 @@ A standard for the short-range wireless interconnection of electronic devices. A
 1. [How to make an Anti Aircraft Missile Launcher](https://www.youtube.com/watch?v=Q_Ezlmnb5m4&t=3s)
 
 2. [Smartphone Controlled Arduino 4WD Robot Car](https://www.youtube.com/watch?v=kewza7RyKMQ)
+
+* **Fig Reference**
+
+1. [Fig :01](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html)
+2. [Fig :02](https://store.arduino.cc/usa/arduino-uno-rev3)
+3. [Fig :03](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)
+4. [Fig :04](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)
+5. [Fig :05](http://kalsigroup.com/product-category/rigid-pvc-pipes/)
+6. [Fig :06](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)
+7. [Fig :07](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)
+8. [Fig :08](https://www.exploringarduino.com/parts/jumper-wires/)
