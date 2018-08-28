@@ -63,13 +63,11 @@ There are many and various other products in the current market. These toys are 
 * Fig. 2 **Rover body** <sup>[[2]](https://www.instructables.com/member/Open%20Green%20Energy/)</sup> <br>
 ![rover](https://cdn.instructables.com/FBU/BPXU/IPVH9K6D/FBUBPXUIPVH9K6D.LARGE.jpg)<br>
 * Fig. 3 **the launcher will launch cylindrical projectiles using the help of dc motors** <sup>[[3]](https://www.instructables.com/member/XicoMBD/)</sup><br>
-![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)
-[[3]](https://www.instructables.com/member/XicoMBD/)<br>
+![launcher](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg)<br>
 * Fig. 4 **lauching with the help of dc motors** <sup>[[4]](https://www.instructables.com/member/Amit_Jain/)</sup><br>
 ![launcher example2](https://cdn.instructables.com/FML/W4P4/IXAQ1FIS/FMLW4P4IXAQ1FIS.LARGE.jpg)
 <br>
-* Fig. 5 **Arduino uno helps us to build a more efficient bot** <sup>[[5]](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)</sup><br>
-![arduino uno](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)<br>
+
  
 * Dr P.S. Manoharan professor in electrical and electronics engineering, Thiagarajar College of Engineering, Madurai, and S. Naveen is a electronics hobbyist
 * https://electronicsforu.com/electronics-projects/smartphone-arduino-based-robot-car
@@ -289,7 +287,6 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 2.  [[2] : Rover Body](https://www.instructables.com/member/Open%20Green%20Energy/)
 3.  [[3] : Launcher](https://www.instructables.com/member/XicoMBD/)
 4.  [[4] : Launcher 2](https://www.instructables.com/member/Amit_Jain/)
-5.  [[5] : Arduino UNO](https://electronicsforu.com/wp-contents/uploads/2017/08/2-7-696x630.jpg)
 
 * **Introduction Credits**
 
