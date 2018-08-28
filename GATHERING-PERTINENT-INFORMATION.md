@@ -33,7 +33,7 @@ There are many and various other products in the current market. These toys are 
 |--|---------------------------------------------|-----------------------------------------------|-----|
 |01|4WD Robot Chassis                            |     basic frame work for the bot              |  -  |
 |02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |  -  |
-|03|H-bridge motor driver                        |       -----------------                       |  -  |
+|03|H-bridge motor driver                        |switches polarity of voltage applied to a load.|  -  |
 |04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|  -  |
 |05|Battery Holder for 6 AA batteries            |       -----------------                       |  -  |
 |06|4 x pvc pipes                                |       -----------------                       |  -  |
