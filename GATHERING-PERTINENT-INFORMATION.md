@@ -102,16 +102,45 @@ credits:
 |  |approximate Total                            | 4891           |    5742            |
                                             
 ## Details of the components
-* **4WD Robot Chassis**-  4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
-* **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.                                                                 
-* **H-bridge motor driver**- An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.                                                  
-* **AA rechargeable batteries**-It is a standard size single cell cylindrical dry battery.                                                     
-* **PVC pipes**- A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.                           
-* **DC motors**-  A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.                                                    
-* **Sunboard**-   Sunboard is a very strong, light, and easily cut sheet material used for the                                                             
-* **jumper wires**- Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering                                                                                                          
-* **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.                                                                       
-* **Conveyor belt**- It is a continuously-moving strip of rubber or metal which is used to turn gears                                                                                                              * **LED lights**- It is a two-lead semiconductor light source.                                                         
-* **Speakers**-It  is an electroacoustic transduce                                                                                                              
-* **Hydraulics**-It is a mechanical function that operates through the force of liquid pressure                                                                            
-* **Bluetooth Module HC-06**-A standard for the short-range wireless interconnection of electronic devices. And a bluetooh module is usually a hardware component that provides a wireless product to work with the computer
+
+* **4WD Robot Chassis**:  
+4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
+
+* **Arduino UNO** : 
+Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.                                                                 
+
+* **H-bridge motor driver**:
+An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.                                                  
+
+* **AA rechargeable batteries**:
+It is a standard size single cell cylindrical dry battery.                                                     
+
+* **PVC pipes**:
+A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.                           
+
+* **DC motors**:
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.                                                    
+
+* **Sunboard**:
+Sunboard is a very strong, light, and easily cut sheet material used for the                                                             
+
+* **jumper wires**: 
+Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering                                                                                                          
+
+* **Bread board** : 
+It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.                                                                       
+
+* **Conveyor belt**:
+ It is a continuously-moving strip of rubber or metal which is used to turn gears                                                                                                              
+
+* **LED lights**:
+It is a two-lead semiconductor light source.                                                         
+
+* **Speakers**:
+It  is an electroacoustic transduce                                                                                                              
+
+* **Hydraulics**:
+It is a mechanical function that operates through the force of liquid pressure                                                                            
+
+* **Bluetooth Module HC-06**:
+A standard for the short-range wireless interconnection of electronic devices. And a bluetooh module is usually a hardware component that provides a wireless product to work with the computer
