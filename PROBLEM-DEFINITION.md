@@ -1,6 +1,24 @@
 ### * **Designers** : Sushant Hegde,Tejas Anvekar,Shrinivas Deshpande,Ankit Shirurmath.
 ### * **Clients**:    Sir Raghurajadi.
-### * **User**:       Kids above age group of 5
+### * **User**:       Kids above age group of 5<br>
+
+|       Questions such as                                                   |This question helps the designer to|
+|---------------------------------------------------------------------------|-----------------------------------|
+|1.  Where will the toy be used?                                            |                                   |
+|2.  What should the toy do?                                                |Identify client's objective        |
+|3.  Who will use the toy?                                                  |                                   |
+|                                                                           |                                   |
+|4.  How much should it cost?                                               |                                   |
+|5.  How much should it weigh?                                              |Identify constraints               |
+|6.  What should be the service radius?                                     |                                   |
+|7.  How long it should work?                                               |                                   |
+|8.  What should be the size of it?                                         |                                   |
+|                                                                           |                                   |
+|9.  How should it fire?                                                    |                                   |
+|10. How many rounds should it fire?                                        |establish functions                |
+|11. How it should be reloaded?                                             |                                   |
+|12. How should it be controlled?                                           |                                   |
+|13. Should it be unidirectional or multi directional?                      |                                   |
 
 # >MISSILE LAUNCHER
 ## >OBJECTIVES:
