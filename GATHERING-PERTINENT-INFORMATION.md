@@ -90,7 +90,8 @@ credits:
 |10|wires                                        |30              |    30          |
 |11|bread board                                  |118             |    126         |
 |12|4 x wheel                                    |300             |    226         |   
-|13|conveyor belt                                |400             |    452         |                                |14|LED lights                                   |30              |    30          |   
+|13|conveyor belt                                |400             |    452         | 
+|14|LED lights                                   |30              |    30          |   
 |15|speakers                                     |20              |    20          |  
 |16|cylindrical projectile                       |-               |     -          | 
 |17|hydraulics                                   |500             |    650         |        
