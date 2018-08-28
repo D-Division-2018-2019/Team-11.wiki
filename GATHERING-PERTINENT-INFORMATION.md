@@ -147,5 +147,9 @@ A standard for the short-range wireless interconnection of electronic devices. A
  
 ## REFERENCE 
 
+* JOURNAL:
+Surbhi Verma (October 2016),Android App Controlled Bluetooth Robot,International Journal of Computer Applications (0975 – 8887),Volume 152 – No.9,
+
 * [How to make an Anti Aircraft Missile Launcher \YOUTUBE](https://www.youtube.com/watch?v=Q_Ezlmnb5m4&t=3s)
+
 * [Smartphone Controlled Arduino 4WD Robot Car\ YOUTUBE](https://www.youtube.com/watch?v=kewza7RyKMQ)
