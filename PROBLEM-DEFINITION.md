@@ -1,5 +1,5 @@
 ### * **Designers** : Sushant Hegde,Tejas Anvekar,Shrinivas Deshpande,Ankit Shirurmath.
-### * **Clients**:    Sir Raghurajadi.
+### * **Clients**:    Sir Raghuraj Adi.
 ### * **User**:       Kids above age group of 5<br>
 
 |       Questions such as                                                   |This question helps the designer to|
