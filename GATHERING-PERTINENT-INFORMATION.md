@@ -34,27 +34,27 @@ There are many and various other products in the current market. These toys are 
 ## Probable components and sub components
 <br> 
 
-|sn|      Components or parts used               |     Mechanism /working principle identified   |links|
-|--|---------------------------------------------|-----------------------------------------------|-----|
-|01|4WD Robot Chassis                            |     basic frame work for the bot              |  -  |
-|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |  -  |
-|03|H-bridge motor driver                        |switches polarity of voltage applied to a load.|  -  |
-|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|  -  |
-|05|Battery Holder for 6 AA batteries            |       -----------------                       |  -  |
-|06|4 x pvc pipes                                |       -----------------                       |  -  |
-|07|4 x dc motors                                |converts electrical energy into mechanical     |  -  |
-|08|Sunboard                                     |lightweight structural support                 |  -  |
-|09|Jumper wires                                 |conductive property                            |  -  |
-|10|Wires                                        |conductive property                            |  -  |
-|11|Bread board                                  |free circuit platform                          |  -  |
-|12|4 x wheel                                    |Mobility                                       |  -  |
-|13|LED lights                                   |electric energy to light                       |  -  |
-|14|Speakers                                     |electric energy to sound                       |  -  |
-|15|Cylindrical projectile                       |      -------------------                      |  -  |
-|16|Hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
-|17|Springs                                      |absorbs the vibration and release the tension  |  -  |                 
-|18|Rubber grips                                 |provides enough grip                           |  -  |
-|19|Bluetooth Module HC-06                       |provides wire-less control                     |  -  |
+|sn|      Components or parts used               |     Mechanism /working principle identified   |    links              |
+|--|---------------------------------------------|-----------------------------------------------|-----------------------|
+|01|4WD Robot Chassis                            |     basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
+|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
+|03|H-bridge motor driver                        |switches polarity of voltage applied to a load.|http://www.modularcircuits.com/blog/articles/h-bridge-secrets/h-bridges-the-basics/|
+|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|https://www.amazon.in/Duracell-Batteries-Rechargeable-Precharged-2400mAh/dp/B00FVXT3TK|
+|05|Battery Holder for 6 AA batteries            |       -----------------                       |https://www.amazon.in/s/?ie=UTF8&keywords=6+aa+cell+battery+holder&tag=googinhydr1-21&index=aps&hvadid=204947541313&hvpos=1t1&hvnetw=g&hvrand=18283357184753094404&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-11364552456&ref=pd_sl_819f53403f_b|
+|06|4 x pvc pipes                                |       -----------------                       |https://www.finolexpipes.com/Agriculture-LP/?utm_source=Google&utm_medium=Agri-Search&adgroup=47055857458&keyword=pvc%20pipes&gclid=EAIaIQobChMIsMnfjISQ3QIVBBSPCh3ZzQ8QEAAYASAAEgKUXPD_BwE|
+|07|4 x dc motors                                |converts electrical energy into mechanical     |https://www.amazon.in/s/?ie=UTF8&keywords=4+dc+motor&tag=googinhydr1-21&index=aps&hvadid=213876321816&hvpos=1t1&hvnetw=g&hvrand=7304682217350125393&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-329167110396&ref=pd_sl_8do1qhbzof_b|
+|08|Sunboard                                     |lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
+|09|Jumper wires                                 |conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|10|Wires                                        |conductive property                            |http://www.kei-ind.com/products-solution/|
+|11|Bread board                                  |free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+|12|4 x wheel                                    |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+|13|LED lights                                   |electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
+|14|Speakers                                     |electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
+|15|Cylindrical projectile                       |      -------------------                      |https://www.sciencedirect.com/science/article/pii/S0008622317310680|
+|16|Hydraulics                                   |uses pressurized fluid to power machinery      |https://en.wikipedia.org/wiki/Hydraulics|
+|17|Springs                                      |absorbs the vibration and release the tension  |https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|                 
+|18|Rubber grips                                 |provides enough grip                           |https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
+|19|Bluetooth Module HC-06                       |provides wire-less control                     |https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
 
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
