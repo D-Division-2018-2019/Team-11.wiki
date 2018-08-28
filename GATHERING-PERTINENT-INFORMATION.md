@@ -108,7 +108,11 @@ credits:
                                             
 ## Details of the components
 
-* **4WD Robot Chassis**:  
+* **4WD Robot Chassis**:
+ 
+![](https://img.staticbg.com/thumb/view/oaupload/banggood/images/BE/A5/ff0c4948-1ef1-0619-9ca2-09ea035ed0e6.jpg)
+Fig : 
+
 4WD Chassis is simple yet versatile robot chassis designed specifically for students and hobbyist. Featuring large size chassis plates cut from acrylic and designed with numerous holes and mounting points, providing plenty of space to carry a PCB board and any additional components.                                           
 
 * **Arduino UNO** : 
