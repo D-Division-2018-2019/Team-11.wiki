@@ -38,17 +38,17 @@ There are many and various other products in the current market. These toys are 
 |05|Battery Holder for 6 AA batteries            |       -----------------                       |  -  |
 |06|4 x pvc pipes                                |       -----------------                       |  -  |
 |07|4 x dc motors                                |converts electrical energy into mechanical     |  -  |
-|08|sunboard                                     |lightweight structural support                 |  -  |
-|09|jumper wires                                 |conductive property                            |  -  |
-|10|wires                                        |conductive property                            |  -  |
-|11|bread board                                  |free circuit platform                          |  -  |
+|08|Sunboard                                     |lightweight structural support                 |  -  |
+|09|Jumper wires                                 |conductive property                            |  -  |
+|10|Wires                                        |conductive property                            |  -  |
+|11|Bread board                                  |free circuit platform                          |  -  |
 |12|4 x wheel                                    |Mobility                                       |  -  |
 |13|LED lights                                   |electric energy to light                       |  -  |
-|14|speakers                                     |electric energy to sound                       |  -  |
-|15|cylindrical projectile                       |      -------------------                      |  -  |
-|16|hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
-|17|springs                                      |absorbs the vibration and release the tension  |  -  |                 
-|18|rubber grips                                 |provides enough grip                           |  -  |
+|14|Speakers                                     |electric energy to sound                       |  -  |
+|15|Cylindrical projectile                       |      -------------------                      |  -  |
+|16|Hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
+|17|Springs                                      |absorbs the vibration and release the tension  |  -  |                 
+|18|Rubber grips                                 |provides enough grip                           |  -  |
 |19|Bluetooth Module HC-06                       |provides wire-less control                     |  -  |
 
 ## Images:
@@ -85,21 +85,21 @@ credits:
 |05|Battery Holder for 6 AA batteries            |123             |    150         |                
 |06|4 x pvc pipes                                |86              |    103         |        
 |07|4 x dc motors                                |610             |    700         |        
-|08|sunboard                                     |500             |    555         |       
-|09|jumper wires                                 |30              |    30          |
-|10|wires                                        |30              |    30          |
-|11|bread board                                  |118             |    126         |
+|08|Sunboard                                     |500             |    555         |       
+|09|Jumper wires                                 |30              |    30          |
+|10|Wires                                        |30              |    30          |
+|11|Bread board                                  |118             |    126         |
 |12|4 x wheel                                    |300             |    226         |   
-|13|conveyor belt                                |400             |    452         | 
+|13|Conveyor belt                                |400             |    452         | 
 |14|LED lights                                   |30              |    30          |   
-|15|speakers                                     |20              |    20          |  
-|16|cylindrical projectile                       |-               |     -          | 
-|17|hydraulics                                   |500             |    650         |        
-|18|springs                                      |30              |    35          |         
-|19|rubber grips                                 |20              |    20          |             
+|15|Speakers                                     |20              |    20          |  
+|16|Cylindrical projectile                       |-               |     -          | 
+|17|Hydraulics                                   |500             |    650         |        
+|18|Springs                                      |30              |    35          |         
+|19|Rubber grips                                 |20              |    20          |             
 |20|Bluetooth Module HC-06                       |250             |    300         |
 |--|---------------------------------------------|----------------|----------------|          
-|  |approximate Total                            | 4891           |    5742        |
+|  |Approximate Total                            | 4891           |    5742        |
                                             
 ## Details of the components
 
