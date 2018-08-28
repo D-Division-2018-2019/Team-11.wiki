@@ -1,6 +1,6 @@
 ## >Case Study
 
-### * **Designers** : Sushant Hegde,Tejas Anvekar,Shrinivas Deshpande,Ankit Shirurmath.
+### * **Designers** : Sushant Hegde,Tejas Anvekar,Shrinivas Deshpande,Ankit Sirurmath.
 ### * **Clients**:    Sir Raghuraj Adi.
 ### * **User**:       Kids above age group of 5
 <br>
