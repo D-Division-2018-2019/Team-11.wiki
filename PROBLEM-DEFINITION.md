@@ -5,7 +5,20 @@
 * Easy to use
 * All terrain movable
 * Hit target as far as possible
-## PCC 
+
+## >Literature observation survey<br>
+
+|sn| Observation and from literature survey          |   Requirement                               |
+|--|-------------------------------------------------|---------------------------------------------|
+|01|The diameter of projectile should be as small as | 1 - 2 cms                                   | 
+|  |possible as kids are using it                    |                                             |
+|02|RPM of the motor                                 | maximum of 6v dc motor                      |
+|  |                                                 |                                             |
+|03|Type of locomotory part used to make it all      |use of conveyor belt and suspension          |
+|  |terrain movable                                  |                                             |
+
+ 
+## >PCC 
 <br>
  
 |Goals        |  looks  |  safe  |  easy to use  |  multi terrain  |  hit target  |  score|
