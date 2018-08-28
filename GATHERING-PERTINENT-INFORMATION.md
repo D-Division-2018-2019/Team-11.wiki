@@ -1,6 +1,6 @@
 # >INTRODUCTION 
 
-In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles.[[1]](https://en.wikipedia.org/wiki/Missile_vehicle) Kids are usual interested in military hardware.The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination.[[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development) For decades, missile toy have been popular playthings for children of all ages.[[3]](https://patents.google.com/patent/US6478648) These missile toys motivate and also create enthusiasm in the children to join army and serve the nation .[[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/) Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone [[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO).
+In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles <sup>[[1]](https://en.wikipedia.org/wiki/Missile_vehicle)</sup> . Kids are usual interested in military hardware . The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination <sup>[[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development)</sup> . For decades, missile toy have been popular playthings for children of all ages <sup>[[3]](https://patents.google.com/patent/US6478648)</sup> . These missile toys motivate and also create enthusiasm in the children to join army and serve the nation <sup>[[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/)</sup> . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone <sup>[[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO)</sup>.
 
 # >The existing solution to the problem 
 
@@ -294,8 +294,8 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 
 * **Introduction Credits**
 
-* [[1]](https://en.wikipedia.org/wiki/Missile_vehicle)
-* [[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development)
-* [[3]](https://patents.google.com/patent/US6478648)
-* [[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/)
-* [[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO)
+* [1] https://en.wikipedia.org/wiki/Missile_vehicle
+* [2] https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development
+* [3] https://patents.google.com/patent/US6478648
+* [4] https://imagin8ors.com/joy-of-learning/tag/joyoflearning/
+* [5] https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO
