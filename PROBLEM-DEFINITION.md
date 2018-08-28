@@ -28,7 +28,7 @@
 * All terrain movable
 * Hit target as far as possible
 
-## >Literature observation survey<br>
+## >Basic research and customer interaction<br>
 
 |sn| Observation and from literature survey          |   Requirement                               |
 |--|-------------------------------------------------|---------------------------------------------|
