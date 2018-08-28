@@ -4,12 +4,11 @@ In the military, vehicles such as trucks or tractor units are being used to laun
 
 # >The existing solution to the problem 
 
+Fig. [[1.1]](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<sup>>Credits :Hammacher Schlemmer</sup>. 
+       
 ![](https://digital.hammacher.com/Items/83845/83845_1000x1000.jpg)
 <br>
-There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.These toys don't have the ability to lunch the multiple projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable. 
- 
->Credits :Hammacher Schlemmer
-* (https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)       
+There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.These toys don't have the ability to lunch the multiple projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable 
 
 # >DIY projects on Missile launcher
 
@@ -252,7 +251,8 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 
 * **Figure Links**
 
-01. [Fig :01 // 4WD Robot Chassis](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html)
+01. [Fig :01 // 4WD Robot Chassis](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html)<br>
+    [Fig :1.1 // RC Rapid Fire Rocket Launcher](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)
 02. [Fig :02 // Arduino UNO](https://store.arduino.cc/usa/arduino-uno-rev3)
 03. [Fig :03 // H-bridge motor driver](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)
 04. [Fig :04 // AA rechargeable batteries](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)
