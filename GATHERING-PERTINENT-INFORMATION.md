@@ -150,22 +150,34 @@ Sunboard is a very strong, light, and easily cut sheet material used for the
 Fig :08
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering                                                                                                          
 
-* **Bread board** : 
+* **Bread board** :
+![](https://cdn-shop.adafruit.com/970x728/64-00.jpg) 
+Fig :09
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.                                                                       
 
 * **Conveyor belt**:
+![](https://www.majju.com/wp-content/uploads/2018/05/EW-TC09-CRAWLER-SMART-CAR-CHASSIS-CONVEYOR-BELT-CHAIN-PLASTIC-PAIR.jpg)
+Fig : 10
  It is a continuously-moving strip of rubber or metal which is used to turn gears                                                                                                              
 
 * **LED lights**:
+![](https://activedark.files.wordpress.com/2012/10/led-lights-4.jpg?w=640)
+Fig : 11
 It is a two-lead semiconductor light source.                                                         
 
 * **Speakers**:
+![](https://i0.wp.com/absolutegizmos.com/wp-content/uploads/2018/02/SoundBot-SB572-9.jpg?resize=300%2C200&ssl=1)
+Fig : 12
 It  is an electroacoustic transduce                                                                                                              
 
 * **Hydraulics**:
+![](http://3.bp.blogspot.com/-2OUPaH1Ahbk/T92xsSv8MLI/AAAAAAAAAEc/ug4JWJeBQNo/s1600/orig_hydraulics.jpg)
+Fig : 13
 It is a mechanical function that operates through the force of liquid pressure                                                                            
 
 * **Bluetooth Module HC-06**:
+![](http://www.robotistan.com/hc06-serial-port-bluetooth-module-12526-82-B.jpg)
+Fig : 14
 A standard for the short-range wireless interconnection of electronic devices. And a bluetooh module is usually a hardware component that provides a wireless product to work with the computer
  
 ## REFERENCE 
@@ -194,3 +206,9 @@ A standard for the short-range wireless interconnection of electronic devices. A
 6. [Fig :06](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)
 7. [Fig :07](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)
 8. [Fig :08](https://www.exploringarduino.com/parts/jumper-wires/)
+9. [Fig :09](https://www.adafruit.com/product/64)
+10. [Fig : 10](https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/)
+11. [Fig : 11](https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/)
+12. [Fig : 12](https://absolutegizmos.com/soundbot-sb572-review/)
+13. [Fig : 13](http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html)
+14. [Fig : 14](https://www.robotistan.com/hc06-serial-port-bluetooth-module)
