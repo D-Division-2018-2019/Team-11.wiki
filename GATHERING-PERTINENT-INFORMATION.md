@@ -43,14 +43,13 @@ There are many and various other products in the current market. These toys are 
 |10|wires                                        |conductive property                            |  -  |
 |11|bread board                                  |free circuit platform                          |  -  |
 |12|4 x wheel                                    |Mobility                                       |  -  |
-|13|crank shaft                                  |converts linear into rotational movement       |  -  |
-|14|LED lights                                   |electric energy to light                       |  -  |
-|15|speakers                                     |electric energy to sound                       |  -  |
-|16|cylindrical projectile                       |      -------------------                      |  -  |
-|17|hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
-|18|springs                                      |absorbs the vibration and release the tension  |  -  |                 
-|19|rubber grips                                 |provides enough grip                           |  -  |
-|20|Bluetooth Module HC-06                       |provides wire-less control                     |  -  |
+|13|LED lights                                   |electric energy to light                       |  -  |
+|14|speakers                                     |electric energy to sound                       |  -  |
+|15|cylindrical projectile                       |      -------------------                      |  -  |
+|16|hydraulics                                   |uses pressurized fluid to power machinery      |  -  |
+|17|springs                                      |absorbs the vibration and release the tension  |  -  |                 
+|18|rubber grips                                 |provides enough grip                           |  -  |
+|19|Bluetooth Module HC-06                       |provides wire-less control                     |  -  |
 
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
@@ -91,7 +90,7 @@ credits:
 |10|wires                                        |30              |    30          |
 |11|bread board                                  |118             |    126         |
 |12|4 x wheel                                    |300             |    226         |   
-|13|conveyor belt                                |400             |    452         |                                   |14|LED lights                                   |30              |    30          |   
+|13|conveyor belt                                |400             |    452         |                                |14|LED lights                                   |30              |    30          |   
 |15|speakers                                     |20              |    20          |  
 |16|cylindrical projectile                       |-               |     -          | 
 |17|hydraulics                                   |500             |    650         |        
@@ -99,7 +98,7 @@ credits:
 |19|rubber grips                                 |20              |    20          |             
 |20|Bluetooth Module HC-06                       |250             |    300         |
 |--|---------------------------------------------|----------------|----------------|          
-|  |approximate Total                            | 4891           |    5742            |
+|  |approximate Total                            | 4891           |    5742        |
                                             
 ## Details of the components
 
