@@ -260,7 +260,9 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 
 2. [Smartphone Controlled Arduino 4WD Robot Car](https://www.youtube.com/watch?v=kewza7RyKMQ)
 
-* **Figure Links**
+* **Links**<br>
+
+
 [01].  https://en.wikipedia.org/wiki/Missile_vehicle<br>
 [02].  https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
 [03].  https://patents.google.com/patent/US6478648<br>
