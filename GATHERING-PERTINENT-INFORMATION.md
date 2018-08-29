@@ -3,7 +3,7 @@
 In the military, vehicles such as trucks or tractor units are being used to launch missiles. Such a vehicle may transport one or multiple missiles <sup>[[1]](https://en.wikipedia.org/wiki/Missile_vehicle)</sup> . Kids are usual interested in military hardware . The use of toys can help children learn many different skills such as Development of fine and gross motor skills, nurturing their creativity and imagination <sup>[[2]](https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development)</sup> . For decades, missile toy have been popular playthings for children of all ages <sup>[[3]](https://patents.google.com/patent/US6478648)</sup> . These missile toys motivate and also create enthusiasm in the children to join army and serve the nation <sup>[[4]](https://imagin8ors.com/joy-of-learning/tag/joyoflearning/)</sup> . Having a product that suits the market will have a huge potential. It is basically a toy that moves and launches a projectile using a smartphone <sup>[[5]](https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO)</sup>.
 
 # >The existing solution to the problem 
-There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.These toys don't have the ability to lunch the multiple projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable <br>
+There are many and various other products in the current market. These toys are less efficient and of low quality. These toys are specific to one type of land surface. These toys don't ensure safety for the age group they serve the propose for.These toys don't have the ability to lunch the multiple projectile consecutively hence making them tiring and boring. These toys don't have a user friendly interface making the toy less controllable <br><sup>[[5.1]](https://www.instructables.com/id/Smartphone-Controlled-Arduino-Rover/)</sup>
 
 Fig. [[6]](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<sup>>Hammacher Schlemmer</sup>. 
        
@@ -261,43 +261,44 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 2. [Smartphone Controlled Arduino 4WD Robot Car](https://www.youtube.com/watch?v=kewza7RyKMQ)
 
 * **Figure Links**
-[01]. https://en.wikipedia.org/wiki/Missile_vehicle<br>
-[02]. https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
-[03]. https://patents.google.com/patent/US6478648<br>
-[04]. https://imagin8ors.com/joy-of-learning/tag/joyoflearning/<br>
-[05]. https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO<br>
-[06]. https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<br>
-[07]. https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup><br>
-[08]. http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<sup>>trossenrobotics</sup><br>
-[09]. https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
-[10]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
-[11]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
-[12]. https://www.instructables.com/member/XicoMBD/<br>
-[13]. https://www.instructables.com/member/Amit_Jain/<br>
-[14]. https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html<br>
-[15]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
-[16]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
-[17]. https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html<br>
-[18]. https://en.wikipedia.org/wiki/H_bridge<br>
-[19]. https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html<br>
-[20]. https://en.wikipedia.org/wiki/AA_battery<br>
-[21]. http://kalsigroup.com/product-category/rigid-pvc-pipes/<br>
-[22]. https://en.wikipedia.org/wiki/Polyvinyl_chloride<br>
-[23]. https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html<br>
-[24]. https://en.wikipedia.org/wiki/DC_motor<br>
-[25]. https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html<br>
-[26]. http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/<br>
-[27]. https://www.exploringarduino.com/parts/jumper-wires/<br>
-[28]. https://en.wikipedia.org/wiki/Jump_wire<br>
-[29]. https://www.adafruit.com/product/64<br>
-[30]. https://en.wikipedia.org/wiki/Breadboard<br>
-[31]. https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/<br>
-[32]. https://en.wikipedia.org/wiki/Conveyor_belt<br>
-[33]. https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/<br>
-[34]. https://en.wikipedia.org/wiki/Light-emitting_diode<br>
-[35]. https://absolutegizmos.com/soundbot-sb572-review/<br>
-[36]. https://en.wikipedia.org/wiki/Computer_speakers<br>
-[37]. http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html<br>
-[38]. https://en.wikipedia.org/wiki/Hydraulics<br>
-[39]. https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
-[40]. https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
+[01].  https://en.wikipedia.org/wiki/Missile_vehicle<br>
+[02].  https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
+[03].  https://patents.google.com/patent/US6478648<br>
+[04].  https://imagin8ors.com/joy-of-learning/tag/joyoflearning/<br>
+[05].  https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO<br>
+[5.1]. https://www.instructables.com/id/Smartphone-Controlled-Arduino-Rover/<br>
+[06].  https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<br>
+[07].  https://www.youtube.com/watch?v=vHqRgoLPb_E<br>
+[08].  http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18<br>
+[09].  https://www.youtube.com/watch?v=uXTlPiIhvzw)<br>
+[10].  https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[11].  https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[12].  https://www.instructables.com/member/XicoMBD/<br>
+[13].  https://www.instructables.com/member/Amit_Jain/<br>
+[14].  https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html<br>
+[15].  https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[16].  https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[17].  https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html<br>
+[18].  https://en.wikipedia.org/wiki/H_bridge<br>
+[19].  https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html<br>
+[20].  https://en.wikipedia.org/wiki/AA_battery<br>
+[21].  http://kalsigroup.com/product-category/rigid-pvc-pipes/<br>
+[22].  https://en.wikipedia.org/wiki/Polyvinyl_chloride<br>
+[23].  https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html<br>
+[24].  https://en.wikipedia.org/wiki/DC_motor<br>
+[25].  https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html<br>
+[26].  http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/<br>
+[27].  https://www.exploringarduino.com/parts/jumper-wires/<br>
+[28].  https://en.wikipedia.org/wiki/Jump_wire<br>
+[29].  https://www.adafruit.com/product/64<br>
+[30].  https://en.wikipedia.org/wiki/Breadboard<br>
+[31].  https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/<br>
+[32].  https://en.wikipedia.org/wiki/Conveyor_belt<br>
+[33].  https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/<br>
+[34].  https://en.wikipedia.org/wiki/Light-emitting_diode<br>
+[35].  https://absolutegizmos.com/soundbot-sb572-review/<br>
+[36].  https://en.wikipedia.org/wiki/Computer_speakers<br>
+[37].  http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html<br>
+[38].  https://en.wikipedia.org/wiki/Hydraulics<br>
+[39].  https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
+[40].  https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
