@@ -196,16 +196,80 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)<br>
 Fig. 02 Arduino UNO [[15]](https://store.arduino.cc/usa/arduino-uno-rev3)<br> 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
-Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics <sup>[[16]](https://store.arduino.cc/usa/arduino-uno-rev3)</sup>.                                                                 
+Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics <sup>[[16]](https://store.arduino.cc/usa/arduino-uno-rev3)</sup><br>
 
-* **H-bridge motor driver**:<br>
-![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)<br>
-Fig. 03 H-bridge motor driver [[17]](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)<br>
+* **DC Motors**:    
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
+
+DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications <sup>[[24]](https://en.wikipedia.org/wiki/DC_motor)</sup>. 
+![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30259/original/2429889998/use_more_ish.jpg)<br>
+Fig. DC Motor [[23]](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)<br>
+
+1. **Brushed DC Motors**:
+Brushed DC motors are the most common type of motor. These motors can be found in everything from hand-held fans and cordless drills, to cell phone buzzers and steel mills. These motors are used to power cars and trains, and not just the toy ones!
+Advantages:
+* Inexpensive
+* Lightweight
+* Reasonably Efficient
+* Good low-speed torque<sup>[[71]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>
+![](https://cdn-learn.adafruit.com/assets/assets/000/016/664/medium640/components_IMG_4857.jpg?1400434950)<br>
+Fig. Brushed DC Motor<sup>[[72]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>
+2. **Brushless DC Motors**:
+Brushless DC  Motors are mechanically simpler than brushed motors. They replace the brushes and associated sparks and noise with electronic commutation . These quiet motors can be found in computer fans and disk drives, as well as in quadcopters, electric vehicles and high-precision servomechanisms.
+Advantages:
+* Quiet
+* Efficient<sup>[[73]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>
+![](https://cdn-learn.adafruit.com/assets/assets/000/016/668/medium640/components_IMG_4853.jpg?1400435182)<br>
+Fig. Brushless DC motors<sup>[[74]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br> 
+ 
+3.**Stepper Motors**:
+Stepper motors are DC motors that move in discrete steps. They are prized for their precise speed control and their repeatable positioning ability. Stepper motors can be found in all sorts of applications ranging from clocks to robots and CNC machines.
+Advantages:
+* Precise repeatable positioning
+* Precise speed control
+* Excellent low-speed torque
+* Excellent 'holding torque' to maintain position<sup>[[75]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>     
+![](https://cdn-learn.adafruit.com/assets/assets/000/016/673/medium640/components_IMG_4810_crop.jpg?1400435459)<br>                                              
+Fig. Stepper Motors<sup>[[76]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>  
+
+4. **Servo Motors**:
+The most common and economical type of servo motor in the hobbyist world is the RC Servo. Most RC servos provide position control over an approximately 180 degree range. They do not provide speed control or continuous rotation. Inside, an RC servo typically consists of a brushed DC motor with a gear train and a built-in H-Bridge motor driver. A potentiometer attached to the shaft provides position feedback to the control circuit. 
+Advantages:
+* Low cost - (RC Servos) Smaller sized servos can be purchased for just a few dollars.
+* Variety - There is a wide range of sizes and torque ratings
+* Simple to control - using logic level pulses from a microcontroller or a dedicated servo controller<sup>[[77]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>
+Fig. Servo motors<sup>[[78]](https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors)</sup><br>
+                                                 
+* **Motor driver**:<br>
+1. **H bridge** :
 An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.
 
-Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges <sup>[[18]](https://en.wikipedia.org/wiki/H_bridge)</sup>.                                                 
+Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges <sup>[[18]](https://en.wikipedia.org/wiki/H_bridge)</sup>. 
+![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)<br>    
+Fig. 03 H-bridge motor driver [[17]](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)<br> 
 
-* **AA rechargeable batteries**:<br>
+2. **Sabertooth Motor Driver 12A**:
+A high power motor driver that can sustain up to 12A. This driver can be used in industrial applications as well as some of the models can sustain up to 30A of current. It is a synchronous regenerative drive with ultrasonic switching capability.<sup>[[64]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
+
+![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-8-768x626.jpg)<br>   
+Fig. Sabertooth Motor Driver<sup>[[65]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
+
+3.**Arduino Motor Shield R3**:    
+The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.<sup>[[66]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
+
+![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-9-610x478.jpg)<br>  
+Fig. Arduino Motor Shield R3<sup>[[67]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br> 
+
+4. **SainSmart L298N Dual H Bridge  Motor Driver**:
+It can drive both stepper and DC motors and can sustain a peak current of 5A. The device has a maximum power consumption of 20W at 75 degrees celsius.<sup>[[68]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
+![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-5.jpg)<br> 
+fig.<sup>[[69]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br> 
+
+5. **Arduino Stepper Motor Shield**:
+The dealer has added improvements to the original Adafruit design such better connectors and extra capacitors for noise filtration. Overall a decent buy for any beginner.<sup>[[70]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
+Fig. Arduino Stepper Motor Shield<sup>[[71]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
+
+ * **AA rechargeable batteries**:<br>
 ![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)<br>
  Fig. 04 AA rechargeable batteries [[19]](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)<br>
 It is a standard size single cell cylindrical dry battery.The AA battery—also called a double A or Mignon (French for "dainty") battery—is a standard size single cell cylindrical dry battery. The IEC 60086 system calls it size R6, and ANSIC18 calls it size 15. Historically, it is known as SP7 (Standard Power 7) or HP7 (High Power 7) in official documentation the United Kingdom, though it is colloquially known as a "double A battery".
@@ -222,13 +286,6 @@ A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination mat
 PVC comes in two basic forms: rigid (sometimes abbreviated as RPVC) and flexible. The rigid form of PVC is used in construction for pipe and in profile applications such as doors and windows. It is also used in making bottles, non-food packaging, and cards (such as bank or membership cards). It can be made softer and more flexible by the addition of plasticizers, the most widely used being phthalates. In this form, it is also used in plumbing, electrical cable insulation, imitation leather, flooring, signage, phonograph records, inflatable products, and many applications where it replaces rubber. With cotton or linen, it is used to make canvas <sup>[[22]](https://en.wikipedia.org/wiki/Polyvinyl_chloride)</sup>.
 
 Pure polyvinyl chloride is a white, brittle solid. It is insoluble in alcohol but slightly soluble in tetrahydrofuran.                           
-
-* **DC motors**:<br>
-![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30259/original/2429889998/use_more_ish.jpg)<br>
-Fig. 06 DC Motor [[23]](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)<br>
-A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
-
-DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications <sup>[[24]](https://en.wikipedia.org/wiki/DC_motor)</sup>.                                                    
 
 * **Sunboard**:<br>
 ![](https://sc01.alicdn.com/kf/HTB1DwN1f.F7MKJjSZFLq6AMBVXar/Heat-Resistant-Glass-Fiber-Reinforced-Polymer-Grp.jpg_350x350.jpg)<br>
@@ -395,4 +452,19 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [61].  https://www.aliexpress.com/item/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size/32829632294.html<br>
 [62].  https://en.wikipedia.org/wiki/Hexapod_(robotics)<br>
 [63].  http://www.dailymail.co.uk/sciencetech/article-2883519/Meet-Hector-robotic-BUG-Mechanical-stick-insect-scales-obstacles-used-explore-alien-planets.html<br>
-[64].  
+[64].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[65].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[66].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[67].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[68].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[69].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[70].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[71].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[72].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[73].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[74].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[75].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[76].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[77].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[78].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[79].  
