@@ -13,8 +13,8 @@ Fig. [[1.2]](https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup>
 
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
 <br>
-Fig. [[1.3]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<sup>>trossenrobotics</sup><br>
-![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
+Fig. [[1.3]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<br><sup>>trossenrobotics</sup><br>
+![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)<br>
 
 
 
