@@ -249,49 +249,49 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 
 * **Figure Links**
 
-01. [Fig :01 // 4WD Robot Chassis](https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html)<br>
+[01]. https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html<br>
     [Fig :1.1 // RC Rapid Fire Rocket Launcher](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)
-02. [Fig :02 // Arduino UNO](https://store.arduino.cc/usa/arduino-uno-rev3)
-03. [Fig :03 // H-bridge motor driver](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)
-04. [Fig :04 // AA rechargeable batteries](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)
-05. [Fig :05 // PVC pipes](http://kalsigroup.com/product-category/rigid-pvc-pipes/)
-06. [Fig :06 // DC motors](https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html)
-07. [Fig :07 // Sunboard](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)
-08. [Fig :08 // jumper wires](https://www.exploringarduino.com/parts/jumper-wires/)
-09. [Fig :09 // Bread board](https://www.adafruit.com/product/64)
-10. [Fig : 10 // Conveyor belt](https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/)
-11. [Fig : 11 // LED lights](https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/)
-12. [Fig : 12 // Speakers](https://absolutegizmos.com/soundbot-sb572-review/)
-13. [Fig : 13 // Hydraulics](http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html)
-14. [Fig : 14 // Bluetooth Module HC-06](https://www.robotistan.com/hc06-serial-port-bluetooth-module)
+[02]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[03]. https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html<br>
+[04]. https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html<br>
+[05]. http://kalsigroup.com/product-category/rigid-pvc-pipes/<br>
+[06]. https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html<br>
+[07]. https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html<br>
+[08]. https://www.exploringarduino.com/parts/jumper-wires/<br>
+[09]. https://www.adafruit.com/product/64<br>
+[10]. https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/<br>
+[11]. https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/<br>
+[12]. https://absolutegizmos.com/soundbot-sb572-review/<br>
+[13]. http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html<br>
+[14]. https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
 
 * **Description Links**
 
-01. [[02] : Arduino UNO](https://store.arduino.cc/usa/arduino-uno-rev3)
-02. [[03] : H Bridge](https://en.wikipedia.org/wiki/H_bridge)
-03. [[04] : AA Battery](https://en.wikipedia.org/wiki/AA_battery)
-04. [[05] : PVC Pipes](https://en.wikipedia.org/wiki/Polyvinyl_chloride)
-05. [[06] : DC Motor](https://en.wikipedia.org/wiki/DC_motor)
-06. [[07] : Sunboard](http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/)
-07. [[08] : Jump wire](https://en.wikipedia.org/wiki/Jump_wire)
-08. [[09] : Bread Board](https://en.wikipedia.org/wiki/Breadboard)
-09. [[10] : Conveyor Belt](https://en.wikipedia.org/wiki/Conveyor_belt)
-10. [[11] : LED Lights](https://en.wikipedia.org/wiki/Light-emitting_diode)
-11. [[12] : Speakers](https://en.wikipedia.org/wiki/Computer_speakers)
-12. [[13] : Hydraulics](https://en.wikipedia.org/wiki/Hydraulics) 
-13. [[14] : Bluetooth Module HC-06](https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471)
+[02]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[03]. https://en.wikipedia.org/wiki/H_bridge<br>
+[04]. https://en.wikipedia.org/wiki/AA_battery<br>
+[05]. https://en.wikipedia.org/wiki/Polyvinyl_chloride<br>
+[06]. https://en.wikipedia.org/wiki/DC_motor<br>
+[07]. http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/<br>
+[08]. https://en.wikipedia.org/wiki/Jump_wire<br>
+[09]. https://en.wikipedia.org/wiki/Breadboard<br>
+[10]. https://en.wikipedia.org/wiki/Conveyor_belt<br>
+[11]. https://en.wikipedia.org/wiki/Light-emitting_diode<br>
+[12]. https://en.wikipedia.org/wiki/Computer_speakers<br>
+[13]. https://en.wikipedia.org/wiki/Hydraulics<br>
+[14]. https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
 
 * **Image Credit Links**
 
-1.  [[1] : Components for the rover](https://www.instructables.com/member/Open%20Green%20Energy/)
-2.  [[2] : Rover Body](https://www.instructables.com/member/Open%20Green%20Energy/)
-3.  [[3] : Launcher](https://www.instructables.com/member/XicoMBD/)
-4.  [[4] : Launcher 2](https://www.instructables.com/member/Amit_Jain/)
+[1]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[2]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[3]. https://www.instructables.com/member/XicoMBD/<br>
+[4]. https://www.instructables.com/member/Amit_Jain/<br>
 
 * **Introduction Credits**
 
-* [1] https://en.wikipedia.org/wiki/Missile_vehicle
-* [2] https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development
-* [3] https://patents.google.com/patent/US6478648
-* [4] https://imagin8ors.com/joy-of-learning/tag/joyoflearning/
-* [5] https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO
+[1]. https://en.wikipedia.org/wiki/Missile_vehicle<br>
+[2]. https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
+[3]. https://patents.google.com/patent/US6478648<br>
+[4]. https://imagin8ors.com/joy-of-learning/tag/joyoflearning/<br>
+[5]. https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO<br>
