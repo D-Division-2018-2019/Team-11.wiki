@@ -17,7 +17,7 @@ Fig. [[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 <br>
 
-Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup>
+Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 ![](https://i.ytimg.com/vi/uXTlPiIhvzw/maxresdefault.jpg)
 
 
@@ -261,50 +261,43 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 2. [Smartphone Controlled Arduino 4WD Robot Car](https://www.youtube.com/watch?v=kewza7RyKMQ)
 
 * **Figure Links**
-
-[01]. https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html<br>
-    [Fig :1.1 // RC Rapid Fire Rocket Launcher](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)
-[02]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
-[03]. https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html<br>
-[04]. https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html<br>
-[05]. http://kalsigroup.com/product-category/rigid-pvc-pipes/<br>
-[06]. https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html<br>
-[07]. https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html<br>
-[08]. https://www.exploringarduino.com/parts/jumper-wires/<br>
-[09]. https://www.adafruit.com/product/64<br>
-[10]. https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/<br>
-[11]. https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/<br>
-[12]. https://absolutegizmos.com/soundbot-sb572-review/<br>
-[13]. http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html<br>
-[14]. https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
-
-* **Description Links**
-
-[02]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
-[03]. https://en.wikipedia.org/wiki/H_bridge<br>
-[04]. https://en.wikipedia.org/wiki/AA_battery<br>
-[05]. https://en.wikipedia.org/wiki/Polyvinyl_chloride<br>
-[06]. https://en.wikipedia.org/wiki/DC_motor<br>
-[07]. http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/<br>
-[08]. https://en.wikipedia.org/wiki/Jump_wire<br>
-[09]. https://en.wikipedia.org/wiki/Breadboard<br>
-[10]. https://en.wikipedia.org/wiki/Conveyor_belt<br>
-[11]. https://en.wikipedia.org/wiki/Light-emitting_diode<br>
-[12]. https://en.wikipedia.org/wiki/Computer_speakers<br>
-[13]. https://en.wikipedia.org/wiki/Hydraulics<br>
-[14]. https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
-
-* **Image Credit Links**
-
-[1]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
-[2]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
-[3]. https://www.instructables.com/member/XicoMBD/<br>
-[4]. https://www.instructables.com/member/Amit_Jain/<br>
-
-* **Introduction Credits**
-
-[1]. https://en.wikipedia.org/wiki/Missile_vehicle<br>
-[2]. https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
-[3]. https://patents.google.com/patent/US6478648<br>
-[4]. https://imagin8ors.com/joy-of-learning/tag/joyoflearning/<br>
-[5]. https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO<br>
+[01]. https://en.wikipedia.org/wiki/Missile_vehicle<br>
+[02]. https://wehavekids.com/parenting/How-Toys-Impact-Childrens-Development<br>
+[03]. https://patents.google.com/patent/US6478648<br>
+[04]. https://imagin8ors.com/joy-of-learning/tag/joyoflearning/<br>
+[05]. https://www.amazon.com/LOVENSE-Hush-Powerful-Vibrating-1-5inch/dp/B01FVTA9BO<br>
+[06]. https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<br>
+[07]. https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup><br>
+[08]. http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<sup>>trossenrobotics</sup><br>
+[09]. https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
+[10]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[11]. https://www.instructables.com/member/Open%20Green%20Energy/<br>
+[12]. https://www.instructables.com/member/XicoMBD/<br>
+[13]. https://www.instructables.com/member/Amit_Jain/<br>
+[14]. https://www.banggood.in/4WD-Smart-Robot-Car-Chassis-Kits-With-Strong-Magneto-Speed-Encoder-p-917007.html<br>
+[15]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[16]. https://store.arduino.cc/usa/arduino-uno-rev3<br>
+[17]. https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html<br>
+[18]. https://en.wikipedia.org/wiki/H_bridge<br>
+[19]. https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html<br>
+[20]. https://en.wikipedia.org/wiki/AA_battery<br>
+[21]. http://kalsigroup.com/product-category/rigid-pvc-pipes/<br>
+[22]. https://en.wikipedia.org/wiki/Polyvinyl_chloride<br>
+[23]. https://www.motiondynamics.com.au/unite-my8216-200w-12v-or-24v-dc-motor-3200-rpm.html<br>
+[24]. https://en.wikipedia.org/wiki/DC_motor<br>
+[25]. https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html<br>
+[26]. http://www.amitoje.com/what-is-sun-board-foam-board-used-printing/<br>
+[27]. https://www.exploringarduino.com/parts/jumper-wires/<br>
+[28]. https://en.wikipedia.org/wiki/Jump_wire<br>
+[29]. https://www.adafruit.com/product/64<br>
+[30]. https://en.wikipedia.org/wiki/Breadboard<br>
+[31]. https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/<br>
+[32]. https://en.wikipedia.org/wiki/Conveyor_belt<br>
+[33]. https://activedark.com/2012/10/25/fun-facts-what-are-l-e-d-lights/<br>
+[34]. https://en.wikipedia.org/wiki/Light-emitting_diode<br>
+[35]. https://absolutegizmos.com/soundbot-sb572-review/<br>
+[36]. https://en.wikipedia.org/wiki/Computer_speakers<br>
+[37]. http://crazyengineeringksd.blogspot.com/2012/06/v-behaviorurldefaultvmlo.html<br>
+[38]. https://en.wikipedia.org/wiki/Hydraulics<br>
+[39]. https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
+[40]. https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
