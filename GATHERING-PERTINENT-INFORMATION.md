@@ -20,6 +20,10 @@ Fig. [[6]](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<sup>
 Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 ![](https://i.ytimg.com/vi/uXTlPiIhvzw/maxresdefault.jpg)<br>
 
+Gun powder launched:
+This system uses the energy due to the gun powder explosion. we studied many principles of explosion related to firing, all of which led to the generation of heat and gas in a confined space. Gun barrels must be constructed with enough inherent strength to withstand the pressures developed by propellant heat and gas. Additionally, most gun launchers are characteristically large and heavy since the reactive force of the initial impulse is largely absorbed by the launcher in conjunction with its recoil/counter-recoil system.A gun barrel is normally thickest at the powder chamber where the greatest pressure effects occur. The gun barrel then tapers in thickness proportional to the pressures exerted by the propellant. To gain an appreciation of the basic principles involved in gun design,Gun strength must exceed the powder pressure at every point by an amount that will provide a sufficient margin of safety. The pressure curve shows pressure beginning at a value well above zero. This indicates the pressure build-up that occurs after the propelling charge begins to burn but before the projectile begins to move.[[42]](https://fas.org/man/dod-101/navy/docs/fun/part17.htm)
+
+
 Fig. [[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup><br>
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
 <br>
