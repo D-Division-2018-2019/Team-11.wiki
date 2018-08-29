@@ -7,7 +7,8 @@ There are many and various other products in the current market. These toys are 
 
 ## >Launching
  
-* Spring
+* **Spring Launcher**:
+The spring launcher uses the concept of potential energy to launch any projectile.The projectile is placed on a piston which is attached to a spring. When the spring is compressed the potential force is stored in those spring. On release the potential energy is converted into kinetic energy and that force is transferred onto the projectile. Which flings the projectile to some distances.[[41]](https://en.wikipedia.org/wiki/Spring_(application))
 
  
 
@@ -313,3 +314,4 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [38].  https://en.wikipedia.org/wiki/Hydraulics<br>
 [39].  https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
 [40].  https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
+[41].  https://en.wikipedia.org/wiki/Spring_(application)
