@@ -75,6 +75,22 @@ Fig. Implementing the system of Hydraulics in our system to load the projectile<
 ![](http://www.notesandsketches.co.uk/images/Lead_screw_5.jpg)<br>
 Fig. The nut acts as a plate to push the round whike the nut turns<sup>[[57]](http://www.notesandsketches.co.uk/Motion_control.html)</sup><br>  
 
+## >Mobility over various terrain
+* **Wheels**: A wheel is a circular block of a durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by torque to the wheel about its axis.A tire is a ring-shaped covering that fits around a wheel rim to protect it and enable better vehicle performance by providing a flexible cushion that absorbs shock while keeping the wheel in close contact with the ground. These make them very much suitable for all terrain movability and they provide enough grip and friction.<sup>[[58]](https://en.wikipedia.org/wiki/Wheel)</sup><br>
+
+![](https://uncrate.com/assets_c/2016/02/sherp-atv-3-thumb-960xauto-60382.jpg)<br>
+Fig. Bigger the wheel greater is the grip.<sup>[[59]](https://uncrate.com/sherp-atv/)</sup><br>
+
+* **caterpillar tracks**: It is a system of vehicle propulsion in which a continuous band of track plates is driven by two or more wheels.Tracked vehicles have better mobility over rough terrain than those with wheels. They smooth out the bumps, glide over small obstacles and are capable of crossing trenches or breaks in the terrain.These are currently being used by every military tanks due to its impressive capability on every terrain<sup>[[60]](https://en.wikipedia.org/wiki/Continuous_track#Advantages)</sup><br> 
+
+![](https://ae01.alicdn.com/kf/HTB1JyfTdukJL1JjSZFmq6Aw0XXak/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size.jpg_640x640.jpg)<br>
+Fig. Caterpillar tracks<sup>[[61]](https://www.aliexpress.com/item/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size/32829632294.html)</sup><br>
+
+* **Ant like hexa legs**-Nature is the most creative artist of all. Ants and other similar insects have this type of unique locomotion system .By implementing this design in our machine we can achieve stability as well as the ability to move over any terrain.<sup>[[62]](https://en.wikipedia.org/wiki/Hexapod_(robotics))</sup><br>   
+
+![](https://i.dailymail.co.uk/i/pix/2014/12/22/video-undefined-243809F600000578-54_636x358.jpg)<br> 
+Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://www.dailymail.co.uk/sciencetech/article-2883519/Meet-Hector-robotic-BUG-Mechanical-stick-insect-scales-obstacles-used-explore-alien-planets.html)</sup><br>
+
 # >DIY projects on Missile launcher
 
 * [ARDUINO CONTROLLED PING PONG BALLS LAUNCHER](https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/)
@@ -373,3 +389,10 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [55].  http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html<br>
 [56].  https://en.wikipedia.org/wiki/Bolt_(fastener)<br> 
 [57].  http://www.notesandsketches.co.uk/Motion_control.html<br>
+[58].  https://en.wikipedia.org/wiki/Wheel<br>
+[59].  https://uncrate.com/sherp-atv/<br>
+[60].  https://en.wikipedia.org/wiki/Continuous_track#Advantages<br>
+[61].  https://www.aliexpress.com/item/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size/32829632294.html<br>
+[62].  https://en.wikipedia.org/wiki/Hexapod_(robotics)<br>
+[63].  http://www.dailymail.co.uk/sciencetech/article-2883519/Meet-Hector-robotic-BUG-Mechanical-stick-insect-scales-obstacles-used-explore-alien-planets.html<br>
+[64].  
