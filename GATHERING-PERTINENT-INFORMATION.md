@@ -43,7 +43,7 @@ Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 * [Anti Aircraft Missile Launcher](https://www.youtube.com/watch?v=Q_Ezlmnb5m4)
 * [DIY Smartphone Controlled RC Car](https://www.youtube.com/watch?v=xsJ7176fLNw)
 
-## Probable components and sub components
+## >Table. 1 : Probable components and sub components
 <br> 
 
 |sn|      Components or parts used               |     Mechanism /working principle identified   |    links              |
@@ -87,7 +87,7 @@ Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 
 
 
-## Approximate cost 
+## >Table. : Approximate cost 
 <br>
 
 |sn|components                                   |online price(Rs)|retail price(Rs)|
