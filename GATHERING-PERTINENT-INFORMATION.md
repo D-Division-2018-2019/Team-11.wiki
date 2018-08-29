@@ -319,3 +319,4 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [39].  https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
 [40].  https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
 [41].  https://en.wikipedia.org/wiki/Spring_(application)
+[42]. https://fas.org/man/dod-101/navy/docs/fun/part17.htm
