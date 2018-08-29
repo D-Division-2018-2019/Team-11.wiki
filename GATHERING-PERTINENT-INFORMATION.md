@@ -28,6 +28,8 @@ Fig. [[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup><b
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
 <br>
 
+* **pressure based launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)  <br>
+
 Fig. [[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<sup>>trossenrobotics</sup><br>
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 <br>
@@ -319,4 +321,5 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [39].  https://www.robotistan.com/hc06-serial-port-bluetooth-module<br>
 [40].  https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471<br>
 [41].  https://en.wikipedia.org/wiki/Spring_(application)<br>
-[42]. https://fas.org/man/dod-101/navy/docs/fun/part17.htm
+[42].  https://fas.org/man/dod-101/navy/docs/fun/part17.htm<br>
+[43].  http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18  <br>
