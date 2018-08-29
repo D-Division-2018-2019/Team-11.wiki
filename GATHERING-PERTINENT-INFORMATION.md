@@ -36,9 +36,9 @@ Fig. [[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-
 
 ## >Controlling <br>
 
+* **Bluetooth controlled car**<br>
 Fig. Bluetooth controlled car<sup>[[44]](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)</sup><br>
-![](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)
-* **Bluetooth controlled car**
+![](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)<br>
 is controlled by using Android mobile phone instead of any other method like buttons, gesture etc. Here only needs to touch button in android phone to control the car in forward, backwardd, left and right directions. So here android phone is used as transmitting device and Bluetooth module placed in car is used as receiver. Android phone will transmit command using its in-built Bluetooth to car so that it can move in the required direction like moving forward, reverse, turning left, turning right and stop.
 <sup>[[45]](https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino)</sup><br>
 
@@ -48,9 +48,15 @@ Fig. wifi module car<sup>[[46]](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/pr
 ![](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2)<br>
 Car or bots can also be controlled using wifi ....a hotspot device will be added in the circuit of the car so that using a simple app in any mobile the car can be controlled easily and which will have a user friendly interface.<sup>[[47]](https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot)</sup><br>
 
+* **Radio Controlled car**<br>
+Fig . Radio Controlled Car<sup>[[48]](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)</sup><br>
+![](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)<br>
 
+Radio controlled (or R/C) cars are battery/gas-powered model cars or trucks that can be controlled from a distance using a specialized transmitter or remote. The term "R/C" has been used to mean both "remote controlled" and "radio controlled", where "remote controlled" includes vehicles that are connected to their controller by a wire, but common use of "R/C" today usually refers to vehicles controlled by a radio-frequency link. This article focuses on radio-controlled vehicles only.
 
+Cars are powered by various sources. Electric models are powered by small but powerful electric motors and rechargeable nickel-cadmium, nickel metal hydride, or lithium polymer cells. There are also brushed or brushless electric motors. Most fuel-powered models use glow plug engines, small internal combustion engines fueled by a special mixture of nitromethane, methanol, and oil (in most cases a blend of castor oil and synthetic oil). These are referred to as "nitro" cars. Recently, exceptionally large models have been introduced that are powered by small gasoline engines, similar to string trimmer motors, which use a mix of oil and gasoline. Electric cars are generally considered easier for the novice to work with compared to fuel-driven models, but can be equally as complex at the higher budget and skill levels.
 
+In both of these categories, both on-road and off-road vehicles are available. Off-road models, which are built with fully functional off-road suspensions, and a wide tire selection, can be used on various types of terrain. On-road cars, with a much less robust suspension, are strictly limited to smooth, paved surfaces. In the past decade, advances in "on-road" vehicles have made their suspension as adjustable as many full scale race cars, today.<sup>[[49]](https://en.wikipedia.org/wiki/Radio-controlled_car)</sup><br>
 
 
 # >DIY projects on Missile launcher
@@ -340,5 +346,7 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [44].  https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg<br>
 [45].  https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino<br>
 [46].  http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2<br>
-[47]. https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot<br>
+[47].  https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot<br>
+[48].  https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg<br>
+[49].  https://en.wikipedia.org/wiki/Radio-controlled_car<br>
 
