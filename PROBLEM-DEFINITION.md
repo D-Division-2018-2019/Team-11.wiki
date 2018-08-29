@@ -4,7 +4,7 @@
 ### * **Clients**:    Sir Raghuraj Adi.
 ### * **User**:       Kids above age group of 5
 <br>
-
+## >Table. 1 : Questions<br>
 |       Questions such as                                                   |This question helps the designer to|
 |---------------------------------------------------------------------------|-----------------------------------|
 |1.  Where will the toy be used?                                            |                                   |
@@ -32,7 +32,7 @@
 * All terrain movable
 * Hit target as far as possible
 
-## >Basic research and customer interaction<br>
+## >Table. 2 : Basic research and customer interaction<br>
 
 |sn| Observation and from literature survey          |   Requirement                               |
 |--|-------------------------------------------------|---------------------------------------------|
@@ -44,7 +44,7 @@
 |  |terrain movable                                  |                                             |
 
  
-## >PCC 
+## >Table. 3 : PCC 
 <br>
  
 |Goals        |  looks  |  safe  |  easy to use  |  multi terrain  |  hit target  |  score|
@@ -55,7 +55,7 @@
 |multi terrain|   0     |    0   |      0        |********         |      1       |   1   |   
 |hit target   |   0     |    0   |      0        |       0         |*******       |   0   | 
 
-## >PROBLEM DEFINITION(V1):
+## >PROBLEM DEFINITION(V<sub>1</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy
 ### for an age group above 5 years which is all terrain movable
 ### and hits the target as far as possible.
@@ -68,7 +68,7 @@
 * Dimensions should be 15*10 cms
 * Should be completed within a semester 
 
-## >PROBLEM DEFINITION(V2):
+## >PROBLEM DEFINITION(V<sub>2</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy
 ### for an age group above 5 years which is all terrain movable and hits 
 ### the target as far as possible.The budget of the bot should be about
@@ -85,7 +85,7 @@
 * controlled through a smartphone
 * make interactive sounds on operation
 
-## >PROBLEM DEFINITION(V3):
+## >PROBLEM DEFINITION(V<sub>3</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy for an age group
 ### above 5 years which is all terrain movable and hits the target as far as
 ### possible.The budget of the bot should be about Rs 4000 and the weight
