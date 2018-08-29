@@ -87,7 +87,7 @@ Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 
 
 
-## >Table. : Approximate cost 
+## >Table. 2 : Approximate cost 
 <br>
 
 |sn|components                                   |online price(Rs)|retail price(Rs)|
