@@ -17,7 +17,7 @@ Fig. [[1.3]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocke
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 <br>
 
-Fig. [[1.4]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>sentdex</sup>
+Fig. [[1.4]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup>
 ![](https://i.ytimg.com/vi/uXTlPiIhvzw/maxresdefault.jpg)
 
 
