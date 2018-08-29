@@ -34,6 +34,14 @@ Fig. [[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 <br>
 
+## >Controlling <br>
+
+Fig. Bluetooth controlled car<sup>[[44]](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)</sup><br>
+![](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)
+* **Bluetooth controlled car**
+is controlled by using Android mobile phone instead of any other method like buttons, gesture etc. Here only needs to touch button in android phone to control the car in forward, backwardd, left and right directions. So here android phone is used as transmitting device and Bluetooth module placed in car is used as receiver. Android phone will transmit command using its in-built Bluetooth to car so that it can move in the required direction like moving forward, reverse, turning left, turning right and stop.
+<sup>[[45]](https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino)</sup><br>
+
 
 
 
@@ -323,3 +331,5 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [41].  https://en.wikipedia.org/wiki/Spring_(application)<br>
 [42].  https://fas.org/man/dod-101/navy/docs/fun/part17.htm<br>
 [43].  http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18  <br>
+[44].  https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg<br>
+[45].  https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino<br>
