@@ -11,46 +11,40 @@ There are many and various other products in the current market. These toys are 
 The spring launcher uses the concept of potential energy to launch any projectile.The projectile is placed on a piston which is attached to a spring. When the spring is compressed the potential force is stored in those spring. On release the potential energy is converted into kinetic energy and that force is transferred onto the projectile. Which flings the projectile to some distances.<sup>[[41]](https://en.wikipedia.org/wiki/Spring_(application))</sup>
 
  
-
-Fig. [[6]](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)<sup>>Hammacher Schlemmer</sup>. 
-       
 ![](https://digital.hammacher.com/Items/83845/83845_1000x1000.jpg)
-<br>
+Fig. Bot mounted with a spring launched missile system<sup>[[6]](https://www.hammacher.com/product/rc-rapid-fire-rocket-launcher)</sup><br>
 
-Fig. [[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)<sup>>sentdex</sup><br>
 ![](https://i.ytimg.com/vi/uXTlPiIhvzw/maxresdefault.jpg)<br>
+Fig. Another model with a spring launched system<sup>[[9]](https://www.youtube.com/watch?v=uXTlPiIhvzw)</sup><br>
 
 * **Gun powder launched**:
 This system uses the energy due to the gun powder explosion. we studied many principles of explosion related to firing, all of which led to the generation of heat and gas in a confined space. Gun barrels must be constructed with enough inherent strength to withstand the pressures developed by propellant heat and gas. Additionally, most gun launchers are characteristically large and heavy since the reactive force of the initial impulse is largely absorbed by the launcher in conjunction with its recoil/counter-recoil system.A gun barrel is normally thickest at the powder chamber where the greatest pressure effects occur. The gun barrel then tapers in thickness proportional to the pressures exerted by the propellant. To gain an appreciation of the basic principles involved in gun design,Gun strength must exceed the powder pressure at every point by an amount that will provide a sufficient margin of safety. The pressure curve shows pressure beginning at a value well above zero. This indicates the pressure build-up that occurs after the propelling charge begins to burn but before the projectile begins to move.<sup>[[42]](https://fas.org/man/dod-101/navy/docs/fun/part17.htm)</sup>
 
 
-Fig. [[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)<sup>>RomanAtwood</sup><br>
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
-<br>
+Fig. Explosive launched missile system<sup>[[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)</sup><br><br>
 
 * **pressure based launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)  <br>
 
-Fig. [[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)<sup>>trossenrobotics</sup><br>
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
-<br>
+Fig. missile launched with the help of pressure<sup>[[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)</sup><br><br>
 
 ## >Controlling <br>
 
 * **Bluetooth controlled car**<br>
+
+In this system the bot is controlled by using Android mobile phone instead of any other method like buttons, gesture etc. Here only needs to touch button in android phone to control the car in forward, backwardd, left and right directions. So here android phone is used as transmitting device and Bluetooth module placed in car is used as receiver. Android phone will transmit command using its in-built Bluetooth to car so that it can move in the required direction like moving forward, reverse, turning left, turning right and stop.
+<sup>[[45]](https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino)</sup><br>
 Fig. Bluetooth controlled car<sup>[[44]](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)</sup><br>
 ![](https://howtomechatronics.com/wp-content/uploads/2017/10/Arduino-Robot-Car-Wireless-Control-using-HC-05-Bluetooth-NRF24L01-and-HC-12-Transceiver-Modules.jpg)<br>
-is controlled by using Android mobile phone instead of any other method like buttons, gesture etc. Here only needs to touch button in android phone to control the car in forward, backwardd, left and right directions. So here android phone is used as transmitting device and Bluetooth module placed in car is used as receiver. Android phone will transmit command using its in-built Bluetooth to car so that it can move in the required direction like moving forward, reverse, turning left, turning right and stop.
-<sup>[[45]](https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino)</sup><br>
 
 * **WIFI Controlled Car**<br>
 
+Car or bots can also be controlled using wifi ....a hotspot device will be added in the circuit of the car so that using a simple app in any mobile the car can be controlled easily and which will have a user friendly interface.<sup>[[47]](https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot)</sup><br>
 Fig. wifi module car<sup>[[46]](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2)</sup><br>
 ![](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2)<br>
-Car or bots can also be controlled using wifi ....a hotspot device will be added in the circuit of the car so that using a simple app in any mobile the car can be controlled easily and which will have a user friendly interface.<sup>[[47]](https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot)</sup><br>
 
 * **Radio Controlled car**<br>
-Fig . Radio Controlled Car<sup>[[48]](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)</sup><br>
-![](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)<br>
 
 Radio controlled (or R/C) cars are battery/gas-powered model cars or trucks that can be controlled from a distance using a specialized transmitter or remote. The term "R/C" has been used to mean both "remote controlled" and "radio controlled", where "remote controlled" includes vehicles that are connected to their controller by a wire, but common use of "R/C" today usually refers to vehicles controlled by a radio-frequency link. This article focuses on radio-controlled vehicles only.
 
@@ -58,19 +52,28 @@ Cars are powered by various sources. Electric models are powered by small but po
 
 In both of these categories, both on-road and off-road vehicles are available. Off-road models, which are built with fully functional off-road suspensions, and a wide tire selection, can be used on various types of terrain. On-road cars, with a much less robust suspension, are strictly limited to smooth, paved surfaces. In the past decade, advances in "on-road" vehicles have made their suspension as adjustable as many full scale race cars, today.<sup>[[49]](https://en.wikipedia.org/wiki/Radio-controlled_car)</sup><br>
 
+Fig . Radio Controlled Car<sup>[[48]](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)</sup><br>
+![](https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg)<br>
+
+
 ## >Relaoding : As the launcher should fire the projectiles consecutively, we need a system that loads certain amount of rounds simultenously.<br>
 
 * **Spring system** : The spring carries the property of sorting potential energy within it. This could be used to load the projectile. This system is already in use in a gun`s magizne. The spring in the magazine pushes the bullets upwards towards the barrel.<sup>[[51]](https://en.wikipedia.org/wiki/Spring_(device))</sup><br>
-Fig.working of a magazine using spring system<sup>[[50]](https://www.youtube.com/watch?v=uT_B1HoaR_E)<\sup><br>
 ![](https://i.ytimg.com/vi/uT_B1HoaR_E/maxresdefault.jpg)<br>
+Fig.working of a magazine using spring system<sup>[[50]](https://www.youtube.com/watch?v=uT_B1HoaR_E)</sup><br>
 
-* *** Using gravity** : This system is simple as we use gravity to load. Having a slant pipe over the barrel helps it automatically come in the required position after the presiding rounds is fired.<sup>[[52]](https://en.wikipedia.org/wiki/Gravity)</sup><br>
-Fig.explains the working of "using gravity "method<sup>[[53]](https://www.youtube.com/watch?v=8TbYH-T1ImI)</sup><br>
+* **Using gravity** : This system is simple as we use gravity to load. Having a slant pipe over the barrel helps it automatically come in the required position after the presiding rounds is fired.<sup>[[52]](https://en.wikipedia.org/wiki/Gravity)</sup><br>
 ![](https://i.ytimg.com/vi/8TbYH-T1ImI/maxresdefault.jpg)<br>
+Fig.explains the working of "using gravity "method<sup>[[53]](https://www.youtube.com/watch?v=8TbYH-T1ImI)</sup><br>
 
-* **Hydraulics system** : The hydraulics system is based to the principle of applying pressure on liquid and utilizing it in the we want. Hydraulics are easy to use as they can be easily controlled through electronics.This system can help is loading as we program it and have a controlled speed and rhythm<sup>[[54]](https://en.wikipedia.org/wiki/Hydraulics) </><br>
-Fig. Implementing the system of Hydraulics in our system to load the projectile<sup>[[55]](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html)</sup><br>
+* **Hydraulics system** : The hydraulics system is based to the principle of applying pressure on liquid and utilizing it in the we want. Hydraulics are easy to use as they can be easily controlled through electronics.This system can help is loading as we program it and have a controlled speed and rhythm<sup>[[54]](https://en.wikipedia.org/wiki/Hydraulics) </sup><br>
 ![](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/pics/pichsw.bmp)<br>  
+Fig. Implementing the system of Hydraulics in our system to load the projectile<sup>[[55]](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html)</sup><br>
+
+* **Nut and bolt system**  : In this system the nut is the stationary unit where as the bolt is the moving unit. When the nut is rotated in a specific direction the nut moves in a definite direction. This bolt acts as holder and pushes the projectiles towards the launching unit.<sup>[[56]](https://en.wikipedia.org/wiki/Bolt_(fastener))</sup><br>
+
+![](http://www.notesandsketches.co.uk/images/Lead_screw_5.jpg)<br>
+Fig. The nut acts as a plate to push the round whike the nut turns<sup>[[57]](http://www.notesandsketches.co.uk/Motion_control.html)</sup><br>  
 
 # >DIY projects on Missile launcher
 
@@ -364,3 +367,9 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [49].  https://en.wikipedia.org/wiki/Radio-controlled_car<br>
 [50].  https://www.youtube.com/watch?v=uT_B1HoaR_E<br>
 [51].  https://en.wikipedia.org/wiki/Spring_(device)<br>
+[52].  https://en.wikipedia.org/wiki/Gravity<br>
+[53].  https://www.youtube.com/watch?v=8TbYH-T1ImI<br>
+[54].  https://en.wikipedia.org/wiki/Hydraulics<br>
+[55].  http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html<br>
+[56].  https://en.wikipedia.org/wiki/Bolt_(fastener)<br> 
+[57].  http://www.notesandsketches.co.uk/Motion_control.html<br>
