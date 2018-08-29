@@ -58,6 +58,19 @@ Cars are powered by various sources. Electric models are powered by small but po
 
 In both of these categories, both on-road and off-road vehicles are available. Off-road models, which are built with fully functional off-road suspensions, and a wide tire selection, can be used on various types of terrain. On-road cars, with a much less robust suspension, are strictly limited to smooth, paved surfaces. In the past decade, advances in "on-road" vehicles have made their suspension as adjustable as many full scale race cars, today.<sup>[[49]](https://en.wikipedia.org/wiki/Radio-controlled_car)</sup><br>
 
+## >Relaoding : As the launcher should fire the projectiles consecutively, we need a system that loads certain amount of rounds simultenously.<br>
+
+* **Spring system** : The spring carries the property of sorting potential energy within it. This could be used to load the projectile. This system is already in use in a gun`s magizne. The spring in the magazine pushes the bullets upwards towards the barrel.<sup>[[51]](https://en.wikipedia.org/wiki/Spring_(device))</sup><br>
+Fig.working of a magazine using spring system<sup>[[50]](https://www.youtube.com/watch?v=uT_B1HoaR_E)<\sup><br>
+![](https://i.ytimg.com/vi/uT_B1HoaR_E/maxresdefault.jpg)<br>
+
+* *** Using gravity** : This system is simple as we use gravity to load. Having a slant pipe over the barrel helps it automatically come in the required position after the presiding rounds is fired.<sup>[[52]](https://en.wikipedia.org/wiki/Gravity)</sup><br>
+Fig.explains the working of "using gravity "method<sup>[[53]](https://www.youtube.com/watch?v=8TbYH-T1ImI)</sup><br>
+![](https://i.ytimg.com/vi/8TbYH-T1ImI/maxresdefault.jpg)<br>
+
+* **Hydraulics system** : The hydraulics system is based to the principle of applying pressure on liquid and utilizing it in the we want. Hydraulics are easy to use as they can be easily controlled through electronics.This system can help is loading as we program it and have a controlled speed and rhythm<sup>[[54]](https://en.wikipedia.org/wiki/Hydraulics) </><br>
+Fig. Implementing the system of Hydraulics in our system to load the projectile<sup>[[55]](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html)</sup><br>
+![](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/pics/pichsw.bmp)<br>  
 
 # >DIY projects on Missile launcher
 
@@ -349,4 +362,5 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [47].  https://circuitdigest.com/microcontroller-projects/arduino-wifi-controlled-robot<br>
 [48].  https://images-na.ssl-images-amazon.com/images/I/71ZBEu-vK8L._SL1300_.jpg<br>
 [49].  https://en.wikipedia.org/wiki/Radio-controlled_car<br>
-
+[50].  https://www.youtube.com/watch?v=uT_B1HoaR_E<br>
+[51].  https://en.wikipedia.org/wiki/Spring_(device)<br>
