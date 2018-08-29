@@ -116,26 +116,35 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 
 |sn|      Components or parts used               |     Mechanism /working principle identified   |    links              |
 |--|---------------------------------------------|-----------------------------------------------|-----------------------|
-|01|4WD Robot Chassis                            |     basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
-|02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
-|03|H-bridge motor driver                        |switches polarity of voltage applied to a load.|http://www.modularcircuits.com/blog/articles/h-bridge-secrets/h-bridges-the-basics/|
-|04|6 x AA rechargeable batteries                |converts chemical energy into electrical energy|https://www.amazon.in/Duracell-Batteries-Rechargeable-Precharged-2400mAh/dp/B00FVXT3TK|
-|05|Battery Holder for 6 AA batteries            |       -----------------                       |https://www.amazon.in/s/?ie=UTF8&keywords=6+aa+cell+battery+holder&tag=googinhydr1-21&index=aps&hvadid=204947541313&hvpos=1t1&hvnetw=g&hvrand=18283357184753094404&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-11364552456&ref=pd_sl_819f53403f_b|
-|06|4 x pvc pipes                                |       -----------------                       |https://www.finolexpipes.com/Agriculture-LP/?utm_source=Google&utm_medium=Agri-Search&adgroup=47055857458&keyword=pvc%20pipes&gclid=EAIaIQobChMIsMnfjISQ3QIVBBSPCh3ZzQ8QEAAYASAAEgKUXPD_BwE|
-|07|4 x dc motors                                |converts electrical energy into mechanical     |https://www.amazon.in/s/?ie=UTF8&keywords=4+dc+motor&tag=googinhydr1-21&index=aps&hvadid=213876321816&hvpos=1t1&hvnetw=g&hvrand=7304682217350125393&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-329167110396&ref=pd_sl_8do1qhbzof_b|
-|08|Sunboard                                     |lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
-|09|Jumper wires                                 |conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
-|10|Wires                                        |conductive property                            |http://www.kei-ind.com/products-solution/|
-|11|Bread board                                  |free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
-|12|4 x wheel                                    |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
-|13|LED lights                                   |electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
-|14|Speakers                                     |electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
-|15|Cylindrical projectile                       |      -------------------                      |https://www.sciencedirect.com/science/article/pii/S0008622317310680|
-|16|Hydraulics                                   |uses pressurized fluid to power machinery      |https://en.wikipedia.org/wiki/Hydraulics|
-|17|Springs                                      |absorbs the vibration and release the tension  |https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|                 
-|18|Rubber grips                                 |provides enough grip                           |https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
-|19|Bluetooth Module HC-06                       |provides wire-less control                     |https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
-
+| 01|4WD Robot Chassis                            |     basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
+| 02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
+| 03|         motor driver                        |switches polarity of voltage applied to a load.||
+|3.1|H bridge                                     ||https://www.amazon.in/s/?ie=UTF8&keywords=h+bridge&tag=googinhydr1-21&index=aps&hvadid=183176983162&hvpos=1t1&hvnetw=g&hvrand=2276437727564189959&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9040224&hvtargid=kwd-40197259775&ref=pd_sl_7vzabgemz7_b|
+|3.2|Sabertooth motor driver                      ||https://www.amazon.in/Sabertooth-60A-dual-motor-driver/dp/B00SZQL24Y/ref=sr_1_1?ie=UTF8&qid=1535568078&sr=8-1&keywords=sabertooth+motor+driver|
+|3.3|arduino motor shield                         ||https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield|
+|3.4|SainSmart dual H bridge                      ||https://www.amazon.in/Quad-Store-QSIC-17-Stepper-Controller/dp/B07DDGZLBZ/ref=sr_1_1_sspa?ie=UTF8&qid=1535568213&sr=8-1-spons&keywords=dual+h+bridge+stepper+motor&psc=1|
+|3.5|Arduino Stepper motor shield                 ||https://www.amazon.in/L293D-Driver-Stepper-Shield-Arduino/dp/B01NA82N88/ref=sr_1_2?ie=UTF8&qid=1535568309&sr=8-2&keywords=stepper+motor+shield |
+| 04|    AA rechargeable batteries                |converts chemical energy into electrical energy|https://www.amazon.in/Duracell-Batteries-Rechargeable-Precharged-2400mAh/dp/B00FVXT3TK|
+| 05|Battery Holder for 6 AA batteries            |       -----------------                       |https://www.amazon.in/s/?ie=UTF8&keywords=6+aa+cell+battery+holder&tag=googinhydr1-21&index=aps&hvadid=204947541313&hvpos=1t1&hvnetw=g&hvrand=18283357184753094404&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-11364552456&ref=pd_sl_819f53403f_b|
+| 06|4 x pvc pipes                                |       -----------------                       |https://www.finolexpipes.com/Agriculture-LP/?utm_source=Google&utm_medium=Agri-Search&adgroup=47055857458&keyword=pvc%20pipes&gclid=EAIaIQobChMIsMnfjISQ3QIVBBSPCh3ZzQ8QEAAYASAAEgKUXPD_BwE|
+| 07| motors                                      |converts electrical energy into mechanical     ||
+|7.1| Brushed Dc motor                            ||https://www.amazon.in/HRDEALS-Multipurpose-Brushed-Applications-12Volt/dp/B07C7QDZMX/ref=sr_1_1_sspa?ie=UTF8&qid=1535568434&sr=8-1-spons&keywords=brushed+dc+motor&psc=1|                
+|7.2| Brushless DC motors                         ||https://www.amazon.in/Unique-India-35000Rpm-Cylindrical-Buggies/dp/B07C9Z69GN/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568473&sr=1-1&keywords=brushless+dc+motor| 
+|7.3|Stepper Motor                                ||https://www.amazon.in/Generic-Printer-Two-phase-Stepper-17HD34008-22B/dp/B019EV4HG8/ref=sr_1_6?ie=UTF8&qid=1535568528&sr=8-6&keywords=stepper+dc+motor |
+|7.4|servo motor                                  ||https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0/ref=sr_1_2?ie=UTF8&qid=1535568573&sr=8-2&keywords=servo+dc+motor|
+| 08|Sunboard                                     |lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
+| 09|Jumper wires                                 |conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
+| 10|Wires                                        |conductive property                            |http://www.kei-ind.com/products-solution/|
+| 11|Bread board                                  |free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+| 12| wheel                                       |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+| 13|LED lights                                   |electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
+| 14|Speakers                                     |electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
+| 15|Cylindrical projectile                       |      -------------------                      |https://www.sciencedirect.com/science/article/pii/S0008622317310680|
+| 16|Hydraulics                                   |uses pressurized fluid to power machinery      |https://en.wikipedia.org/wiki/Hydraulics|
+| 17|Springs                                      |absorbs the vibration and release the tension  |https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|                 
+| 18|Rubber grips                                 |provides enough grip                           |https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
+| 19|Bluetooth Module HC-06                       |provides wire-less control                     |https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
+| 20|WiFi Module                                  |captures surrounding wifi signal|https://www.amazon.in/Lolin-NodeMCU-ESP8266-CP2102-Wireless/dp/B010O1G1ES/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568664&sr=1-1&keywords=wifi+module+for+arduino|
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
 *  Fig. 1 **Components for the rover** <sup>[[10]](https://www.instructables.com/member/Open%20Green%20Energy/)</sup>.<br>
@@ -158,30 +167,39 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 ## >Table. 2 : Approximate cost 
 <br>
 
-|sn|components                                   |online price(Rs)|retail price(Rs)|
-|--|---------------------------------------------|----------------|----------------|
-|01|4WD Robot Chassis                            |1067.64         |    1275        |     
-|02|Arduino UNO                                  |450.00          |    600         |                  
-|03|H-bridge to power the motor                  |97.00           |    130         |                 
-|04|6 x AA rechargeable batteries                |230             |    310         |        
-|05|Battery Holder for 6 AA batteries            |123             |    150         |                
-|06|4 x pvc pipes                                |86              |    103         |        
-|07|4 x dc motors                                |610             |    700         |        
-|08|Sunboard                                     |500             |    555         |       
-|09|Jumper wires                                 |30              |    30          |
-|10|Wires                                        |30              |    30          |
-|11|Bread board                                  |118             |    126         |
-|12|4 x wheel                                    |300             |    226         |   
-|13|Conveyor belt                                |400             |    452         | 
-|14|LED lights                                   |30              |    30          |   
-|15|Speakers                                     |20              |    20          |  
-|16|Cylindrical projectile                       |-               |     -          | 
-|17|Hydraulics                                   |500             |    650         |        
-|18|Springs                                      |30              |    35          |         
-|19|Rubber grips                                 |20              |    20          |             
-|20|Bluetooth Module HC-06                       |250             |    300         |
-|--|---------------------------------------------|----------------|----------------|          
-|  |Approximate Total                            | 4891           |    5742        |
+|sno|components                                   |online price(Rs)|retail price(Rs)|
+|---|---------------------------------------------|----------------|----------------|
+| 01|4WD Robot Chassis                            |1067.64         |    1275        |     
+| 02|Arduino UNO                                  |450.00          |    600         |  
+| 03|motor driver                                 |       -        |   -            |                
+|3.1|H-bridge                                     |97.00           |    130         |
+|3.2|Arduino motor shield r3                      |250             |    450         |  
+|3.3|SainSmart Dual H bridge                      |239             |    456         |
+|3.4|Arduino stepper Motor shield                 |187             |    356         |
+| 04|AA rechargeable batteries                    |74              |    82          |        
+| 05|Battery Holder for 6 AA batteries            |123             |    150         |                
+| 06| pvc pipes                                   |86              |    103         |        
+| 07| dc motors                                   | -              | -              |
+|7.1|brushed motor                                | 250            |   800          |
+|7.2|brushless motor                              |  440           |   800          |
+|7.3|stepper motor                                |  947           |   1675         |
+|7.4|servo motor                                  |  210           |   300          |                 
+| 08|Sunboard                                     |500             |    555         |       
+| 09|Jumper wires                                 |30              |    30          |
+| 10|Wires                                        |30              |    30          |
+| 11|Bread board                                  |118             |    126         |
+| 12| wheel                                       |60              |    60          |   
+| 13|Conveyor belt                                |400             |    452         | 
+| 14|LED lights                                   |30              |    30          |   
+| 15|Speakers                                     |20              |    20          |  
+| 16|Cylindrical projectile                       |-               |     -          | 
+| 17|Hydraulics                                   |500             |    650         |        
+| 18|Springs                                      |30              |    35          |         
+| 19|Rubber grips                                 |20              |    20          |             
+| 20|Bluetooth Module HC-06                       |250             |    300         |
+| 21|WiFi module                                  |418             |999             |
+|---|---------------------------------------------|----------------|----------------|          
+
                                             
 ## Details of the components
 
