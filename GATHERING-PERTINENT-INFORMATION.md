@@ -244,30 +244,29 @@ Fig. Servo motors<sup>[[78]](https://learn.adafruit.com/adafruit-motor-selection
 1. **H bridge** :
 An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.
 
-Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges <sup>[[18]](https://en.wikipedia.org/wiki/H_bridge)</sup>. 
+Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges.<sup>[[18]](https://en.wikipedia.org/wiki/H_bridge)</sup><br>. 
 ![](https://www.robotshop.com/media/catalog/product/cache/image/480x480/9df78eab33525d08d6e5fb8d27136e95/l/2/l298-dual-h-bridge-dc-motor-controller.jpg)<br>    
 Fig. 03 H-bridge motor driver [[17]](https://www.robotshop.com/en/l298-dual-h-bridge-dc-motor-controller.html)<br> 
 
 2. **Sabertooth Motor Driver 12A**:
 A high power motor driver that can sustain up to 12A. This driver can be used in industrial applications as well as some of the models can sustain up to 30A of current. It is a synchronous regenerative drive with ultrasonic switching capability.<sup>[[64]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
-
-![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-8-768x626.jpg)<br>   
-Fig. Sabertooth Motor Driver<sup>[[65]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
+![](https://cdn.solarbotics.com/products/photos/133308b1a494967ff8c0c968632845cd/50115-img_5117.JPG?w=800)<br>   
+Fig. Sabertooth Motor Driver<sup>[[65]](https://solarbotics.com/product/50115/)</sup><br>  
 
 3.**Arduino Motor Shield R3**:    
 The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.<sup>[[66]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>  
-
-![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-9-610x478.jpg)<br>  
-Fig. Arduino Motor Shield R3<sup>[[67]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br> 
+![](https://byggarobot.se/wp-content/uploads/2015/05/shield-motor-r3-1-1.jpg)<br>  
+Fig. Arduino Motor Shield R3<sup>[[67]](https://byggarobot.se/en/product/shield-motor-r3/)</sup><br> 
 
 4. **SainSmart L298N Dual H Bridge  Motor Driver**:
 It can drive both stepper and DC motors and can sustain a peak current of 5A. The device has a maximum power consumption of 20W at 75 degrees celsius.<sup>[[68]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
-![](https://cdn.wonderfulengineering.com/wp-content/uploads/2016/01/10-Best-Arduino-Motor-Drivers-5.jpg)<br> 
-fig.<sup>[[69]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br> 
+![](https://www.picclickimg.com/d/l400/pict/152959700351_/Dual-H-Bridge-DC-Stepper-Motor-Drive-Controller.jpg)<br> 
+fig.<sup>[[69]](https://picclick.com/SainSmart-L298N-Dual-H-Bridge-Stepper-Motor-Driver-271122538687.html)</sup><br> 
 
 5. **Arduino Stepper Motor Shield**:
 The dealer has added improvements to the original Adafruit design such better connectors and extra capacitors for noise filtration. Overall a decent buy for any beginner.<sup>[[70]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
-Fig. Arduino Stepper Motor Shield<sup>[[71]](https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/)</sup><br>
+![](https://probots.co.in/images/large/ArduinoMotorDriverShield_01_LRG.jpg)<br>
+Fig. Arduino Stepper Motor Shield<sup>[[71]](https://probots.co.in/index.php?main_page=product_info&products_id=840)</sup><br>
 
  * **AA rechargeable batteries**:<br>
 ![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)<br>
@@ -453,13 +452,13 @@ Dimension: 38(L) x 15(W) x 2.35(H)mm
 [62].  https://en.wikipedia.org/wiki/Hexapod_(robotics)<br>
 [63].  http://www.dailymail.co.uk/sciencetech/article-2883519/Meet-Hector-robotic-BUG-Mechanical-stick-insect-scales-obstacles-used-explore-alien-planets.html<br>
 [64].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
-[65].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[65].  https://solarbotics.com/product/50115/<br>
 [66].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
-[67].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[67].  https://byggarobot.se/en/product/shield-motor-r3/<br>
 [68].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
-[69].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
+[69].  https://picclick.com/SainSmart-L298N-Dual-H-Bridge-Stepper-Motor-Driver-271122538687.html<br>
 [70].  https://wonderfulengineering.com/10-best-motor-drivers-for-arduino/<br>
-[71].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
+[71].  https://probots.co.in/index.php?main_page=product_info&products_id=840<br> 
 [72].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
 [73].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
 [74].  https://learn.adafruit.com/adafruit-motor-selection-guide?view=all#dc-motors<br> 
