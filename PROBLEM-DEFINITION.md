@@ -22,7 +22,7 @@
 |9.  What is the time limit?                                                |                                   |
 |                                                                           |                                   |
 |9.  How should it fire?                                                    |                                   |
-|10. How many rounds should it fire?                                        |establish functions                |
+|10. How many rounds should it fire?                                        |Establish functions                |
 |11. How it should be reloaded?                                             |                                   |
 |12. How should it be controlled?                                           |                                   |
 |13. Should it be unidirectional or multi directional?                      |                                   |
@@ -41,22 +41,22 @@
 |--|-------------------------------------------------|---------------------------------------------|
 |01|The diameter of projectile should be as small as | 1 - 2 cms                                   | 
 |  |possible as kids are using it                    |                                             |
-|02|RPM of the motor                                 | maximum of 6v dc motor                      |
+|02|RPM of the motor                                 | Maximum of 6v dc motor                      |
 |  |                                                 |                                             |
-|03|Type of locomotory part used to make it all      |use of conveyor belt and suspension          |
+|03|Type of locomotory part used to make it all      |Use of conveyor belt and suspension          |
 |  |terrain movable                                  |                                             |
 
  
 ## >Table. 3 : PCC 
 <br>
  
-|Goals        |  looks  |  safe  |  easy to use  |  multi terrain  |  hit target  |  score|
+|Goals        |  Looks  |  Safe  |  Easy to use  |  Multi terrain  |  Hit target  |  Score|
 |-------------|---------|--------|---------------|-----------------|--------------|-------|
-|looks        |*****    |    1   |      1        |       1         |      1       |   4   |
-|safe         |   0     |*****   |      1        |       1         |      1       |   3   |
-|easy to use  |   0     |    0   |*******        |       1         |      1       |   2   | 
-|multi terrain|   0     |    0   |      0        |********         |      1       |   1   |   
-|hit target   |   0     |    0   |      0        |       0         |*******       |   0   | 
+|Looks        |*****    |    1   |      1        |       1         |      1       |   4   |
+|Safe         |   0     |*****   |      1        |       1         |      1       |   3   |
+|Easy to use  |   0     |    0   |*******        |       1         |      1       |   2   | 
+|Multi terrain|   0     |    0   |      0        |********         |      1       |   1   |   
+|Hit target   |   0     |    0   |      0        |       0         |*******       |   0   | 
 
 ## >PROBLEM DEFINITION(V<sub>1</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy
@@ -82,11 +82,11 @@
 
 ## >FUNCTIONS:
 * Continuous four rounds of firing 
-* fire from ground to air 
-* manual loading
-* steer in all directions
-* controlled through a smartphone
-* make interactive sounds on operation
+* Fire from ground to air 
+* Manual loading
+* Steer in all directions
+* Controlled through a smartphone
+* Make interactive sounds on operation
 
 ## >PROBLEM DEFINITION(V<sub>3</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy for an age group
