@@ -116,8 +116,8 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 
 |sn|      Components or parts used               |     Mechanism /working principle identified   |    links              |
 |--|---------------------------------------------|-----------------------------------------------|-----------------------|
-| 01|4WD Robot Chassis                            |     basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
-| 02|Arduino UNO                                  | a microcontroller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
+| 01|4WD Robot Chassis                            |     Basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
+| 02|Arduino UNO                                  | A micro-controller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
 | 03|         motor driver                        |switches polarity of voltage applied to a load.||
 |3.1|H bridge                                     ||https://www.amazon.in/s/?ie=UTF8&keywords=h+bridge&tag=googinhydr1-21&index=aps&hvadid=183176983162&hvpos=1t1&hvnetw=g&hvrand=2276437727564189959&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9040224&hvtargid=kwd-40197259775&ref=pd_sl_7vzabgemz7_b|
 |3.2|Sabertooth motor driver                      ||https://www.amazon.in/Sabertooth-60A-dual-motor-driver/dp/B00SZQL24Y/ref=sr_1_1?ie=UTF8&qid=1535568078&sr=8-1&keywords=sabertooth+motor+driver|
@@ -131,11 +131,11 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 |7.1| Brushed Dc motor                            ||https://www.amazon.in/HRDEALS-Multipurpose-Brushed-Applications-12Volt/dp/B07C7QDZMX/ref=sr_1_1_sspa?ie=UTF8&qid=1535568434&sr=8-1-spons&keywords=brushed+dc+motor&psc=1|                
 |7.2| Brushless DC motors                         ||https://www.amazon.in/Unique-India-35000Rpm-Cylindrical-Buggies/dp/B07C9Z69GN/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568473&sr=1-1&keywords=brushless+dc+motor| 
 |7.3|Stepper Motor                                ||https://www.amazon.in/Generic-Printer-Two-phase-Stepper-17HD34008-22B/dp/B019EV4HG8/ref=sr_1_6?ie=UTF8&qid=1535568528&sr=8-6&keywords=stepper+dc+motor |
-|7.4|servo motor                                  ||https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0/ref=sr_1_2?ie=UTF8&qid=1535568573&sr=8-2&keywords=servo+dc+motor|
+|7.4|Servo motor                                  ||https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0/ref=sr_1_2?ie=UTF8&qid=1535568573&sr=8-2&keywords=servo+dc+motor|
 | 08|Sunboard                                     |lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
-| 09|Jumper wires                                 |conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
-| 10|Wires                                        |conductive property                            |http://www.kei-ind.com/products-solution/|
-| 11|Bread board                                  |free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+| 09|Jumper wires                                 |Conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
+| 10|Wires                                        |Conductive property                            |http://www.kei-ind.com/products-solution/|
+| 11|Bread board                                  |Free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
 | 12| wheel                                       |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
 | 13|LED lights                                   |electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
 | 14|Speakers                                     |electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
