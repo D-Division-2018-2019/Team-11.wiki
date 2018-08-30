@@ -24,7 +24,7 @@ This system uses the energy due to the gun powder explosion. we studied many pri
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
 Fig. Explosive launched missile system<sup>[[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)</sup><br><br>
 
-* **pressure based launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)  <br>
+* **Pressure based Launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)  <br>
 
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 Fig. missile launched with the help of pressure<sup>[[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)</sup><br><br>
@@ -111,14 +111,14 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 * [Anti Aircraft Missile Launcher](https://www.youtube.com/watch?v=Q_Ezlmnb5m4)
 * [DIY Smartphone Controlled RC Car](https://www.youtube.com/watch?v=xsJ7176fLNw)
 
-## >Table. 1 : Probable components and sub components
+## >Table. 1 : Probable Components and Sub Components
 <br> 
 
-|sn|      Components or parts used               |     Mechanism /working principle identified   |    links              |
+|sn|      Components or parts used               |     Mechanism /Working principle identified   |    links              |
 |--|---------------------------------------------|-----------------------------------------------|-----------------------|
 | 01|4WD Robot Chassis                            |     Basic frame work for the bot              |https://www.robotshop.com/en/4-wheeled-development-platforms.html|
 | 02|Arduino UNO                                  | A micro-controller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
-| 03|         motor driver                        |switches polarity of voltage applied to a load.||
+| 03|         Motor driver                        |Switches polarity of voltage applied to a load.||
 |3.1|H bridge                                     ||https://www.amazon.in/s/?ie=UTF8&keywords=h+bridge&tag=googinhydr1-21&index=aps&hvadid=183176983162&hvpos=1t1&hvnetw=g&hvrand=2276437727564189959&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9040224&hvtargid=kwd-40197259775&ref=pd_sl_7vzabgemz7_b|
 |3.2|Sabertooth Motor Driver                      ||https://www.amazon.in/Sabertooth-60A-dual-motor-driver/dp/B00SZQL24Y/ref=sr_1_1?ie=UTF8&qid=1535568078&sr=8-1&keywords=sabertooth+motor+driver|
 |3.3|Arduino Motor Shield                         ||https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield|
