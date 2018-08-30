@@ -31,7 +31,7 @@ Fig. missile launched with the help of pressure<sup>[[8]](http://forums.trossenr
 
 ## >Controlling <br>
 
-* **Bluetooth controlled car**<br>
+* **Bluetooth Controlled Car**<br>
 
 In this system the bot is controlled by using Android mobile phone instead of any other method like buttons, gesture etc. Here only needs to touch button in android phone to control the car in forward, backwardd, left and right directions. So here android phone is used as transmitting device and Bluetooth module placed in car is used as receiver. Android phone will transmit command using its in-built Bluetooth to car so that it can move in the required direction like moving forward, reverse, turning left, turning right and stop.
 <sup>[[45]](https://circuitdigest.com/microcontroller-projects/bluetooth-controlled-robot-car-using-arduino)</sup><br>
@@ -44,7 +44,7 @@ Car or bots can also be controlled using wifi ....a hotspot device will be added
 Fig. wifi module car<sup>[[46]](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2)</sup><br>
 ![](http://cdn2.bigcommerce.com/n-zfvgw8/juoflv6a/products/134/images/320/wifi_robot_video_1__96532.1378830023.500.750.jpg?c=2)<br>
 
-* **Radio Controlled car**<br>
+* **Radio Controlled Car**<br>
 
 Radio controlled (or R/C) cars are battery/gas-powered model cars or trucks that can be controlled from a distance using a specialized transmitter or remote. The term "R/C" has been used to mean both "remote controlled" and "radio controlled", where "remote controlled" includes vehicles that are connected to their controller by a wire, but common use of "R/C" today usually refers to vehicles controlled by a radio-frequency link. This article focuses on radio-controlled vehicles only.
 
@@ -58,19 +58,19 @@ Fig . Radio Controlled Car<sup>[[48]](https://images-na.ssl-images-amazon.com/im
 
 ## >Relaoding : As the launcher should fire the projectiles consecutively, we need a system that loads certain amount of rounds simultenously.<br>
 
-* **Spring system** : The spring carries the property of sorting potential energy within it. This could be used to load the projectile. This system is already in use in a gun`s magizne. The spring in the magazine pushes the bullets upwards towards the barrel.<sup>[[51]](https://en.wikipedia.org/wiki/Spring_(device))</sup><br>
+* **Spring System** : The spring carries the property of sorting potential energy within it. This could be used to load the projectile. This system is already in use in a gun`s magizne. The spring in the magazine pushes the bullets upwards towards the barrel.<sup>[[51]](https://en.wikipedia.org/wiki/Spring_(device))</sup><br>
 ![](https://i.ytimg.com/vi/uT_B1HoaR_E/maxresdefault.jpg)<br>
 Fig.working of a magazine using spring system<sup>[[50]](https://www.youtube.com/watch?v=uT_B1HoaR_E)</sup><br>
 
-* **Using gravity** : This system is simple as we use gravity to load. Having a slant pipe over the barrel helps it automatically come in the required position after the presiding rounds is fired.<sup>[[52]](https://en.wikipedia.org/wiki/Gravity)</sup><br>
+* **Using Gravity** : This system is simple as we use gravity to load. Having a slant pipe over the barrel helps it automatically come in the required position after the presiding rounds is fired.<sup>[[52]](https://en.wikipedia.org/wiki/Gravity)</sup><br>
 ![](https://i.ytimg.com/vi/8TbYH-T1ImI/maxresdefault.jpg)<br>
 Fig.explains the working of "using gravity "method<sup>[[53]](https://www.youtube.com/watch?v=8TbYH-T1ImI)</sup><br>
 
-* **Hydraulics system** : The hydraulics system is based to the principle of applying pressure on liquid and utilizing it in the we want. Hydraulics are easy to use as they can be easily controlled through electronics.This system can help is loading as we program it and have a controlled speed and rhythm<sup>[[54]](https://en.wikipedia.org/wiki/Hydraulics) </sup><br>
+* **Hydraulics System** : The hydraulics system is based to the principle of applying pressure on liquid and utilizing it in the we want. Hydraulics are easy to use as they can be easily controlled through electronics.This system can help is loading as we program it and have a controlled speed and rhythm<sup>[[54]](https://en.wikipedia.org/wiki/Hydraulics) </sup><br>
 ![](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/pics/pichsw.bmp)<br>  
 Fig. Implementing the system of Hydraulics in our system to load the projectile<sup>[[55]](http://ffden-2.phys.uaf.edu/212_spring2005.web.dir/annie_weber/page2.html)</sup><br>
 
-* **Nut and bolt system**  : In this system the nut is the stationary unit where as the bolt is the moving unit. When the nut is rotated in a specific direction the nut moves in a definite direction. This bolt acts as holder and pushes the projectiles towards the launching unit.<sup>[[56]](https://en.wikipedia.org/wiki/Bolt_(fastener))</sup><br>
+* **Nut and Bolt System**  : In this system the nut is the stationary unit where as the bolt is the moving unit. When the nut is rotated in a specific direction the nut moves in a definite direction. This bolt acts as holder and pushes the projectiles towards the launching unit.<sup>[[56]](https://en.wikipedia.org/wiki/Bolt_(fastener))</sup><br>
 
 ![](http://www.notesandsketches.co.uk/images/Lead_screw_5.jpg)<br>
 Fig. The nut acts as a plate to push the round whike the nut turns<sup>[[57]](http://www.notesandsketches.co.uk/Motion_control.html)</sup><br>  
@@ -81,7 +81,7 @@ Fig. The nut acts as a plate to push the round whike the nut turns<sup>[[57]](ht
 ![](https://uncrate.com/assets_c/2016/02/sherp-atv-3-thumb-960xauto-60382.jpg)<br>
 Fig. Bigger the wheel greater is the grip.<sup>[[59]](https://uncrate.com/sherp-atv/)</sup><br>
 
-* **caterpillar tracks**: It is a system of vehicle propulsion in which a continuous band of track plates is driven by two or more wheels.Tracked vehicles have better mobility over rough terrain than those with wheels. They smooth out the bumps, glide over small obstacles and are capable of crossing trenches or breaks in the terrain.These are currently being used by every military tanks due to its impressive capability on every terrain<sup>[[60]](https://en.wikipedia.org/wiki/Continuous_track#Advantages)</sup><br> 
+* **Caterpillar Tracks**: It is a system of vehicle propulsion in which a continuous band of track plates is driven by two or more wheels.Tracked vehicles have better mobility over rough terrain than those with wheels. They smooth out the bumps, glide over small obstacles and are capable of crossing trenches or breaks in the terrain.These are currently being used by every military tanks due to its impressive capability on every terrain<sup>[[60]](https://en.wikipedia.org/wiki/Continuous_track#Advantages)</sup><br> 
 
 ![](https://ae01.alicdn.com/kf/HTB1JyfTdukJL1JjSZFmq6Aw0XXak/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size.jpg_640x640.jpg)<br>
 Fig. Caterpillar tracks<sup>[[61]](https://www.aliexpress.com/item/DIY-85-Light-shock-absorption-Plastic-Tank-Chassis-with-Rubber-Crawler-belt-Tracked-Vehicle-Big-Size/32829632294.html)</sup><br>
@@ -120,31 +120,31 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 | 02|Arduino UNO                                  | A micro-controller based on the ATmega328.     |https://store.arduino.cc/usa/arduino-uno-rev3|
 | 03|         motor driver                        |switches polarity of voltage applied to a load.||
 |3.1|H bridge                                     ||https://www.amazon.in/s/?ie=UTF8&keywords=h+bridge&tag=googinhydr1-21&index=aps&hvadid=183176983162&hvpos=1t1&hvnetw=g&hvrand=2276437727564189959&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9040224&hvtargid=kwd-40197259775&ref=pd_sl_7vzabgemz7_b|
-|3.2|Sabertooth motor driver                      ||https://www.amazon.in/Sabertooth-60A-dual-motor-driver/dp/B00SZQL24Y/ref=sr_1_1?ie=UTF8&qid=1535568078&sr=8-1&keywords=sabertooth+motor+driver|
-|3.3|arduino motor shield                         ||https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield|
+|3.2|Sabertooth Motor Driver                      ||https://www.amazon.in/Sabertooth-60A-dual-motor-driver/dp/B00SZQL24Y/ref=sr_1_1?ie=UTF8&qid=1535568078&sr=8-1&keywords=sabertooth+motor+driver|
+|3.3|Arduino Motor Shield                         ||https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield|
 |3.4|SainSmart dual H bridge                      ||https://www.amazon.in/Quad-Store-QSIC-17-Stepper-Controller/dp/B07DDGZLBZ/ref=sr_1_1_sspa?ie=UTF8&qid=1535568213&sr=8-1-spons&keywords=dual+h+bridge+stepper+motor&psc=1|
-|3.5|Arduino Stepper motor shield                 ||https://www.amazon.in/L293D-Driver-Stepper-Shield-Arduino/dp/B01NA82N88/ref=sr_1_2?ie=UTF8&qid=1535568309&sr=8-2&keywords=stepper+motor+shield |
+|3.5|Arduino Stepper Motor Shield                 ||https://www.amazon.in/L293D-Driver-Stepper-Shield-Arduino/dp/B01NA82N88/ref=sr_1_2?ie=UTF8&qid=1535568309&sr=8-2&keywords=stepper+motor+shield |
 | 04|    AA rechargeable batteries                |converts chemical energy into electrical energy|https://www.amazon.in/Duracell-Batteries-Rechargeable-Precharged-2400mAh/dp/B00FVXT3TK|
 | 05|Battery Holder for 6 AA batteries            |       -----------------                       |https://www.amazon.in/s/?ie=UTF8&keywords=6+aa+cell+battery+holder&tag=googinhydr1-21&index=aps&hvadid=204947541313&hvpos=1t1&hvnetw=g&hvrand=18283357184753094404&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-11364552456&ref=pd_sl_819f53403f_b|
-| 06|4 x pvc pipes                                |       -----------------                       |https://www.finolexpipes.com/Agriculture-LP/?utm_source=Google&utm_medium=Agri-Search&adgroup=47055857458&keyword=pvc%20pipes&gclid=EAIaIQobChMIsMnfjISQ3QIVBBSPCh3ZzQ8QEAAYASAAEgKUXPD_BwE|
-| 07| motors                                      |converts electrical energy into mechanical     ||
+| 06|4 x PVC Pipes                                |       -----------------                       |https://www.finolexpipes.com/Agriculture-LP/?utm_source=Google&utm_medium=Agri-Search&adgroup=47055857458&keyword=pvc%20pipes&gclid=EAIaIQobChMIsMnfjISQ3QIVBBSPCh3ZzQ8QEAAYASAAEgKUXPD_BwE|
+| 07| Motors                                      |Converts electrical energy into mechanical     ||
 |7.1| Brushed Dc motor                            ||https://www.amazon.in/HRDEALS-Multipurpose-Brushed-Applications-12Volt/dp/B07C7QDZMX/ref=sr_1_1_sspa?ie=UTF8&qid=1535568434&sr=8-1-spons&keywords=brushed+dc+motor&psc=1|                
 |7.2| Brushless DC motors                         ||https://www.amazon.in/Unique-India-35000Rpm-Cylindrical-Buggies/dp/B07C9Z69GN/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568473&sr=1-1&keywords=brushless+dc+motor| 
 |7.3|Stepper Motor                                ||https://www.amazon.in/Generic-Printer-Two-phase-Stepper-17HD34008-22B/dp/B019EV4HG8/ref=sr_1_6?ie=UTF8&qid=1535568528&sr=8-6&keywords=stepper+dc+motor |
 |7.4|Servo motor                                  ||https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0/ref=sr_1_2?ie=UTF8&qid=1535568573&sr=8-2&keywords=servo+dc+motor|
-| 08|Sunboard                                     |lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
+| 08|Sunboard                                     |Lightweight structural support                 |https://dir.indiamart.com/bengaluru/sun-boards.html|
 | 09|Jumper wires                                 |Conductive property                            |http://blog.sparkfuneducation.com/what-is-jumper-wire|
 | 10|Wires                                        |Conductive property                            |http://www.kei-ind.com/products-solution/|
 | 11|Bread board                                  |Free circuit platform                          |https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
-| 12| wheel                                       |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
-| 13|LED lights                                   |electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
-| 14|Speakers                                     |electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
+| 12| Wheels                                       |Mobility                                       |https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+| 13|LED lights                                   |Electric energy to light                       |https://en.wikipedia.org/wiki/Light-emitting_diode|
+| 14|Speakers                                     |Electric energy to sound                       |https://en.wikipedia.org/wiki/Computer_speakers|
 | 15|Cylindrical projectile                       |      -------------------                      |https://www.sciencedirect.com/science/article/pii/S0008622317310680|
-| 16|Hydraulics                                   |uses pressurized fluid to power machinery      |https://en.wikipedia.org/wiki/Hydraulics|
-| 17|Springs                                      |absorbs the vibration and release the tension  |https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|                 
-| 18|Rubber grips                                 |provides enough grip                           |https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
-| 19|Bluetooth Module HC-06                       |provides wire-less control                     |https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
-| 20|WiFi Module                                  |captures surrounding wifi signal|https://www.amazon.in/Lolin-NodeMCU-ESP8266-CP2102-Wireless/dp/B010O1G1ES/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568664&sr=1-1&keywords=wifi+module+for+arduino|
+| 16|Hydraulics                                   |Uses pressurized fluid to power machinery      |https://en.wikipedia.org/wiki/Hydraulics|
+| 17|Springs                                      |Absorbs the vibration and release the tension  |https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|                 
+| 18|Rubber grips                                 |Provides enough grip                           |https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
+| 19|Bluetooth Module HC-06                       |Provides wire-less control                     |https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
+| 20|WiFi Module                                  |Captures surrounding wifi signal|https://www.amazon.in/Lolin-NodeMCU-ESP8266-CP2102-Wireless/dp/B010O1G1ES/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568664&sr=1-1&keywords=wifi+module+for+arduino|
 ## Images:
 **Most of modern day toys are based on renewable energy,battery or recycling used materials.This is a simple Arduino based robot car,Because the Arduino and the 2WD / 4WD Robot Chassis make it easy for you to build an awesome robot without any struggle.**<br><br>
 *  Fig. 1 **Components for the rover** <sup>[[10]](https://www.instructables.com/member/Open%20Green%20Energy/)</sup>.<br>
@@ -167,28 +167,28 @@ Fig. due to six legs it gives better stability and mobility<sup>[[63]](http://ww
 ## >Table. 2 : Approximate cost 
 <br>
 
-|sno|components                                   |online price(Rs)|retail price(Rs)|
+|SNo|Components                                   |Online price(Rs)|Retail price(Rs)|
 |---|---------------------------------------------|----------------|----------------|
 | 01|4WD Robot Chassis                            |1067.64         |    1275        |     
 | 02|Arduino UNO                                  |450.00          |    600         |  
-| 03|motor driver                                 |       -        |   -            |                
+| 03|Motor driver                                 |       -        |   -            |                
 |3.1|H-bridge                                     |97.00           |    130         |
 |3.2|Arduino motor shield r3                      |250             |    450         |  
 |3.3|SainSmart Dual H bridge                      |239             |    456         |
 |3.4|Arduino stepper Motor shield                 |187             |    356         |
 | 04|AA rechargeable batteries                    |74              |    82          |        
 | 05|Battery Holder for 6 AA batteries            |123             |    150         |                
-| 06| pvc pipes                                   |86              |    103         |        
-| 07| dc motors                                   | -              | -              |
-|7.1|brushed motor                                | 250            |   800          |
-|7.2|brushless motor                              |  440           |   800          |
-|7.3|stepper motor                                |  947           |   1675         |
-|7.4|servo motor                                  |  210           |   300          |                 
+| 06| PVC Pipes                                   |86              |    103         |        
+| 07| DC motors                                   | -              | -              |
+|7.1|Brushed motor                                | 250            |   800          |
+|7.2|Brushless motor                              |  440           |   800          |
+|7.3|Stepper motor                                |  947           |   1675         |
+|7.4|Servo motor                                  |  210           |   300          |                 
 | 08|Sunboard                                     |500             |    555         |       
 | 09|Jumper wires                                 |30              |    30          |
 | 10|Wires                                        |30              |    30          |
 | 11|Bread board                                  |118             |    126         |
-| 12| wheel                                       |60              |    60          |   
+| 12| Wheel                                       |60              |    60          |   
 | 13|Conveyor belt                                |400             |    452         | 
 | 14|LED lights                                   |30              |    30          |   
 | 15|Speakers                                     |20              |    20          |  
@@ -286,7 +286,7 @@ The dealer has added improvements to the original Adafruit design such better co
 ![](https://probots.co.in/images/large/ArduinoMotorDriverShield_01_LRG.jpg)<br>
 Fig. Arduino Stepper Motor Shield<sup>[[71]](https://probots.co.in/index.php?main_page=product_info&products_id=840)</sup><br>
 
- * **AA rechargeable batteries**:<br>
+ * **AA Rechargeable Batteries**:<br>
 It is a standard size single cell cylindrical dry battery.The AA battery—also called a double A or Mignon (French for "dainty") battery—is a standard size single cell cylindrical dry battery. The IEC 60086 system calls it size R6, and ANSIC18 calls it size 15. Historically, it is known as SP7 (Standard Power 7) or HP7 (High Power 7) in official documentation the United Kingdom, though it is colloquially known as a "double A battery".
 
 AA batteries are common in portable electronic devices. An AA battery is composed of a single electrochemical cell that may be either a primary battery (disposable) or a rechargeable battery. The exact terminal voltage and capacity of an AA size battery depend on cell chemistry; however, devices designed for AA will usually only take 1.5 V unless specified by the manufacturer.
@@ -295,7 +295,7 @@ Introduced in 1907, the AA battery size was standardized by the American Nationa
 ![](https://www.harborfreight.com/media/catalog/product/i/m/image_15242.jpg)<br>
  Fig. AA rechargeable batteries<sup>[[19]](https://www.harborfreight.com/pack-of-4-nimh-rechargeable-aa-batteries-90148.html)</sup><br>                                                   
 
-* **PVC pipes**:<br>
+* **PVC Pipes**:<br>
 A polyvinyl chloride (PVC) pipe is made from a plastic and vinyl combination material.Polyvinyl chloride (/ˌpɒlivaɪnəl ˈklɔːraɪd/; colloquial: polyvinyl, vinyl; abbreviated: PVC) is the world's third-most widely produced synthetic plastic polymer, after polyethylene and polypropylene.
 
 PVC comes in two basic forms: rigid (sometimes abbreviated as RPVC) and flexible. The rigid form of PVC is used in construction for pipe and in profile applications such as doors and windows. It is also used in making bottles, non-food packaging, and cards (such as bank or membership cards). It can be made softer and more flexible by the addition of plasticizers, the most widely used being phthalates. In this form, it is also used in plumbing, electrical cable insulation, imitation leather, flooring, signage, phonograph records, inflatable products, and many applications where it replaces rubber. With cotton or linen, it is used to make canvas <sup>[[22]](https://en.wikipedia.org/wiki/Polyvinyl_chloride)</sup>.
@@ -311,7 +311,7 @@ Apart from printing, Sun board is commonly used to prototype objects, produce ar
 ![](https://sc01.alicdn.com/kf/HTB1DwN1f.F7MKJjSZFLq6AMBVXar/Heat-Resistant-Glass-Fiber-Reinforced-Polymer-Grp.jpg_350x350.jpg)<br>
  Fig. Sunboard<sup>[[25]](https://www.alibaba.com/product-detail/Heat-Resistant-Glass-Fiber-Reinforced-Polymer_60572576687.html)</sup><br>                                                            
 
-* **jumper wires**:<br> 
+* **Jumper Wires**:<br> 
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment <sup>[[28]](https://en.wikipedia.org/wiki/Jump_wire)</sup><br>.
@@ -325,7 +325,7 @@ Because the solderless breadboard does not require soldering, it is reusable. Th
 ![](https://cdn-shop.adafruit.com/970x728/64-00.jpg)<br> 
 Fig.  Breadboard <sup>[[29]](https://www.adafruit.com/product/64)</sup><br>                                                                       
 
-* **wheels**:<br>
+* **Wheels**:<br>
 A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by torque to the wheel about its axis.
 A wheel can offer advantages in traversing irregular surfaces if the wheel radius is sufficiently large compared to the irregularities.<sup>[[79]](https://en.wikipedia.org/wiki/Wheel#Mechanics_and_function)</sup><br>
 ![](https://www.procompusa.com/images/products/Xterrain-nav.jpg)<br>
@@ -336,7 +336,7 @@ Fig. A Wheel<sup>[[80]](https://www.procompusa.com/)</sup><br>
 ![](https://www.majju.com/wp-content/uploads/2018/05/EW-TC09-CRAWLER-SMART-CAR-CHASSIS-CONVEYOR-BELT-CHAIN-PLASTIC-PAIR.jpg)<br>
 Fig. Conveyor Belt [[31]](https://www.majju.com/product/75cm-tank-track-ew-tc09-crawler-smart-car-chassis-conveyor-belt-chain-plastic-pair/)<br>                                                                                                         
 
-* **LED lights**:<br>
+* **LED Lights**:<br>
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 
 Appearing as practical electronic components in 1962, the earliest LEDs emitted low-intensity infrared light. Infrared LEDs are still frequently used as transmitting elements in remote-control circuits, such as those in remote controls for a wide variety of consumer electronics. The first visible-light LEDs were of low intensity and limited to red. Modern LEDs are available across the visible, ultraviolet, and infrared wavelengths, with very high brightness.
