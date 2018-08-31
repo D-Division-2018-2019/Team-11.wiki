@@ -20,9 +20,9 @@
 * Objectives
 * Table. 2 : Basic research & customer interaction
 * Table. 3 : PCC
-* Problem definition (V<sub>1</sub>)
+* Problem definition (V<sub>1.1</sub>)
 * Constraints
-* Problem definition (V<sub>2</sub>)
+* Problem definition (V<sub>1.2</sub>)
 * Functions
-* Problem definition (V<sub>3</sub>)
+* Problem definition (V<sub>1.3</sub>)
 
