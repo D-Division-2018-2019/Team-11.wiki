@@ -50,9 +50,9 @@
 ## >Table. 3 : PCC 
 <br>
  
-|Goals        |  Looks  |  Safe  |  Easy to use  |  Multi terrain  |  Hit target  |  Score|
-|-------------|---------|--------|---------------|-----------------|--------------|-------|
-|Looks        |*****    |    1   |      1        |       1         |      1       |   4   |
+|Goals        |  Attractive  |  Safe  |  Easy to use  |  Multi terrain  |  Hit target  |  Score|
+|-------------|--------------|--------|---------------|-----------------|--------------|-------|
+|Attractive   |*****    |    1   |      1        |       1         |      1       |   4   |
 |Safe         |   0     |*****   |      1        |       1         |      1       |   3   |
 |Easy to use  |   0     |    0   |*******        |       1         |      1       |   2   | 
 |Multi terrain|   0     |    0   |      0        |********         |      1       |   1   |   
