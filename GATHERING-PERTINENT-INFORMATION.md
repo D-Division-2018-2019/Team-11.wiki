@@ -24,7 +24,7 @@ This system uses the energy due to the gun powder explosion. we studied many pri
 ![](https://i.ytimg.com/vi/vHqRgoLPb_E/maxresdefault.jpg)
 Fig. Explosive launched missile system<sup>[[7]](https://www.youtube.com/watch?v=vHqRgoLPb_E)</sup><br><br>
 
-* **Pressure based Launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)  <br>
+* **Pressure based Launcher**-The third type of launcher that meet  our requirement is powered through pressure of air. The projectile is fixed to a nozzle and in turn connect a pressure variator such as cycle pump for example. When the pressure is increased and significantly high the projectile is launched.<sup>[[43]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)</sup>  <br>
 
 ![](http://forums.trossenrobotics.com/attachment.php?attachmentid=4009&d=1337891882)
 Fig. missile launched with the help of pressure<sup>[[8]](http://forums.trossenrobotics.com/showthread.php?5495-Arduino-Rocket-Launcher&styleid=18)</sup><br><br>
