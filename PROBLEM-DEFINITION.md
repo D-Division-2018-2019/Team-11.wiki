@@ -58,7 +58,7 @@
 |Multi terrain|   0     |    0   |      0        |********         |      1       |   1   |   
 |Hit target   |   0     |    0   |      0        |       0         |*******       |   0   | 
 
-## >PROBLEM DEFINITION(V<sub>1</sub>):
+## >PROBLEM DEFINITION(V<sub>1.1</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy
 ### for an age group above 5 years which is all terrain movable
 ### and hits the target as far as possible.
@@ -71,7 +71,7 @@
 * Dimensions should be 15*10 cms
 * Should be completed within a semester 
 
-## >PROBLEM DEFINITION(V<sub>2</sub>):
+## >PROBLEM DEFINITION(V<sub>1.2</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy
 ### for an age group above 5 years which is all terrain movable and hits 
 ### the target as far as possible.The budget of the bot should be about
@@ -88,7 +88,7 @@
 * Controlled through a smartphone
 * Make interactive sounds on operation
 
-## >PROBLEM DEFINITION(V<sub>3</sub>):
+## >PROBLEM DEFINITION(V<sub>1.3</sub>):
 ### Design an attractive ,safe,easy to use missile launcher toy for an age group
 ### above 5 years which is all terrain movable and hits the target as far as
 ### possible.The budget of the bot should be about Rs 4000 and the weight
