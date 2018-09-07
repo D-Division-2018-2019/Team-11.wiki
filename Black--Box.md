@@ -89,4 +89,6 @@ Functions:
 |---------------------------------------|------------------------|
 |* Loads the batteries manually         |* Stores the batteries  |
 
+## > Use Case Diagram Representation 
+![](https://user-images.githubusercontent.com/42497241/45236641-16452b00-b2fa-11e8-893a-f1bfe1303f5e.jpg)
                                   
