@@ -39,6 +39,16 @@
 ![](https://user-images.githubusercontent.com/42547993/45233230-aaf65b80-b2ef-11e8-869b-606f35646448.jpg)<br>
 
 ## >Glass Box Representation of System.<br>
-![](https://user-images.githubusercontent.com/42547993/45233264-c6f9fd00-b2ef-11e8-94b9-116b78596aa7.jpg)
+![](https://user-images.githubusercontent.com/42547993/45233264-c6f9fd00-b2ef-11e8-94b9-116b78596aa7.jpg)<br>
 
+## >Table .5 Morphological Chart.<br>
+| Functions              |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
+|------------------------|-----------------|-------------|---------------|-----------|
+|1. Controlling          |  WiFi           | Bluetooth   |  Radio        | Gesture   |
+|                        |                 |             |               |           |
+|2. Locomotion/Mobility  | Wheels          | Caterpillar Track| Bug Leg  |           |
+|                        |                 |                  |           |          |
+|3. Launching of Projectile | Spring          | Gun Powder     | DC Motor with processor | Pressure | 
+|       |         |        |    |    |
+|4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Manual   |
 
