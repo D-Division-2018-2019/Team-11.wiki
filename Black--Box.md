@@ -12,5 +12,17 @@
 |1. Mobility or Locomotion                                                           |
 |2. Launching                                                                        |
 |3. Controlling                                                                      |
-|4. Loading                                                                        |
+|4. Loading                                                                          |
+
+## >Table .3 List of tasks associated with each of the functions<br>
+|   Function 1                                                                       |
+|------------------------------------------------------------------------------------|
+|1. Battery                                                                          |
+|2. Actuate Current                                                                  |
+|3. Receive Signals                                                                  |
+|4. Processing the Signal                                                            |
+|5. Actuating Motor                                                                  |
+|6. Rotating Motor                                                                   |
+
+![](https://user-images.githubusercontent.com/42547993/45233140-771b3600-b2ef-11e8-96a8-53a598615b9f.jpg)<br>
 
