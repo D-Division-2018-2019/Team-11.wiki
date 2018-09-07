@@ -1,4 +1,4 @@
-## >Table .1  List of inputs,outputs of system and represent black box model.<br>
+## > Table .2  List of inputs,outputs of system and represent black box model.<br>
  |                  Inputs                               |                 Outputs                   |
  |-------------------------------------------------------|-------------------------------------------|
  |1.  Electricity                                        | Mobility or Locomotion and Launching      |
@@ -6,7 +6,7 @@
  |3.  Commands or Codes                                  |                                           |
 
 ![](https://user-images.githubusercontent.com/42498312/45232468-260a4280-b2ed-11e8-9aae-4bb256002846.png)<br>
-## >Table .2  List of functions of the system <br>
+## > Table .3  List of functions of the system <br>
 |                                                                                    |
 |------------------------------------------------------------------------------------|
 |1. Mobility or Locomotion                                                           |
@@ -14,7 +14,7 @@
 |3. Controlling                                                                      |
 |4. Loading                                                                          |
 
-## >Table .3 List of tasks associated with each of the functions<br>
+## > Table .4 List of tasks associated with each of the functions<br>
 |   Function 1                                                                       |
 |------------------------------------------------------------------------------------|
 |1. Battery                                                                          |
@@ -26,7 +26,7 @@
 
 ![](https://user-images.githubusercontent.com/42547993/45233140-771b3600-b2ef-11e8-96a8-53a598615b9f.jpg)<br>
 
-## >Table .4 List of tasks associated with each of the functions<br>
+## > Table .5 List of tasks associated with each of the functions<br>
 |   Function 2                                                                       |
 |------------------------------------------------------------------------------------|
 |1. Battery                                                                          |
@@ -38,10 +38,10 @@
 
 ![](https://user-images.githubusercontent.com/42547993/45233230-aaf65b80-b2ef-11e8-869b-606f35646448.jpg)<br>
 
-## >Glass Box Representation of System.<br>
+## > Glass Box Representation of System.<br>
 ![](https://user-images.githubusercontent.com/42547993/45233264-c6f9fd00-b2ef-11e8-94b9-116b78596aa7.jpg)<br>
 
-## >Table .5 Morphological Chart.<br>
+## > Table .6 Morphological Chart.<br>
 | Functions              |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
 |------------------------|-----------------|-------------|---------------|-----------|
 |1. Controlling          |  WiFi           | Bluetooth   |  Radio        | Gesture   |
@@ -52,3 +52,41 @@
 |       |         |        |    |    |
 |4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Manual   |
 
+
+## > **Use Case Study.**
+
+## > Table. 1 User actions vs System Action<br>
+Functions:
+1. Mobility:<br>
+
+|User                                   | System                               |
+|---------------------------------------|--------------------------------------|
+|* Command is sent through controller   |* Sends signal(controller)            |
+|                                       |* Recives signal(bot)                 |
+|                                       |* Command is analysed                 | 
+|                                       |* Mobility is attained through wheels | 
+
+2. Launching: <br>
+
+|User                                   | System                                                    |
+|---------------------------------------|-----------------------------------------------------------|
+|* Command is sent through controller   |* Sends signal(controller)                                 |
+|                                       |* Receives signal(bot)                                     | 
+|                                       |* Command is analysed                                      | 
+|                                       |* launching process is initiated                           |
+|                                       |* Launcher launches                                        |
+|                                       |* Continuously supplies projectile for consecutive launches | 
+
+3. Loading(projectile):<br>
+
+|User                                   | System                 |
+|---------------------------------------|------------------------|
+|* Loads the projectile manually        |* Stores the projectile |
+                                  
+4. Loading(batteries):<br>
+
+|User                                   | System                 |
+|---------------------------------------|------------------------|
+|* Loads the batteries manually         |* Stores the batteries  |
+
+                                  
