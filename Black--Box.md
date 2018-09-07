@@ -22,7 +22,20 @@
 |3. Receive Signals                                                                  |
 |4. Processing the Signal                                                            |
 |5. Actuating Motor                                                                  |
-|6. Rotating Motor                                                                   |
+|6. Rotating Wheel                                                                   |
 
 ![](https://user-images.githubusercontent.com/42547993/45233140-771b3600-b2ef-11e8-96a8-53a598615b9f.jpg)<br>
+
+## >Table .4 List of tasks associated with each of the functions<br>
+|   Function 2                                                                       |
+|------------------------------------------------------------------------------------|
+|1. Battery                                                                          |
+|2. Actuate Current                                                                  |
+|3. Receive Signals                                                                  |
+|4. Processing the Signal                                                            |
+|5. Actuating Motor                                                                  |
+|6. To launch Projectile                                                             |
+
+![](https://user-images.githubusercontent.com/42547993/45233230-aaf65b80-b2ef-11e8-869b-606f35646448.jpg)
+
 
