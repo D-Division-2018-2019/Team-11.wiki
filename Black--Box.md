@@ -1,3 +1,43 @@
+# > **Use Case Study.**
+
+## > Table. 1 User actions vs System Action<br>
+Functions:
+### 1. Mobility:<br>
+
+|User                                   | System                               |
+|---------------------------------------|--------------------------------------|
+|* Command is sent through controller   |* Sends signal(controller)            |
+|                                       |* Recives signal(bot)                 |
+|                                       |* Command is analysed                 | 
+|                                       |* Mobility is attained through wheels | 
+
+### 2. Launching: <br>
+
+|User                                   | System                                                    |
+|---------------------------------------|-----------------------------------------------------------|
+|* Command is sent through controller   |* Sends signal(controller)                                 |
+|                                       |* Receives signal(bot)                                     | 
+|                                       |* Command is analysed                                      | 
+|                                       |* launching process is initiated                           |
+|                                       |* Launcher launches                                        |
+|                                       |* Continuously supplies projectile for consecutive launches | 
+
+### 3. Loading(projectile):<br>
+
+|User                                   | System                 |
+|---------------------------------------|------------------------|
+|* Loads the projectile manually        |* Stores the projectile |
+                                  
+### 4. Loading(batteries):<br>
+
+|User                                   | System                 |
+|---------------------------------------|------------------------|
+|* Loads the batteries manually         |* Stores the batteries  |
+
+## > Use Case Diagram Representation <br>
+![](https://user-images.githubusercontent.com/42497241/45236935-f5c9a080-b2fa-11e8-88f9-7671326f500c.jpg)<br>
+                                  
+
 ## > Table .2  List of inputs,outputs of system and represent black box model.<br>
  |                  Inputs                               |                 Outputs                   |
  |-------------------------------------------------------|-------------------------------------------|
@@ -53,42 +93,3 @@
 |4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Manual   |
 
 
-## > **Use Case Study.**
-
-## > Table. 1 User actions vs System Action<br>
-Functions:
-1. Mobility:<br>
-
-|User                                   | System                               |
-|---------------------------------------|--------------------------------------|
-|* Command is sent through controller   |* Sends signal(controller)            |
-|                                       |* Recives signal(bot)                 |
-|                                       |* Command is analysed                 | 
-|                                       |* Mobility is attained through wheels | 
-
-2. Launching: <br>
-
-|User                                   | System                                                    |
-|---------------------------------------|-----------------------------------------------------------|
-|* Command is sent through controller   |* Sends signal(controller)                                 |
-|                                       |* Receives signal(bot)                                     | 
-|                                       |* Command is analysed                                      | 
-|                                       |* launching process is initiated                           |
-|                                       |* Launcher launches                                        |
-|                                       |* Continuously supplies projectile for consecutive launches | 
-
-3. Loading(projectile):<br>
-
-|User                                   | System                 |
-|---------------------------------------|------------------------|
-|* Loads the projectile manually        |* Stores the projectile |
-                                  
-4. Loading(batteries):<br>
-
-|User                                   | System                 |
-|---------------------------------------|------------------------|
-|* Loads the batteries manually         |* Stores the batteries  |
-
-## > Use Case Diagram Representation 
-![](https://user-images.githubusercontent.com/42497241/45236641-16452b00-b2fa-11e8-893a-f1bfe1303f5e.jpg)
-                                  
