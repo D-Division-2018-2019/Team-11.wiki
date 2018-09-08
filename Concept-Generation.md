@@ -92,4 +92,8 @@ Functions:
 |       |         |        |    |    |
 |4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Manual   |
 
+## > Feasible Solutions.<br>
+* Solution 1
+![](https://user-images.githubusercontent.com/42547993/45249568-1831dd00-b340-11e8-9325-9d0e43b86ce9.jpg)
+
 
