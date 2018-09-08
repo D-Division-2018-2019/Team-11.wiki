@@ -94,6 +94,19 @@ Functions:
 
 ## > Feasible Solutions.<br>
 * Solution 1
-![](https://user-images.githubusercontent.com/42547993/45249568-1831dd00-b340-11e8-9325-9d0e43b86ce9.jpg)
+![](https://user-images.githubusercontent.com/42547993/45249568-1831dd00-b340-11e8-9325-9d0e43b86ce9.jpg)<br>
+
+* Solution 2
+![](https://user-images.githubusercontent.com/42547993/45249608-b756d480-b340-11e8-9dfd-159e791399ad.jpg)<br>
+
+* Solution 3
+![](https://user-images.githubusercontent.com/42547993/45249644-4d8afa80-b341-11e8-98c6-0576cc553244.jpg)<br>
+
+* Solution 4
+![](https://user-images.githubusercontent.com/42547993/45249651-7f03c600-b341-11e8-8462-2c71823cd6e1.jpg)
+
+
+
+
 
 
