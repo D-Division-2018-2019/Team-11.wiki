@@ -78,7 +78,7 @@ Functions:
 |5. Actuating Motor                                                                  |
 |6. Rotating Wheel                                                                   |
 
-![](https://user-images.githubusercontent.com/42547993/45233140-771b3600-b2ef-11e8-96a8-53a598615b9f.jpg)<br>
+![](https://user-images.githubusercontent.com/42547993/45310714-b2627280-b544-11e8-9d70-7e6ba31bdab8.jpg)<br>
 
 ## > Table .5 List of tasks associated with each of the functions<br>
 |   Function 2                                                                       |
