@@ -49,7 +49,8 @@ Functions:
 |* Loads the batteries manually         |* Stores the batteries  |
 
 ## > Use Case Diagram Representation <br>
-![](https://user-images.githubusercontent.com/42497241/45236935-f5c9a080-b2fa-11e8-88f9-7671326f500c.jpg)<br>
+![screenshot 9](https://user-images.githubusercontent.com/42497241/45311450-c14a2480-b546-11e8-9984-b56ca7a07614.jpg)
+<br>
                                   
 
 ## > Table .2  List of inputs,outputs of system and represent black box model.<br>
