@@ -60,7 +60,7 @@ Functions:
  |2.  Projectile                                         | Projectile                                |
  |3.  Commands or Codes                                  |                                           |
 
-![](https://user-images.githubusercontent.com/42498312/45232468-260a4280-b2ed-11e8-9aae-4bb256002846.png)<br>
+![](https://user-images.githubusercontent.com/42498312/45313262-015fd600-b54c-11e8-9639-57afa411503b.png)<br>
 ## > Table .3  List of functions of the system <br>
 |                                                                                    |
 |------------------------------------------------------------------------------------|
