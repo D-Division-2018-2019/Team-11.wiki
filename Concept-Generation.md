@@ -90,7 +90,7 @@ Functions:
 |5. Actuating Motor                                                                  |
 |6. To launch Projectile                                                             |
 
-![](https://user-images.githubusercontent.com/42547993/45233230-aaf65b80-b2ef-11e8-869b-606f35646448.jpg)<br>
+![](https://user-images.githubusercontent.com/42497241/45310911-43394e00-b545-11e8-8dae-c1bbb9d15f82.jpg)<br>
 
 ## > Glass Box Representation of System.<br>
 ![](https://user-images.githubusercontent.com/42547993/45233264-c6f9fd00-b2ef-11e8-94b9-116b78596aa7.jpg)<br>
