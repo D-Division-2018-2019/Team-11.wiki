@@ -99,13 +99,17 @@ Functions:
 ## > Table .6 Morphological Chart.<br>
 | Functions              |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
 |------------------------|-----------------|-------------|---------------|-----------|
-|1. Controlling          |  WiFi           | Bluetooth   |  Radio        | Gesture   |
+|1. Controlling          |Smartphone       | Joystick    |  Gesture      | Keyboard  |
 |                        |                 |             |               |           |
-|2. Locomotion/Mobility  | Wheels          | Caterpillar Track| Bug Leg  |           |
+|2. Locomotion/Mobility  | Wheels          | Caterpillar Track| Bug Leg  |TASS Triangular Caterpillar|
 |                        |                 |                  |           |          |
 |3. Launching of Projectile | Spring          | Gun Powder     | DC Motor with processor | Pressure | 
 |       |         |        |    |    |
-|4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Manual   |
+|4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Nut and Bolt |
+|       |         |        |     |    |
+|5. Communication        |WiFi| Bluetooth| RC | Internet|
+|  |  |  | |  |
+|6. Indication  | LEDs  | Speakers | Laser | Combination of all |
 
 ## > Feasible Solutions.<br>
 ### * Solution 1
