@@ -94,7 +94,7 @@ Functions:
 ![](https://user-images.githubusercontent.com/42497241/45310911-43394e00-b545-11e8-8dae-c1bbb9d15f82.jpg)<br>
 
 ## > Glass Box Representation of System.<br>
-![](https://user-images.githubusercontent.com/42547993/45233264-c6f9fd00-b2ef-11e8-94b9-116b78596aa7.jpg)<br>
+![glass](https://user-images.githubusercontent.com/42497241/45315193-56eab180-b551-11e8-9ae5-521b7528cdc3.jpg)<br>
 
 ## > Table .6 Morphological Chart.<br>
 | Functions              |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
