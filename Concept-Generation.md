@@ -119,8 +119,7 @@ Functions:
 ![](https://user-images.githubusercontent.com/42547993/45249608-b756d480-b340-11e8-9dfd-159e791399ad.jpg)<br>
 
 ### * Solution 3
-![](https://user-images.githubusercontent.com/42547993/45249644-4d8afa80-b341-11e8-98c6-0576cc553244.jpg)<br>
-
+![](https://user-images.githubusercontent.com/42498312/45347484-d74cf900-b5c9-11e8-885e-8773ceb67b7d.jpg)<br>
 ### * Solution 4
 ![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)
 
