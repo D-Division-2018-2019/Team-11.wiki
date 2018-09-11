@@ -97,12 +97,12 @@ Functions:
 ![glass](https://user-images.githubusercontent.com/42497241/45315193-56eab180-b551-11e8-9ae5-521b7528cdc3.jpg)<br>
 
 ## > Table .6 Morphological Chart.<br>
-| Functions              |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
-|------------------------|-----------------|-------------|---------------|-----------|
-|1. Controlling          |Smartphone       | Joystick    |  Gesture      | Keyboard  |
-|                        |                 |             |               |           |
-|2. Locomotion/Mobility  | Wheels          | Caterpillar Track| Bug Leg  |TASS Triangular Caterpillar|
-|                        |                 |                  |           |          |
+| Functions               |   Mean 1        |  Mean 2     | Mean 3        |Mean 4     |
+|-------------------------|-----------------|-------------|---------------|-----------|
+|1. Controlling           |Smartphone       | Joystick    |  Gesture      | Keyboard  |
+|                         |                 |             |               |           |
+|2. Locomotion/Mobility   | Wheels          | Caterpillar Track| Bug Leg  |TASS Triangular Caterpillar|
+|                         |                 |                  |           |          |
 |3. Launching of Projectile | Spring          | Gun Powder     | DC Motor with processor | Pressure | 
 |       |         |        |    |    |
 |4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Nut and Bolt |
