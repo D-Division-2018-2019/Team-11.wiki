@@ -122,8 +122,7 @@ Functions:
 ![](https://user-images.githubusercontent.com/42547993/45249644-4d8afa80-b341-11e8-98c6-0576cc553244.jpg)<br>
 
 ### * Solution 4
-![](https://user-images.githubusercontent.com/42547993/45249651-7f03c600-b341-11e8-8462-2c71823cd6e1.jpg)
-
+![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)
 
 
 
