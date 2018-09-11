@@ -113,13 +113,14 @@ Functions:
 
 ## > Feasible Solutions.<br>
 ### * Solution 1
-![](https://user-images.githubusercontent.com/42547993/45249568-1831dd00-b340-11e8-9325-9d0e43b86ce9.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45347285-4fff8580-b5c9-11e8-8cf1-be0b5a40bcc5.jpg)<br>
 
 ### * Solution 2
-![](https://user-images.githubusercontent.com/42547993/45249608-b756d480-b340-11e8-9dfd-159e791399ad.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45347337-71607180-b5c9-11e8-9aa4-1a51b0acfae1.jpg)<br>
 
 ### * Solution 3
 ![](https://user-images.githubusercontent.com/42498312/45347484-d74cf900-b5c9-11e8-885e-8773ceb67b7d.jpg)<br>
+
 ### * Solution 4
 ![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)
 
