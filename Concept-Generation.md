@@ -115,14 +115,44 @@ Functions:
 ### * Solution 1
 ![](https://user-images.githubusercontent.com/42498312/45347285-4fff8580-b5c9-11e8-8cf1-be0b5a40bcc5.jpg)<br>
 
+* Locomotion- Caterpillar Track
+* Launching- DC motor and projector
+* Communication- Bluetooth
+* Control- Smartphone
+* Indication- Combination of laser,LEDs,Speakers.
+* Loading- Spring
+
 ### * Solution 2
 ![](https://user-images.githubusercontent.com/42498312/45347337-71607180-b5c9-11e8-9aa4-1a51b0acfae1.jpg)<br>
+
+* Locomotion- Caterpillar Track
+* Launching- Presser(air)
+* Communication- Internet
+* Control- Smartphone
+* Indication- LEDs,Speakers.
+* Loading- Spring
 
 ### * Solution 3
 ![](https://user-images.githubusercontent.com/42498312/45347484-d74cf900-b5c9-11e8-885e-8773ceb67b7d.jpg)<br>
 
+* Locomotion- TASS Caterpillar Track
+* Launching- DC motor and projector
+* Communication- WiFi
+* Control- Smartphone
+* Indication- Combination of laser,LEDs,Speakers. 
+* Loading- Nut & Bolt
+
+
 ### * Solution 4
-![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)
+![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)<br>
+
+* Locomotion- Caterpillar Track
+* Launching- DC motor and projector
+* Communication- WiFi
+* Control- Smartphone
+* Indication- LEDs,Speakers.
+* Loading- Nut & Bolt
+
 
 
 
