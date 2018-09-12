@@ -103,9 +103,9 @@ Functions:
 |                         |                 |             |               |           |
 |2. Locomotion/Mobility   | Wheels          | Caterpillar Track| Bug Leg  |TASS Triangular Caterpillar|
 |                         |                 |                  |           |          |
-|3. Launching of Projectile | Spring          | Gun Powder     | DC Motor with processor | Pressure | 
+|3. Launching of Projectile | Spring          | Cross Bow Mechanism    | DC Motor with processor | Catapault | 
 |       |         |        |    |    |
-|4. Loading of Projectile | Spring    |  Gravity   | Hydraulics  | Nut and Bolt |
+|4. Loading of Projectile | Spring    |  Gravity   | Individual barrels  | Nut and Bolt |
 |       |         |        |     |    |
 |5. Communication        |WiFi| Bluetooth| RC | Internet|
 |  |  |  | |  |
@@ -113,40 +113,40 @@ Functions:
 
 ## > Feasible Solutions.<br>
 ### * Solution 1
-![](https://user-images.githubusercontent.com/42498312/45347285-4fff8580-b5c9-11e8-8cf1-be0b5a40bcc5.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45364079-d8484f80-b5f6-11e8-97ee-94b3e2472479.jpg)<br>
 
-* Locomotion- Caterpillar Track
-* Launching- DC motor and projector
+* Locomotion- bug legs
+* Launching- cross Bow mechanism
 * Communication- Bluetooth
 * Control- Smartphone
 * Indication- Combination of laser,LEDs,Speakers.
-* Loading- Spring
+* Loading- manual
 
 ### * Solution 2
-![](https://user-images.githubusercontent.com/42498312/45347337-71607180-b5c9-11e8-9aa4-1a51b0acfae1.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45364149-04fc6700-b5f7-11e8-8962-8bd7c95ccf29.jpg)<br>
 
-* Locomotion- Caterpillar Track
-* Launching- Presser(air)
+* Locomotion-Wheels
+* Launching- Spring
 * Communication- Internet
 * Control- Smartphone
 * Indication- LEDs,Speakers.
-* Loading- Spring
+* Loading- individual barrels 
 
 ### * Solution 3
-![](https://user-images.githubusercontent.com/42498312/45347484-d74cf900-b5c9-11e8-885e-8773ceb67b7d.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45364205-265d5300-b5f7-11e8-8564-a575f9bb2a2c.jpg)<br>
 
-* Locomotion- TASS Caterpillar Track
-* Launching- DC motor and projector
+* Locomotion- Caterpillar Track
+* Launching- Catapault mechanism
 * Communication- WiFi
 * Control- Smartphone
 * Indication- Combination of laser,LEDs,Speakers. 
-* Loading- Nut & Bolt
+* Loading- individual systems
 
 
 ### * Solution 4
-![](https://user-images.githubusercontent.com/42498312/45347596-1ed38500-b5ca-11e8-98c8-1f1fad535980.jpg)<br>
+![](https://user-images.githubusercontent.com/42498312/45364238-42f98b00-b5f7-11e8-9408-d114820f4153.jpg)<br>
 
-* Locomotion- Caterpillar Track
+* Locomotion- TASS Caterpillar Track
 * Launching- DC motor and projector
 * Communication- WiFi
 * Control- Smartphone
