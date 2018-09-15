@@ -8,7 +8,7 @@
 * All terrain movable
 * Hit target as far as possible(Range)
 
-## > weightage:<br>
+## > Weightage:<br>
 |objective | weightage|
 |----------|----------|
 |Attractive|   9       |
@@ -74,4 +74,48 @@
 |Design 2|-| Doesn't have the capability to move for greater distance|
 | Design 3|0| Has range same as crossbow to some extent|
 | Design 4|0|Has range same as crossbow to some extent|
+
+## > Clustering of Sub Systems.<br>
+![](https://user-images.githubusercontent.com/42577634/45581693-7d497d80-b8c0-11e8-9123-99d9a2cc2526.png)<br>
+
+## > List of subsystems:
+
+* Electronics 
+* Launching Unit
+* Mobility
+
+## > Identify interactions between sub system 
+
+1. Electronics<br>
+
+|Electronics |         | Launching Unit | Mobility |
+|------------|---------|----------------|----------|
+|            |Material |                |          |
+|            |Data     |                |          |
+|            |Energy   |                |          |
+|            |Spatial arrangement|     |          |
+
+2. Launching Unit<br>
+
+|Launching Unit |         | Electronics | Mobility |
+|---------------|---------|-------------|----------|
+|            |Material |                |          |
+|            |Data     |                |          |
+|            |Energy   |                |          |
+|            |Spatial arrangement|     |          |
+
+3. Mobility<br>
+
+| Mobility |         | Launching Unit |Electronics|
+|----------|---------|----------------|-----------|
+|            |Material |                |          |
+|            |Data     |                |          |
+|            |Energy   |                |          |
+|            |Spatial arrangement|     |          |
+
+
+
+
+
+
 
