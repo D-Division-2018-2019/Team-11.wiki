@@ -40,34 +40,38 @@
 |Total|0|-1|-15|5|
 
 ## Justification:
-
-## * Attractive: 
-
-1. Design 2: Hexa legs are ascetically pleasing when compared to wheels 
-2. Design 3:  Hexa legs are ascetically pleasing when compared to caterpillar tracks
-3. Design 4:  Hexa legs are ascetically pleasing when compared to TASS caterpillar tracks
+## Attractive<br>
+| Design |Score |Justification| 
+|--------|------|-------------|
+|Design 2|-| Hexa legs are ascetically pleasing when compared to wheels| 
+|Design 3|-| Hexa legs are ascetically pleasing when compared to caterpillar tracks|
+|Design 4|-|  Hexa legs are ascetically pleasing when compared to TASS caterpillar tracks|
  
-## * Safe:
+## Safe:<br>
+| Design |Score |Justification| 
+|--------|------|-------------|
+| Design 2|+| Due to more closed and confined system ,spring system in times of failure is more safe  |
+|Design 3|0| As both comprise of a open system , in times of failure they are both are dangerous|
+| Design 4|+|Due to more closed and confined system ,DC motor system in times of failure is more safe| 
 
-1. Design 2: Due to more closed and confined system ,spring system in times of failure is more safe  
-2. Design 3: As both comprise of a open system , in times of failure they are both are dangerous
-3. Design 4: Due to more closed and confined system ,DC motor system in times of failure is more safe 
+## Easy to use:<br>
+| Design |Score |Justification| 
+|--------|------|-------------|
+| Design 2|+| The spring system just needs simple preparation when compared to crossbow |
+| Design 3| -|The catapult system is more complex as it needs various preparation|
+| Design 4|+ |The DC motor similar to spring system need very less preparation |
 
-## * Easy to use:
+## All terrain movable:<br>
+| Design |Score |Justification| 
+|--------|------|-------------|
+| Design 2|-| Hexa legs give greater mobility as they can move over an obstacle ,while wheels roll over them|
+| Design 3|0 |Hexa legs can move over obstacles|
+| Design 4|0 |Hexa legs can hop over obstacles|
 
-1. Design 2: The spring system just needs simple preparation when compared to crossbow 
-2. Design 3: The catapult system is more complex as it needs various preparation  
-3. Design 4: The DC motor similar to spring system need very less preparation 
-
-## * All terrain movable:
-
-1. Design 2: Hexa legs give greater mobility as they can move over an obstacle ,while wheels roll over them
-2. Design 3: Hexa legs can move over obstacles
-3. Design 4: Hexa legs can hop over obstacles
-
-## * Range:
-
-1. Design 2: Doesn't have the capability to move for greater distance
-2. Design 3: Has range same as crossbow to some extent
-3. Design 4: Has range same as crossbow to some extent
+## Range:<br>
+| Design |Score |Justification| 
+|--------|------|-------------|
+|Design 2|-| Doesn't have the capability to move for greater distance|
+| Design 3|0| Has range same as crossbow to some extent|
+| Design 4|0|Has range same as crossbow to some extent|
 
