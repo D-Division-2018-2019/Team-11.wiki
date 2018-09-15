@@ -86,7 +86,7 @@
 
 ## > Identify interactions between sub system 
 
-1. Electronics<br>
+## 1. Electronics<br>
 
 |Electronics |         | Launching Unit | Mobility |
 |------------|---------|----------------|----------|
@@ -95,9 +95,7 @@
 |            |Energy   |      1          |      1    |
 |            |Spatial arrangement|   0  |      1    |
 
-## > Justification
-
-2. Launching Unit<br>
+## 2. Launching Unit<br>
 
 |Launching Unit |         | Electronics | Mobility |
 |---------------|---------|-------------|----------|
@@ -106,7 +104,7 @@
 |            |Energy   |      1          |     0     |
 |            |Spatial arrangement|   0  |      0    |
 
-3. Mobility<br>
+## 3. Mobility<br>
 
 | Mobility |         | Launching Unit |Electronics|
 |----------|---------|----------------|-----------|
@@ -114,6 +112,9 @@
 |            |Data     |      0          |       1   |
 |            |Energy   |       0         |     1     |
 |            |Spatial arrangement|   0  |     0     |
+
+## > Component Hierarchy<br>
+![](https://user-images.githubusercontent.com/42577634/45581697-8b979980-b8c0-11e8-935b-2c123d46e443.png)
 
 
 
