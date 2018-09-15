@@ -90,28 +90,28 @@
 
 |Electronics |         | Launching Unit | Mobility |
 |------------|---------|----------------|----------|
-|            |Material |                |          |
-|            |Data     |                |          |
-|            |Energy   |                |          |
-|            |Spatial arrangement|     |          |
+|            |Material |    0           |       0  |
+|            |Data     |     1          |     1    |
+|            |Energy   |      1          |      1    |
+|            |Spatial arrangement|   0  |      1    |
 
 2. Launching Unit<br>
 
 |Launching Unit |         | Electronics | Mobility |
 |---------------|---------|-------------|----------|
-|            |Material |                |          |
-|            |Data     |                |          |
-|            |Energy   |                |          |
-|            |Spatial arrangement|     |          |
+|            |Material |     0           |     0     |
+|            |Data     |      1          |      0    |
+|            |Energy   |      1          |     0     |
+|            |Spatial arrangement|   0  |      0    |
 
 3. Mobility<br>
 
 | Mobility |         | Launching Unit |Electronics|
 |----------|---------|----------------|-----------|
-|            |Material |                |          |
-|            |Data     |                |          |
-|            |Energy   |                |          |
-|            |Spatial arrangement|     |          |
+|            |Material |    0            |      0    |
+|            |Data     |      0          |       1   |
+|            |Energy   |       0         |     1     |
+|            |Spatial arrangement|   0  |     0     |
 
 
 
