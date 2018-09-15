@@ -1,6 +1,6 @@
-# CONCEPTUAL DESIGN : PHASE 2
+# > CONCEPTUAL DESIGN : PHASE 2
 
-## Objectives:
+## > Objectives:
 
 * Attractive
 * Safe
@@ -8,7 +8,7 @@
 * All terrain movable
 * Hit target as far as possible(Range)
 
-## weightage:<br>
+## > weightage:<br>
 |objective | weightage|
 |----------|----------|
 |Attractive|   9       |
@@ -17,7 +17,7 @@
 |All terrain movable| 5  |
 |Range|1|
 
-## Conceptual ideas
+## > Conceptual ideas
 ### Design 1:
 ![](https://user-images.githubusercontent.com/42498312/45364079-d8484f80-b5f6-11e8-97ee-94b3e2472479.jpg)<br>
 ### Design 2:
@@ -27,7 +27,7 @@
 ### Design 4:
 ![](https://user-images.githubusercontent.com/42498312/45364238-42f98b00-b5f7-11e8-9408-d114820f4153.jpg)<br>
 
-## PUGH CHART:
+## > PUGH CHART:
 |Objective  | Design idea 1 | Design idea 2 |Design idea 3 | Design idea 4|
 |-----------|---------------|---------------|--------------|--------------|
 |Attractive|DATUM|-|-|-|
@@ -39,7 +39,7 @@
 |-ve|0|15|15|9|
 |Total|0|-1|-15|5|
 
-## Justification:
+## > Justification:
 ## Attractive<br>
 | Design |Score |Justification| 
 |--------|------|-------------|
