@@ -95,6 +95,8 @@
 |            |Energy   |      1          |      1    |
 |            |Spatial arrangement|   0  |      1    |
 
+## > Justification
+
 2. Launching Unit<br>
 
 |Launching Unit |         | Electronics | Mobility |
