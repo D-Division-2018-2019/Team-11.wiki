@@ -103,7 +103,7 @@ Functions:
 |                         |                 |             |               |           |
 |2. Locomotion/Mobility   | Wheels          | Caterpillar Track| Bug Leg  |TASS Triangular Caterpillar|
 |                         |                 |                  |           |          |
-|3. Launching of Projectile | Spring          | Cross Bow Mechanism    | DC Motor with processor | Catapault | 
+|3. Launching of Projectile | Spring          | Cross Bow Mechanism    | DC Motor with processor | Air blower | 
 |       |         |        |    |    |
 |4. Loading of Projectile | Spring    |  Gravity   | Individual barrels  | Nut and Bolt |
 |       |         |        |     |    |
