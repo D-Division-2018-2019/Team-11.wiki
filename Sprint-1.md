@@ -26,7 +26,7 @@
 ## Test plan:
 At the end of sprint 1 we were expecting the system to fire projectile consecutively as far possible without any glitches.
 ## Fabricated sub system:
-![]()<br>
+![](https://user-images.githubusercontent.com/42577634/49435797-6fc7d380-f7dd-11e8-967a-6c824b8b1772.jpeg)<br>
 * Fabricated sub system<br>
 ## Test result:
 After integration of the sub system 1,all DC motors were actuating properly upon our command as programmed . The
